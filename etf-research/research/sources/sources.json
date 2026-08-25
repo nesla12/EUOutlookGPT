@@ -1,0 +1,35 @@
+{
+  "_comment": "Source registry. 'tier' classifies the ORIGIN of the datapoint. 'access' records HOW this project reached it in the session that produced research/raw/*.json. See README.md > Datenqualitaet.",
+  "retrieval_session": {
+    "date": "2026-08-25",
+    "channel": "WebSearch result synthesis (search-engine summarisation of the listed pages)",
+    "limitation": "Direct HTTP access to issuer / justETF / Morningstar pages was blocked by the execution environment's network egress policy. No factsheet PDF, no issuer API and no index-provider file could be downloaded or parsed. Every value in research/raw/ therefore has a maximum confidence of 'medium' and must be re-verified against the primary document before any real capital is committed. src/fetch/ contains the fetcher that does exactly that when run in an environment with network access."
+  },
+  "sources": {
+    "S1":  {"name": "justETF ETF profile pages", "tier": "secondary_aggregator", "url": "https://www.justetf.com/en/etf-profile.html?isin={isin}"},
+    "S2":  {"name": "iShares / BlackRock product pages and factsheets", "tier": "etf_issuer", "url": "https://www.ishares.com"},
+    "S3":  {"name": "VanEck product pages and factsheets", "tier": "etf_issuer", "url": "https://www.vaneck.com"},
+    "S4":  {"name": "Morningstar ETF quote/portfolio pages", "tier": "secondary_aggregator", "url": "https://global.morningstar.com"},
+    "S5":  {"name": "stockanalysis.com holdings pages", "tier": "secondary_aggregator", "url": "https://stockanalysis.com"},
+    "S6":  {"name": "Fidelity UK factsheet-data pages", "tier": "secondary_aggregator", "url": "https://www.fidelity.co.uk/factsheet-data"},
+    "S7":  {"name": "State Street / SPDR factsheets", "tier": "etf_issuer", "url": "https://www.ssga.com"},
+    "S8":  {"name": "MSCI index factsheets", "tier": "index_provider", "url": "https://www.msci.com/indexes"},
+    "S9":  {"name": "Siblis Research valuation datasets", "tier": "secondary_aggregator", "url": "https://siblisresearch.com"},
+    "S10": {"name": "J.P. Morgan Asset Management product pages", "tier": "etf_issuer", "url": "https://am.jpmorgan.com"},
+    "S11": {"name": "Directa SIM - PAC in ETF product and help pages", "tier": "primary_broker", "url": "https://www.directa.it/prodotti-strumenti-finanziari/pac-in-etf"},
+    "S12": {"name": "ETF Stream / ETF Express / RankiaPro launch coverage", "tier": "secondary_press", "url": "https://www.etfstream.com"},
+    "S13": {"name": "First Trust product pages", "tier": "etf_issuer", "url": "https://www.ftportfolios.com"},
+    "S14": {"name": "DWS / Xtrackers product pages", "tier": "etf_issuer", "url": "https://etf.dws.com"},
+    "S15": {"name": "Global X ETFs Europe product pages", "tier": "etf_issuer", "url": "https://globalxetfs.eu"},
+    "S16": {"name": "SEMI industry equipment forecasts", "tier": "primary_industry", "url": "https://www.semi.org"},
+    "S17": {"name": "S&P Global Commodity Insights", "tier": "secondary_research", "url": "https://www.spglobal.com"},
+    "S18": {"name": "WisdomTree product pages", "tier": "etf_issuer", "url": "https://www.wisdomtree.com"},
+    "S19": {"name": "Borsa Italiana ETFplus listing notices", "tier": "primary_exchange", "url": "https://www.borsaitaliana.it"},
+    "S20": {"name": "IEA critical minerals commentary", "tier": "primary_policy", "url": "https://www.iea.org"},
+    "S21": {"name": "Fidelity International KIID / product docs", "tier": "etf_issuer", "url": "https://www.fidelityinternational.com"},
+    "S22": {"name": "Amundi ETF product pages", "tier": "etf_issuer", "url": "https://www.amundietf.lu"},
+    "S23": {"name": "Adamas Intelligence rare earth magnet outlook", "tier": "secondary_research", "url": "https://www.adamasintel.com"},
+    "S24": {"name": "Cbonds ETF reference pages", "tier": "secondary_aggregator", "url": "https://cbonds.com/etf/"},
+    "S25": {"name": "SEC EDGAR NPORT-P filings (VanEck ETF Trust, US sister funds)", "tier": "primary_regulatory", "url": "https://www.sec.gov/Archives/edgar"}
+  }
+}

@@ -1,0 +1,12 @@
+[project]
+name = "etf-portfolio-research"
+version = "1.0.0"
+description = "Reproducible research pipeline for a 10-20 year UCITS ETF total-return portfolio"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.optional-dependencies]
+fetch = []
+
+[tool.setuptools]
+packages = ["src"]

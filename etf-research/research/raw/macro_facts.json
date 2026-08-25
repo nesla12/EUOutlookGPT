@@ -1,0 +1,50 @@
+{
+  "_comment": "Macro and structural inputs used by src/scoring. Every entry carries its own provenance. These drive the Valuation and Structural Demand components of the bucket scores.",
+  "valuation": {
+    "msci_world_fwd_pe":    {"v": 18.5,  "s": "S9",  "d": "2026-08-25", "dd": "2026-08", "c": "low",
+                             "note": "Quoted as 'global equities at 18.5x forward earnings ... stretched by historical standards'. A parallel quote puts developed markets at 19.4x. Treat as 18.5-19.4x."},
+    "msci_world_trailing_pe": {"v": 22.85, "s": "S4", "d": "2026-08-25", "dd": "2026-08-24", "c": "low"},
+    "msci_em_fwd_pe":       {"v": 11.7,  "s": "S9",  "d": "2026-08-25", "dd": "2026-08", "c": "medium",
+                             "note": "Below the 10-year average of 12.2x and at the 20-year average of 11.7x."},
+    "em_vs_dm_discount_pct":{"v": 40.0,  "s": "S9",  "d": "2026-08-25", "dd": "2026-08", "c": "medium",
+                             "note": "EM at 11.7x vs DM at 19.4x = ~40% discount, against a long-term average discount nearer 25%. This is the single strongest valuation signal in the dataset."},
+    "msci_europe_fwd_pe":   {"v": 15.37, "s": "S9",  "d": "2026-08-25", "dd": "2026-07-01", "c": "medium"},
+    "msci_europe_trailing_pe": {"v": 19.67, "s": "S9", "d": "2026-08-25", "dd": "2026-07-01", "c": "medium"},
+    "europe_cape":          {"v": 23.63, "s": "S9",  "d": "2026-08-25", "dd": "2026-07-01", "c": "medium"},
+    "asml_fwd_pe":          {"v": 38.69, "s": "S5",  "d": "2026-08-25", "dd": "2026-08", "c": "low",
+                             "note": "Sector average quoted at 28.74x. A second source puts ASML nearer 40x on FY2026 consensus."},
+    "lam_research_fwd_pe":  {"v": 41.15, "s": "S5",  "d": "2026-08-25", "dd": "2026-02-05", "c": "low",
+                             "note": "Trailing P/E reported far higher (65-76x) at later dates in 2026 after a ~138% six-month run. Semicap is NOT cheap."},
+    "em_imi_trailing_pe":   {"v": 19.81, "s": "S5",  "d": "2026-08-25", "dd": "2026-08", "c": "medium", "note": "EIMI fund level."},
+    "euro_dividend_pe":     {"v": 11.50, "s": "S1",  "d": "2026-08-25", "dd": "2026-08", "c": "medium", "note": "IDVY fund level, P/B 1.14."}
+  },
+  "structural": {
+    "wfe_2026_usd_bn":      {"v": 135.2, "s": "S16", "d": "2026-08-25", "dd": "2026", "c": "medium",
+                             "note": "+9.0% year on year. Lam's CFO raised the 2026 view to ~140bn mid-year."},
+    "semi_equipment_2027_usd_bn": {"v": 156.0, "s": "S16", "d": "2026-08-25", "dd": "2027E", "c": "medium"},
+    "semi_equipment_2028_usd_bn": {"v": 229.0, "s": "S16", "d": "2026-08-25", "dd": "2028E", "c": "low",
+                             "note": "A 47% jump from the 2027 forecast. Extraordinary and worth treating sceptically - forecasts this steep are exactly what marks cycle peaks."},
+    "dram_equip_growth_2026_pct": {"v": 39.0, "s": "S16", "d": "2026-08-25", "dd": "2026", "c": "medium"},
+    "nand_equip_growth_2026_pct": {"v": 30.7, "s": "S16", "d": "2026-08-25", "dd": "2026", "c": "medium"},
+    "copper_deficit_2026_kt": {"v": 330.0, "s": "S17", "d": "2026-08-25", "dd": "2026", "c": "medium",
+                             "note": "Refined copper deficit. Supply outages of ~800kt/yr in 2025 and 2026 pushed the market from surplus into deficit."},
+    "copper_lme_range_usd_t": {"v": [12000, 14500], "s": "S17", "d": "2026-08-25", "dd": "2026", "c": "low",
+                             "note": "A volatile range, not a spot price. Copper equities have ALREADY re-rated on this - the deficit is not an undiscovered fact."},
+    "china_rare_earth_mining_share_pct": {"v": 60.0, "s": "S23", "d": "2026-08-25", "dd": "2026", "c": "medium"},
+    "china_rare_earth_refining_share_pct": {"v": 80.0, "s": "S23", "d": "2026-08-25", "dd": "2026", "c": "medium"},
+    "china_sintered_ndfeb_share_pct": {"v": 90.0, "s": "S23", "d": "2026-08-25", "dd": "2026", "c": "medium",
+                             "note": "THE bottleneck fact: China mines >60%, refines >80% and makes ~90% of sintered NdFeB magnets. NdFeB consumes ~90% of rare earth demand by value; Dy and Tb are the binding constraints."},
+    "rare_earth_export_controls": {"v": "April 2025 Chinese licensing regime on seven heavy rare earths, related compounds, metals and magnets; extended through 2026 to SmCo and Dy/Tb-bearing NdFeB. Dysprosium prices outside China more than tripled within months. Delays persist through 2026.",
+                             "s": "S20", "d": "2026-08-25", "dd": "2026", "c": "medium"},
+    "ex_china_ndfeb_pipeline": {"v": "Planned/operating ex-China NdFeB capacity for 2030 rose 50% in Q3. Japan holds ~15% of advanced RE permanent magnet and alloy manufacturing - effectively the only non-Chinese scale producer.",
+                             "s": "S23", "d": "2026-08-25", "dd": "2026", "c": "low"}
+  },
+  "broker": {
+    "directa_pac_cost": {"v": "Commission-free execution on the ETF savings plan (PAC in ETF); the investor pays only the ETF's TER and the Italian 0.2% p.a. imposta di bollo. Standard commissions DO apply on sale.",
+                         "s": "S11", "d": "2026-08-25", "dd": "2026-08", "c": "medium"},
+    "directa_pac_universe": {"v": "300+ ETFs listed on Borsa Italiana. Issuers named on Directa's own page: Amundi, DWS Xtrackers, iShares, VanEck, WisdomTree, Vanguard, Franklin Templeton, Fidelity, LGIM, BNP Asset Management, State Street Investment Management, Leverage Shares.",
+                         "s": "S11", "d": "2026-08-25", "dd": "2026-08", "c": "medium",
+                         "note": "DECISION-RELEVANT ABSENCES: First Trust and Global X do NOT appear on that issuer list. Both issuers do list products on Borsa Italiana ETFplus, so they are tradable - but very likely NOT via the free PAC. This constrains GRID, COPX and BRIJ. REQUIRES MANUAL VERIFICATION against Directa's live PAC instrument list."},
+    "etfplus_instrument_count": {"v": 1607, "s": "S19", "d": "2026-08-25", "dd": "2026-05-22", "c": "medium"}
+  }
+}

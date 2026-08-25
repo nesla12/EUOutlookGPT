@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="358" viewBox="0 0 880 358" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif">
+<rect width="880" height="358" fill="#ffffff"/>
+<text x="20" y="30" font-size="16" font-weight="600" fill="#1c2126">FINAL RECOMMENDATION - Sektorgewichte (modelliert)</text>
+<text x="20" y="50" font-size="11" fill="#5b6673">Warnschwelle 30% je Sektor.</text>
+<line x1="250" y1="92" x2="810" y2="92" stroke="#dfe4e9" stroke-width="1"/>
+<text x="240" y="85" font-size="11.5" text-anchor="end" fill="#1c2126">InformationTechnology</text>
+<rect x="250" y="73" width="540.0" height="15" rx="2" fill="#2f6f9f"/>
+<text x="797.0" y="85" font-size="11" fill="#5b6673">28.4%</text>
+<line x1="250" y1="118" x2="810" y2="118" stroke="#dfe4e9" stroke-width="1"/>
+<text x="240" y="111" font-size="11.5" text-anchor="end" fill="#1c2126">Industrials</text>
+<rect x="250" y="99" width="292.7" height="15" rx="2" fill="#4f9d69"/>
+<text x="549.7" y="111" font-size="11" fill="#5b6673">15.4%</text>
+<line x1="250" y1="144" x2="810" y2="144" stroke="#dfe4e9" stroke-width="1"/>
+<text x="240" y="137" font-size="11.5" text-anchor="end" fill="#1c2126">Financials</text>
+<rect x="250" y="125" width="281.9" height="15" rx="2" fill="#c07f3c"/>
+<text x="538.9" y="137" font-size="11" fill="#5b6673">14.8%</text>
+<line x1="250" y1="170" x2="810" y2="170" stroke="#dfe4e9" stroke-width="1"/>
+<text x="240" y="163" font-size="11.5" text-anchor="end" fill="#1c2126">Materials</text>
+<rect x="250" y="151" width="192.1" height="15" rx="2" fill="#9c5a8f"/>
+<text x="449.1" y="163" font-size="11" fill="#5b6673">10.1%</text>
+<line x1="250" y1="196" x2="810" y2="196" stroke="#dfe4e9" stroke-width="1"/>
+<text x="240" y="189" font-size="11.5" text-anchor="end" fill="#1c2126">Utilities</text>
+<rect x="250" y="177" width="160.6" height="15" rx="2" fill="#7a7f8a"/>
+<text x="417.6" y="189" font-size="11" fill="#5b6673">8.5%</text>
+<line x1="250" y1="222" x2="810" y2="222" stroke="#dfe4e9" stroke-width="1"/>
+<text x="240" y="215" font-size="11.5" text-anchor="end" fill="#1c2126">ConsumerDiscretionary</text>
+<rect x="250" y="203" width="118.8" height="15" rx="2" fill="#b5544a"/>
+<text x="375.8" y="215" font-size="11" fill="#5b6673">6.3%</text>
+<line x1="250" y1="248" x2="810" y2="248" stroke="#dfe4e9" stroke-width="1"/>
+<text x="240" y="241" font-size="11.5" text-anchor="end" fill="#1c2126">HealthCare</text>
+<rect x="250" y="229" width="83.1" height="15" rx="2" fill="#4a8f8f"/>
+<text x="340.1" y="241" font-size="11" fill="#5b6673">4.4%</text>
+<line x1="250" y1="274" x2="810" y2="274" stroke="#dfe4e9" stroke-width="1"/>
+<text x="240" y="267" font-size="11.5" text-anchor="end" fill="#1c2126">CommunicationServices</text>
+<rect x="250" y="255" width="79.5" height="15" rx="2" fill="#8a7a3c"/>
+<text x="336.5" y="267" font-size="11" fill="#5b6673">4.2%</text>
+<line x1="250" y1="300" x2="810" y2="300" stroke="#dfe4e9" stroke-width="1"/>
+<text x="240" y="293" font-size="11.5" text-anchor="end" fill="#1c2126">Energy</text>
+<rect x="250" y="281" width="77.3" height="15" rx="2" fill="#6a6fb0"/>
+<text x="334.3" y="293" font-size="11" fill="#5b6673">4.1%</text>
+<line x1="250" y1="326" x2="810" y2="326" stroke="#dfe4e9" stroke-width="1"/>
+<text x="240" y="319" font-size="11.5" text-anchor="end" fill="#1c2126">ConsumerStaples</text>
+<rect x="250" y="307" width="72.1" height="15" rx="2" fill="#2f6f9f"/>
+<text x="329.1" y="319" font-size="11" fill="#5b6673">3.8%</text>
+</svg>

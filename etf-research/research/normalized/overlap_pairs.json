@@ -1,0 +1,2810 @@
+[
+  {
+    "a": "IWQU",
+    "b": "XDEQ",
+    "modelled_exposure_overlap": 1.0,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "SPYI",
+    "b": "VWCE",
+    "modelled_exposure_overlap": 0.9997,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "EIMI",
+    "b": "FEMD",
+    "modelled_exposure_overlap": 0.995,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "IWQU",
+    "b": "SWDA",
+    "modelled_exposure_overlap": 0.9935,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "SWDA",
+    "b": "XDEQ",
+    "modelled_exposure_overlap": 0.9935,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "SEMI",
+    "b": "SMH_UCITS",
+    "modelled_exposure_overlap": 0.989,
+    "measured_name_overlap_pct_lower_bound": 31.25,
+    "measured_available": true,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "SWDA",
+    "b": "VWCE",
+    "modelled_exposure_overlap": 0.9889,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "SPYI",
+    "b": "SWDA",
+    "modelled_exposure_overlap": 0.9885,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "COPX",
+    "b": "GDIG",
+    "modelled_exposure_overlap": 0.9877,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "IWQU",
+    "b": "SPYI",
+    "modelled_exposure_overlap": 0.9844,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "SPYI",
+    "b": "XDEQ",
+    "modelled_exposure_overlap": 0.9844,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "IWQU",
+    "b": "WTEQ",
+    "modelled_exposure_overlap": 0.9843,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "WTEQ",
+    "b": "XDEQ",
+    "modelled_exposure_overlap": 0.9843,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "IWQU",
+    "b": "VWCE",
+    "modelled_exposure_overlap": 0.9829,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "VWCE",
+    "b": "XDEQ",
+    "modelled_exposure_overlap": 0.9829,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "SWDA",
+    "b": "WTEQ",
+    "modelled_exposure_overlap": 0.9772,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "GRID",
+    "b": "PIKA",
+    "modelled_exposure_overlap": 0.9748,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "SPYI",
+    "b": "WTEQ",
+    "modelled_exposure_overlap": 0.9727,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "VWCE",
+    "b": "WTEQ",
+    "modelled_exposure_overlap": 0.968,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "FGQI",
+    "b": "WTEQ",
+    "modelled_exposure_overlap": 0.9651,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "EXCS",
+    "b": "FEMD",
+    "modelled_exposure_overlap": 0.9483,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "EIMI",
+    "b": "EXCS",
+    "modelled_exposure_overlap": 0.9422,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "GRID",
+    "b": "WIRE",
+    "modelled_exposure_overlap": 0.9279,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "PIKA",
+    "b": "WIRE",
+    "modelled_exposure_overlap": 0.9178,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "FGQI",
+    "b": "IWQU",
+    "modelled_exposure_overlap": 0.9171,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "FGQI",
+    "b": "XDEQ",
+    "modelled_exposure_overlap": 0.9171,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "FGQI",
+    "b": "SWDA",
+    "modelled_exposure_overlap": 0.9136,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "FGQI",
+    "b": "SPYI",
+    "modelled_exposure_overlap": 0.9135,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "FGQI",
+    "b": "VWCE",
+    "modelled_exposure_overlap": 0.9057,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "IDVY",
+    "b": "TDIV",
+    "modelled_exposure_overlap": 0.8478,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "FGQI",
+    "b": "TDIV",
+    "modelled_exposure_overlap": 0.8121,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "JEQP",
+    "b": "RBOT",
+    "modelled_exposure_overlap": 0.8106,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "FEMD",
+    "b": "SEDY",
+    "modelled_exposure_overlap": 0.7308,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "EIMI",
+    "b": "SEDY",
+    "modelled_exposure_overlap": 0.6982,
+    "measured_name_overlap_pct_lower_bound": 0.0,
+    "measured_available": true,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "TDIV",
+    "b": "WTEQ",
+    "modelled_exposure_overlap": 0.6862,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "RBOT",
+    "b": "ROBG",
+    "modelled_exposure_overlap": 0.632,
+    "measured_name_overlap_pct_lower_bound": 0.0,
+    "measured_available": true,
+    "model_confidence": "high"
+  },
+  {
+    "a": "SPYI",
+    "b": "TDIV",
+    "modelled_exposure_overlap": 0.6288,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "SWDA",
+    "b": "TDIV",
+    "modelled_exposure_overlap": 0.6253,
+    "measured_name_overlap_pct_lower_bound": 0.0,
+    "measured_available": true,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "TDIV",
+    "b": "VWCE",
+    "modelled_exposure_overlap": 0.6225,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "JEQP",
+    "b": "SWDA",
+    "modelled_exposure_overlap": 0.5964,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "IWQU",
+    "b": "TDIV",
+    "modelled_exposure_overlap": 0.5844,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "TDIV",
+    "b": "XDEQ",
+    "modelled_exposure_overlap": 0.5844,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "JEQP",
+    "b": "VWCE",
+    "modelled_exposure_overlap": 0.5834,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "JEQP",
+    "b": "SPYI",
+    "modelled_exposure_overlap": 0.565,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "RBOT",
+    "b": "SMH_UCITS",
+    "modelled_exposure_overlap": 0.5633,
+    "measured_name_overlap_pct_lower_bound": 4.68,
+    "measured_available": true,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "RBOT",
+    "b": "SWDA",
+    "modelled_exposure_overlap": 0.5532,
+    "measured_name_overlap_pct_lower_bound": 4.47,
+    "measured_available": true,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "IWQU",
+    "b": "JEQP",
+    "modelled_exposure_overlap": 0.5466,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "JEQP",
+    "b": "XDEQ",
+    "modelled_exposure_overlap": 0.5466,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "RBOT",
+    "b": "VWCE",
+    "modelled_exposure_overlap": 0.5458,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "RBOT",
+    "b": "SPYI",
+    "modelled_exposure_overlap": 0.5306,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "EXCS",
+    "b": "SEDY",
+    "modelled_exposure_overlap": 0.5226,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "IWQU",
+    "b": "RBOT",
+    "modelled_exposure_overlap": 0.5148,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "RBOT",
+    "b": "XDEQ",
+    "modelled_exposure_overlap": 0.5148,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "RBOT",
+    "b": "SEMI",
+    "modelled_exposure_overlap": 0.4618,
+    "measured_name_overlap_pct_lower_bound": 4.68,
+    "measured_available": true,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "FGQI",
+    "b": "IDVY",
+    "modelled_exposure_overlap": 0.4353,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "JEQP",
+    "b": "WTEQ",
+    "modelled_exposure_overlap": 0.4231,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "JEQP",
+    "b": "SMH_UCITS",
+    "modelled_exposure_overlap": 0.4175,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "RBOT",
+    "b": "WTEQ",
+    "modelled_exposure_overlap": 0.4021,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "CNYA",
+    "b": "EIMI",
+    "modelled_exposure_overlap": 0.3844,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "EXCS",
+    "b": "SEMI",
+    "modelled_exposure_overlap": 0.3459,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "EXCS",
+    "b": "SMH_UCITS",
+    "modelled_exposure_overlap": 0.3214,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "SWDA",
+    "b": "WIRE",
+    "modelled_exposure_overlap": 0.3172,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "RBOT",
+    "b": "WIRE",
+    "modelled_exposure_overlap": 0.317,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "IWQU",
+    "b": "ROBG",
+    "modelled_exposure_overlap": 0.3142,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "ROBG",
+    "b": "XDEQ",
+    "modelled_exposure_overlap": 0.3142,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "VWCE",
+    "b": "WIRE",
+    "modelled_exposure_overlap": 0.3138,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "FGQI",
+    "b": "PIKA",
+    "modelled_exposure_overlap": 0.3119,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "SMH_UCITS",
+    "b": "WIRE",
+    "modelled_exposure_overlap": 0.3112,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "SPYI",
+    "b": "WIRE",
+    "modelled_exposure_overlap": 0.311,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "IWQU",
+    "b": "WIRE",
+    "modelled_exposure_overlap": 0.3107,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "WIRE",
+    "b": "XDEQ",
+    "modelled_exposure_overlap": 0.3107,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "CNYA",
+    "b": "FEMD",
+    "modelled_exposure_overlap": 0.3106,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "ROBG",
+    "b": "SPYI",
+    "modelled_exposure_overlap": 0.3078,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "ROBG",
+    "b": "VWCE",
+    "modelled_exposure_overlap": 0.307,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "JEQP",
+    "b": "WIRE",
+    "modelled_exposure_overlap": 0.3048,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "ROBG",
+    "b": "SWDA",
+    "modelled_exposure_overlap": 0.3043,
+    "measured_name_overlap_pct_lower_bound": 0.0,
+    "measured_available": true,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "ROBG",
+    "b": "WTEQ",
+    "modelled_exposure_overlap": 0.3038,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "GDIG",
+    "b": "REMX",
+    "modelled_exposure_overlap": 0.2921,
+    "measured_name_overlap_pct_lower_bound": 0.0,
+    "measured_available": true,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "JEQP",
+    "b": "SEMI",
+    "modelled_exposure_overlap": 0.2874,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "FGQI",
+    "b": "JEQP",
+    "modelled_exposure_overlap": 0.2848,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "EIMI",
+    "b": "SEMI",
+    "modelled_exposure_overlap": 0.283,
+    "measured_name_overlap_pct_lower_bound": 7.38,
+    "measured_available": true,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "SEMI",
+    "b": "WIRE",
+    "modelled_exposure_overlap": 0.2829,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "CNYA",
+    "b": "SEDY",
+    "modelled_exposure_overlap": 0.2763,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "WIRE",
+    "b": "WTEQ",
+    "modelled_exposure_overlap": 0.2749,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "IDVY",
+    "b": "WTEQ",
+    "modelled_exposure_overlap": 0.2721,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "GDIG",
+    "b": "SEDY",
+    "modelled_exposure_overlap": 0.2681,
+    "measured_name_overlap_pct_lower_bound": 0.0,
+    "measured_available": true,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "FGQI",
+    "b": "RBOT",
+    "modelled_exposure_overlap": 0.2655,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "FGQI",
+    "b": "WIRE",
+    "modelled_exposure_overlap": 0.2645,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "EIMI",
+    "b": "SMH_UCITS",
+    "modelled_exposure_overlap": 0.2627,
+    "measured_name_overlap_pct_lower_bound": 10.28,
+    "measured_available": true,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "PIKA",
+    "b": "WTEQ",
+    "modelled_exposure_overlap": 0.2569,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "COPX",
+    "b": "REMX",
+    "modelled_exposure_overlap": 0.2564,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "IDVY",
+    "b": "SPYI",
+    "modelled_exposure_overlap": 0.2482,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "IDVY",
+    "b": "VWCE",
+    "modelled_exposure_overlap": 0.248,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "IDVY",
+    "b": "SWDA",
+    "modelled_exposure_overlap": 0.2472,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "FGQI",
+    "b": "ROBG",
+    "modelled_exposure_overlap": 0.2469,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "IWQU",
+    "b": "PIKA",
+    "modelled_exposure_overlap": 0.2462,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "PIKA",
+    "b": "XDEQ",
+    "modelled_exposure_overlap": 0.2462,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "FEMD",
+    "b": "SEMI",
+    "modelled_exposure_overlap": 0.2394,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "PIKA",
+    "b": "TDIV",
+    "modelled_exposure_overlap": 0.2386,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "PIKA",
+    "b": "SPYI",
+    "modelled_exposure_overlap": 0.236,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "PIKA",
+    "b": "SWDA",
+    "modelled_exposure_overlap": 0.2344,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "PIKA",
+    "b": "VWCE",
+    "modelled_exposure_overlap": 0.2326,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "FEMD",
+    "b": "SMH_UCITS",
+    "modelled_exposure_overlap": 0.2205,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "SMH_UCITS",
+    "b": "VWCE",
+    "modelled_exposure_overlap": 0.2016,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "SMH_UCITS",
+    "b": "SPYI",
+    "modelled_exposure_overlap": 0.1949,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "GRID",
+    "b": "TDIV",
+    "modelled_exposure_overlap": 0.1946,
+    "measured_name_overlap_pct_lower_bound": 0.0,
+    "measured_available": true,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "FGQI",
+    "b": "GRID",
+    "modelled_exposure_overlap": 0.1917,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "SMH_UCITS",
+    "b": "SWDA",
+    "modelled_exposure_overlap": 0.1897,
+    "measured_name_overlap_pct_lower_bound": 5.18,
+    "measured_available": true,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "ROBG",
+    "b": "SMH_UCITS",
+    "modelled_exposure_overlap": 0.1804,
+    "measured_name_overlap_pct_lower_bound": 0.0,
+    "measured_available": true,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "COPX",
+    "b": "TDIV",
+    "modelled_exposure_overlap": 0.1725,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "ROBG",
+    "b": "SEMI",
+    "modelled_exposure_overlap": 0.1725,
+    "measured_name_overlap_pct_lower_bound": 0.0,
+    "measured_available": true,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "GDIG",
+    "b": "TDIV",
+    "modelled_exposure_overlap": 0.1698,
+    "measured_name_overlap_pct_lower_bound": 0.0,
+    "measured_available": true,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "IWQU",
+    "b": "SMH_UCITS",
+    "modelled_exposure_overlap": 0.1696,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "SMH_UCITS",
+    "b": "XDEQ",
+    "modelled_exposure_overlap": 0.1696,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "IDVY",
+    "b": "IWQU",
+    "modelled_exposure_overlap": 0.1688,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "IDVY",
+    "b": "XDEQ",
+    "modelled_exposure_overlap": 0.1688,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "TDIV",
+    "b": "WIRE",
+    "modelled_exposure_overlap": 0.1632,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "EXCS",
+    "b": "VWCE",
+    "modelled_exposure_overlap": 0.157,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "GRID",
+    "b": "IDVY",
+    "modelled_exposure_overlap": 0.1563,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "EXCS",
+    "b": "SPYI",
+    "modelled_exposure_overlap": 0.1559,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "FEMD",
+    "b": "VWCE",
+    "modelled_exposure_overlap": 0.1496,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "EIMI",
+    "b": "VWCE",
+    "modelled_exposure_overlap": 0.149,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "FEMD",
+    "b": "SPYI",
+    "modelled_exposure_overlap": 0.1485,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "ROBG",
+    "b": "TDIV",
+    "modelled_exposure_overlap": 0.1482,
+    "measured_name_overlap_pct_lower_bound": 0.0,
+    "measured_available": true,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "EIMI",
+    "b": "SPYI",
+    "modelled_exposure_overlap": 0.148,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "GRID",
+    "b": "WTEQ",
+    "modelled_exposure_overlap": 0.1469,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "JEQP",
+    "b": "ROBG",
+    "modelled_exposure_overlap": 0.1469,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "SEMI",
+    "b": "VWCE",
+    "modelled_exposure_overlap": 0.1372,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "GRID",
+    "b": "SPYI",
+    "modelled_exposure_overlap": 0.1348,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "GRID",
+    "b": "SWDA",
+    "modelled_exposure_overlap": 0.1339,
+    "measured_name_overlap_pct_lower_bound": 0.0,
+    "measured_available": true,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "SEMI",
+    "b": "SPYI",
+    "modelled_exposure_overlap": 0.1335,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "GRID",
+    "b": "VWCE",
+    "modelled_exposure_overlap": 0.1331,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "GRID",
+    "b": "IWQU",
+    "modelled_exposure_overlap": 0.1326,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "GRID",
+    "b": "XDEQ",
+    "modelled_exposure_overlap": 0.1326,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "IDVY",
+    "b": "PIKA",
+    "modelled_exposure_overlap": 0.1272,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "COPX",
+    "b": "SEDY",
+    "modelled_exposure_overlap": 0.1221,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "SEMI",
+    "b": "SWDA",
+    "modelled_exposure_overlap": 0.1207,
+    "measured_name_overlap_pct_lower_bound": 7.14,
+    "measured_available": true,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "ROBG",
+    "b": "WIRE",
+    "modelled_exposure_overlap": 0.1169,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "IWQU",
+    "b": "SEMI",
+    "modelled_exposure_overlap": 0.1091,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "SEMI",
+    "b": "XDEQ",
+    "modelled_exposure_overlap": 0.1091,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "CNYA",
+    "b": "EXCS",
+    "modelled_exposure_overlap": 0.1076,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "FEMD",
+    "b": "GDIG",
+    "modelled_exposure_overlap": 0.0982,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "EXCS",
+    "b": "RBOT",
+    "modelled_exposure_overlap": 0.0935,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "EIMI",
+    "b": "GDIG",
+    "modelled_exposure_overlap": 0.0922,
+    "measured_name_overlap_pct_lower_bound": 0.0,
+    "measured_available": true,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "RBOT",
+    "b": "TDIV",
+    "modelled_exposure_overlap": 0.0921,
+    "measured_name_overlap_pct_lower_bound": 0.0,
+    "measured_available": true,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "JEQP",
+    "b": "TDIV",
+    "modelled_exposure_overlap": 0.0891,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "SMH_UCITS",
+    "b": "WTEQ",
+    "modelled_exposure_overlap": 0.0876,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "SEDY",
+    "b": "VWCE",
+    "modelled_exposure_overlap": 0.0859,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "SEDY",
+    "b": "SPYI",
+    "modelled_exposure_overlap": 0.0853,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "EIMI",
+    "b": "RBOT",
+    "modelled_exposure_overlap": 0.0759,
+    "measured_name_overlap_pct_lower_bound": 0.0,
+    "measured_available": true,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "CNYA",
+    "b": "SEMI",
+    "modelled_exposure_overlap": 0.0739,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "CNYA",
+    "b": "REMX",
+    "modelled_exposure_overlap": 0.072,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "CNYA",
+    "b": "SMH_UCITS",
+    "modelled_exposure_overlap": 0.0716,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "IDVY",
+    "b": "WIRE",
+    "modelled_exposure_overlap": 0.0703,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "PIKA",
+    "b": "ROBG",
+    "modelled_exposure_overlap": 0.0694,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "EXCS",
+    "b": "WIRE",
+    "modelled_exposure_overlap": 0.0664,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "EXCS",
+    "b": "GDIG",
+    "modelled_exposure_overlap": 0.066,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "FEMD",
+    "b": "RBOT",
+    "modelled_exposure_overlap": 0.0603,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "EIMI",
+    "b": "WIRE",
+    "modelled_exposure_overlap": 0.0539,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "FGQI",
+    "b": "SMH_UCITS",
+    "modelled_exposure_overlap": 0.0449,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "SEMI",
+    "b": "WTEQ",
+    "modelled_exposure_overlap": 0.0444,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "PIKA",
+    "b": "RBOT",
+    "modelled_exposure_overlap": 0.0431,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "EXCS",
+    "b": "ROBG",
+    "modelled_exposure_overlap": 0.043,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "FEMD",
+    "b": "WIRE",
+    "modelled_exposure_overlap": 0.0428,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "JEQP",
+    "b": "PIKA",
+    "modelled_exposure_overlap": 0.0417,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "EXCS",
+    "b": "JEQP",
+    "modelled_exposure_overlap": 0.0402,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "GRID",
+    "b": "ROBG",
+    "modelled_exposure_overlap": 0.0355,
+    "measured_name_overlap_pct_lower_bound": 0.0,
+    "measured_available": true,
+    "model_confidence": "high"
+  },
+  {
+    "a": "SEDY",
+    "b": "TDIV",
+    "modelled_exposure_overlap": 0.0354,
+    "measured_name_overlap_pct_lower_bound": 0.0,
+    "measured_available": true,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "EIMI",
+    "b": "ROBG",
+    "modelled_exposure_overlap": 0.0349,
+    "measured_name_overlap_pct_lower_bound": 0.0,
+    "measured_available": true,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "EIMI",
+    "b": "JEQP",
+    "modelled_exposure_overlap": 0.0326,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "CNYA",
+    "b": "GDIG",
+    "modelled_exposure_overlap": 0.0302,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "REMX",
+    "b": "TDIV",
+    "modelled_exposure_overlap": 0.0298,
+    "measured_name_overlap_pct_lower_bound": 0.0,
+    "measured_available": true,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "FEMD",
+    "b": "ROBG",
+    "modelled_exposure_overlap": 0.0277,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "REMX",
+    "b": "SEDY",
+    "modelled_exposure_overlap": 0.0271,
+    "measured_name_overlap_pct_lower_bound": 0.0,
+    "measured_available": true,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "IDVY",
+    "b": "ROBG",
+    "modelled_exposure_overlap": 0.0268,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "CNYA",
+    "b": "RBOT",
+    "modelled_exposure_overlap": 0.0264,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "FEMD",
+    "b": "JEQP",
+    "modelled_exposure_overlap": 0.0259,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "PIKA",
+    "b": "SEDY",
+    "modelled_exposure_overlap": 0.025,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "FGQI",
+    "b": "SEMI",
+    "modelled_exposure_overlap": 0.0228,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "GRID",
+    "b": "RBOT",
+    "modelled_exposure_overlap": 0.0221,
+    "measured_name_overlap_pct_lower_bound": 0.0,
+    "measured_available": true,
+    "model_confidence": "high"
+  },
+  {
+    "a": "GRID",
+    "b": "JEQP",
+    "modelled_exposure_overlap": 0.0214,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "CNYA",
+    "b": "VWCE",
+    "modelled_exposure_overlap": 0.0188,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "CNYA",
+    "b": "WIRE",
+    "modelled_exposure_overlap": 0.0188,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "CNYA",
+    "b": "SPYI",
+    "modelled_exposure_overlap": 0.0187,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "EIMI",
+    "b": "REMX",
+    "modelled_exposure_overlap": 0.0185,
+    "measured_name_overlap_pct_lower_bound": 0.0,
+    "measured_available": true,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "IDVY",
+    "b": "SEDY",
+    "modelled_exposure_overlap": 0.0181,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "IDVY",
+    "b": "RBOT",
+    "modelled_exposure_overlap": 0.0166,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "IDVY",
+    "b": "JEQP",
+    "modelled_exposure_overlap": 0.0161,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "GRID",
+    "b": "SEDY",
+    "modelled_exposure_overlap": 0.0154,
+    "measured_name_overlap_pct_lower_bound": 0.0,
+    "measured_available": true,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "EXCS",
+    "b": "SWDA",
+    "modelled_exposure_overlap": 0.013,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "FEMD",
+    "b": "REMX",
+    "modelled_exposure_overlap": 0.0126,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "EXCS",
+    "b": "IWQU",
+    "modelled_exposure_overlap": 0.0123,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "EXCS",
+    "b": "XDEQ",
+    "modelled_exposure_overlap": 0.0123,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "CNYA",
+    "b": "ROBG",
+    "modelled_exposure_overlap": 0.0122,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "SEDY",
+    "b": "WIRE",
+    "modelled_exposure_overlap": 0.0122,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "CNYA",
+    "b": "JEQP",
+    "modelled_exposure_overlap": 0.0114,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "GDIG",
+    "b": "VWCE",
+    "modelled_exposure_overlap": 0.0111,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "GDIG",
+    "b": "SPYI",
+    "modelled_exposure_overlap": 0.011,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "SEDY",
+    "b": "SEMI",
+    "modelled_exposure_overlap": 0.0107,
+    "measured_name_overlap_pct_lower_bound": 0.0,
+    "measured_available": true,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "EIMI",
+    "b": "SWDA",
+    "modelled_exposure_overlap": 0.0106,
+    "measured_name_overlap_pct_lower_bound": 0.0,
+    "measured_available": true,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "FGQI",
+    "b": "SEDY",
+    "modelled_exposure_overlap": 0.0105,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "EIMI",
+    "b": "IWQU",
+    "modelled_exposure_overlap": 0.01,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "EIMI",
+    "b": "XDEQ",
+    "modelled_exposure_overlap": 0.01,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "SEDY",
+    "b": "SMH_UCITS",
+    "modelled_exposure_overlap": 0.0087,
+    "measured_name_overlap_pct_lower_bound": 0.0,
+    "measured_available": true,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "FEMD",
+    "b": "SWDA",
+    "modelled_exposure_overlap": 0.0084,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "FEMD",
+    "b": "IWQU",
+    "modelled_exposure_overlap": 0.0079,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "FEMD",
+    "b": "XDEQ",
+    "modelled_exposure_overlap": 0.0079,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "CNYA",
+    "b": "SWDA",
+    "modelled_exposure_overlap": 0.0037,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "CNYA",
+    "b": "IWQU",
+    "modelled_exposure_overlap": 0.0035,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "CNYA",
+    "b": "XDEQ",
+    "modelled_exposure_overlap": 0.0035,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "CNYA",
+    "b": "COPX",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "CNYA",
+    "b": "FGQI",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "CNYA",
+    "b": "GRID",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "CNYA",
+    "b": "IDVY",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "CNYA",
+    "b": "IPRP",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "CNYA",
+    "b": "PIKA",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "CNYA",
+    "b": "SPYJ",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "CNYA",
+    "b": "TDIV",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "CNYA",
+    "b": "WTEQ",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "COPX",
+    "b": "EIMI",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "COPX",
+    "b": "EXCS",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "COPX",
+    "b": "FEMD",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "COPX",
+    "b": "FGQI",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "COPX",
+    "b": "GRID",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "COPX",
+    "b": "IDVY",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "COPX",
+    "b": "IPRP",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "COPX",
+    "b": "IWQU",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "COPX",
+    "b": "JEQP",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "COPX",
+    "b": "PIKA",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "COPX",
+    "b": "RBOT",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "COPX",
+    "b": "ROBG",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "COPX",
+    "b": "SEMI",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "COPX",
+    "b": "SMH_UCITS",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "COPX",
+    "b": "SPYI",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "COPX",
+    "b": "SPYJ",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "COPX",
+    "b": "SWDA",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "COPX",
+    "b": "VWCE",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "COPX",
+    "b": "WIRE",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "COPX",
+    "b": "WTEQ",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "COPX",
+    "b": "XDEQ",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "EIMI",
+    "b": "FGQI",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "EIMI",
+    "b": "GRID",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": 0.0,
+    "measured_available": true,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "EIMI",
+    "b": "IDVY",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "EIMI",
+    "b": "IPRP",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "EIMI",
+    "b": "PIKA",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "EIMI",
+    "b": "SPYJ",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "EIMI",
+    "b": "TDIV",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": 0.0,
+    "measured_available": true,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "EIMI",
+    "b": "WTEQ",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "EXCS",
+    "b": "FGQI",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "EXCS",
+    "b": "GRID",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "EXCS",
+    "b": "IDVY",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "EXCS",
+    "b": "IPRP",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "EXCS",
+    "b": "PIKA",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "EXCS",
+    "b": "REMX",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "EXCS",
+    "b": "SPYJ",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "EXCS",
+    "b": "TDIV",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "EXCS",
+    "b": "WTEQ",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "FEMD",
+    "b": "FGQI",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "FEMD",
+    "b": "GRID",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "FEMD",
+    "b": "IDVY",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "FEMD",
+    "b": "IPRP",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "FEMD",
+    "b": "PIKA",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "FEMD",
+    "b": "SPYJ",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "FEMD",
+    "b": "TDIV",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "FEMD",
+    "b": "WTEQ",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "FGQI",
+    "b": "GDIG",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "FGQI",
+    "b": "IPRP",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "FGQI",
+    "b": "REMX",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "FGQI",
+    "b": "SPYJ",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "GDIG",
+    "b": "GRID",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": 0.0,
+    "measured_available": true,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "GDIG",
+    "b": "IDVY",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "GDIG",
+    "b": "IPRP",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "GDIG",
+    "b": "IWQU",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "GDIG",
+    "b": "JEQP",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "GDIG",
+    "b": "PIKA",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "GDIG",
+    "b": "RBOT",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": 0.0,
+    "measured_available": true,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "GDIG",
+    "b": "ROBG",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": 0.0,
+    "measured_available": true,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "GDIG",
+    "b": "SEMI",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": 0.0,
+    "measured_available": true,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "GDIG",
+    "b": "SMH_UCITS",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": 0.0,
+    "measured_available": true,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "GDIG",
+    "b": "SPYJ",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "GDIG",
+    "b": "SWDA",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": 0.0,
+    "measured_available": true,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "GDIG",
+    "b": "WIRE",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "GDIG",
+    "b": "WTEQ",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "GDIG",
+    "b": "XDEQ",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "GRID",
+    "b": "IPRP",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "high"
+  },
+  {
+    "a": "GRID",
+    "b": "REMX",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": 0.0,
+    "measured_available": true,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "GRID",
+    "b": "SEMI",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": 0.0,
+    "measured_available": true,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "GRID",
+    "b": "SMH_UCITS",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": 0.0,
+    "measured_available": true,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "GRID",
+    "b": "SPYJ",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "high"
+  },
+  {
+    "a": "IDVY",
+    "b": "IPRP",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "IDVY",
+    "b": "REMX",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "IDVY",
+    "b": "SEMI",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "IDVY",
+    "b": "SMH_UCITS",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "IDVY",
+    "b": "SPYJ",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "IPRP",
+    "b": "IWQU",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "IPRP",
+    "b": "JEQP",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "IPRP",
+    "b": "PIKA",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "IPRP",
+    "b": "RBOT",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "high"
+  },
+  {
+    "a": "IPRP",
+    "b": "REMX",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "IPRP",
+    "b": "ROBG",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "high"
+  },
+  {
+    "a": "IPRP",
+    "b": "SEDY",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "IPRP",
+    "b": "SEMI",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "IPRP",
+    "b": "SMH_UCITS",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "IPRP",
+    "b": "SPYI",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "IPRP",
+    "b": "SPYJ",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "high"
+  },
+  {
+    "a": "IPRP",
+    "b": "SWDA",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "IPRP",
+    "b": "TDIV",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "IPRP",
+    "b": "VWCE",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "IPRP",
+    "b": "WIRE",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "IPRP",
+    "b": "WTEQ",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "IPRP",
+    "b": "XDEQ",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "IWQU",
+    "b": "REMX",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "IWQU",
+    "b": "SEDY",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "IWQU",
+    "b": "SPYJ",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "JEQP",
+    "b": "REMX",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "JEQP",
+    "b": "SEDY",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "JEQP",
+    "b": "SPYJ",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "PIKA",
+    "b": "REMX",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "PIKA",
+    "b": "SEMI",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "PIKA",
+    "b": "SMH_UCITS",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "PIKA",
+    "b": "SPYJ",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "RBOT",
+    "b": "REMX",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": 0.0,
+    "measured_available": true,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "RBOT",
+    "b": "SEDY",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": 0.0,
+    "measured_available": true,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "RBOT",
+    "b": "SPYJ",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "high"
+  },
+  {
+    "a": "REMX",
+    "b": "ROBG",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": 0.0,
+    "measured_available": true,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "REMX",
+    "b": "SEMI",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": 0.0,
+    "measured_available": true,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "REMX",
+    "b": "SMH_UCITS",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": 0.0,
+    "measured_available": true,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "REMX",
+    "b": "SPYI",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "REMX",
+    "b": "SPYJ",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "REMX",
+    "b": "SWDA",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": 0.0,
+    "measured_available": true,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "REMX",
+    "b": "VWCE",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "REMX",
+    "b": "WIRE",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "REMX",
+    "b": "WTEQ",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "REMX",
+    "b": "XDEQ",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "ROBG",
+    "b": "SEDY",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": 0.0,
+    "measured_available": true,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "ROBG",
+    "b": "SPYJ",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "high"
+  },
+  {
+    "a": "SEDY",
+    "b": "SPYJ",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "SEDY",
+    "b": "SWDA",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": 0.0,
+    "measured_available": true,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "SEDY",
+    "b": "WTEQ",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "SEDY",
+    "b": "XDEQ",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "SEMI",
+    "b": "SPYJ",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "SEMI",
+    "b": "TDIV",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": 0.0,
+    "measured_available": true,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "SMH_UCITS",
+    "b": "SPYJ",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "SMH_UCITS",
+    "b": "TDIV",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": 0.0,
+    "measured_available": true,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "SPYI",
+    "b": "SPYJ",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "SPYJ",
+    "b": "SWDA",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "SPYJ",
+    "b": "TDIV",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "SPYJ",
+    "b": "VWCE",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "SPYJ",
+    "b": "WIRE",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "medium"
+  },
+  {
+    "a": "SPYJ",
+    "b": "WTEQ",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  },
+  {
+    "a": "SPYJ",
+    "b": "XDEQ",
+    "modelled_exposure_overlap": 0.0,
+    "measured_name_overlap_pct_lower_bound": null,
+    "measured_available": false,
+    "model_confidence": "low"
+  }
+]

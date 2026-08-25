@@ -1,0 +1,151 @@
+{
+  "_comment": "Phase 4 judgement layer. Each 0-10 sub-score is a JUDGEMENT, but every one carries the evidence it rests on and a confidence flag. Weights are fixed by the brief. Risk axes are scored separately and are NOT netted into the composite - by design, so a high-score/high-risk bucket cannot hide.",
+  "weights": {
+    "structural_demand": 0.25,
+    "valuation": 0.20,
+    "moat_supply_constraint": 0.15,
+    "diversification_benefit": 0.15,
+    "geopolitical_resilience": 0.10,
+    "earnings_quality": 0.10,
+    "investability_etf_quality": 0.05
+  },
+  "risk_axes": ["hype_risk", "drawdown_risk", "cyclicality", "china_dependency",
+                "us_megacap_dependency", "commodity_dependency", "interest_rate_sensitivity"],
+  "buckets": {
+    "global_quality_growth": {
+      "label": "1. Global / Developed Quality Growth",
+      "primary_etfs": ["SWDA", "VWCE", "SPYI", "IWQU", "XDEQ"],
+      "scores": {
+        "structural_demand": {"v": 8, "c": "high", "why": "Broadest claim on global corporate earnings growth; the quality screen (high ROE, low leverage, stable earnings) selects the compounders. Demand is not in question - the price is."},
+        "valuation": {"v": 4, "c": "medium", "why": "MSCI World at 18.5-19.4x forward and ~22.9x trailing (macro_facts.valuation). Stretched against history. Quality factor typically trades at a further premium to that."},
+        "moat_supply_constraint": {"v": 8, "c": "high", "why": "The MSCI Sector Neutral Quality methodology is literally a moat screen. Sector-neutrality means it does not become a tech fund."},
+        "diversification_benefit": {"v": 3, "c": "high", "why": "This IS the concentration. 72.03% USA, NVIDIA 5.18% + Apple 5.07% + Microsoft 3.66% = 13.9% in three names at index level. Adding it does not diversify anything, it defines the baseline."},
+        "geopolitical_resilience": {"v": 6, "c": "medium", "why": "Developed-market rule of law, but a 72% single-country weight is itself a geopolitical concentration - US policy, tax and dollar risk all in one."},
+        "earnings_quality": {"v": 9, "c": "high", "why": "Selected on exactly this."},
+        "investability_etf_quality": {"v": 10, "c": "high", "why": "0.14-0.25% TER, EUR 5bn to 127bn AUM, every venue, every broker, Acc share classes throughout."}
+      },
+      "risks": {"hype_risk": 6, "drawdown_risk": 6, "cyclicality": 5, "china_dependency": 1,
+                "us_megacap_dependency": 10, "commodity_dependency": 1, "interest_rate_sensitivity": 5}
+    },
+    "em_broad": {
+      "label": "2. Emerging Markets broad",
+      "primary_etfs": ["EIMI", "XMME", "AEEM", "EXCS"],
+      "scores": {
+        "structural_demand": {"v": 8, "c": "medium", "why": "Demographics, domestic consumption formation, and an EM earnings base now genuinely led by semiconductors and hardware (TSMC, Samsung, SK hynix are the top three of EIMI) rather than commodities."},
+        "valuation": {"v": 9, "c": "medium", "why": "STRONGEST valuation signal in the dataset: MSCI EM at 11.7x forward, a ~40% discount to DM at 19.4x against a long-run average discount nearer 25%. Below the 10-year average of 12.2x."},
+        "moat_supply_constraint": {"v": 4, "c": "medium", "why": "Index-level, most EM constituents are price-takers. The exception is large: TSMC + Samsung + SK hynix are ~27% of EIMI's top holdings and are the opposite of price-takers."},
+        "diversification_benefit": {"v": 8, "c": "high", "why": "Real currency, policy-cycle and regional diversification against a US-dominated core. Distinct earnings drivers."},
+        "geopolitical_resilience": {"v": 4, "c": "medium", "why": "~28% China plus ~17.5% Taiwan. The Taiwan Strait is the single largest tail risk in the whole portfolio and it sits inside the 'diversifier'."},
+        "earnings_quality": {"v": 5, "c": "medium", "why": "Mixed. State-owned banks and commodity names sit next to world-class semiconductor manufacturers."},
+        "investability_etf_quality": {"v": 9, "c": "high", "why": "0.18% TER, EUR 33bn, 3,061 holdings, Acc, physically replicated, on every venue."}
+      },
+      "risks": {"hype_risk": 2, "drawdown_risk": 7, "cyclicality": 7, "china_dependency": 8,
+                "us_megacap_dependency": 1, "commodity_dependency": 5, "interest_rate_sensitivity": 6}
+    },
+    "china_asia_industrial": {
+      "label": "3. China / Asia Industrial Growth",
+      "primary_etfs": ["CNYA", "ASHR_UCITS", "IFFF"],
+      "scores": {
+        "structural_demand": {"v": 8, "c": "medium", "why": "The industrial capability is not in doubt: EV and battery supply chain, industrial robots, power equipment, rare-earth processing. CNYA's disclosed sectors put ~32% in electronic technology + producer manufacturing."},
+        "valuation": {"v": 8, "c": "low", "why": "A-shares have persistently traded at a discount to both DM and to the broader EM aggregate. FLAGGED: a current A-share P/E was NOT retrieved in this session. This sub-score rests on the general EM discount and is the weakest-evidenced score in the table."},
+        "moat_supply_constraint": {"v": 6, "c": "medium", "why": "Genuine scale and supply-chain depth, in some segments (magnets, refining, batteries) a near-monopoly. Offset hard by domestic price wars that transfer the moat's value to customers, not shareholders."},
+        "diversification_benefit": {"v": 8, "c": "medium", "why": "Onshore A-shares have historically shown low correlation to US equities - a genuinely different driver, not a repackaged one."},
+        "geopolitical_resilience": {"v": 2, "c": "high", "why": "Lowest score in the table and deservedly. Export controls in both directions, Taiwan, sanctions risk, capital-account restrictions, and the possibility of foreign holdings being made unmarketable overnight."},
+        "earnings_quality": {"v": 3, "c": "medium", "why": "SOE governance, minority-shareholder treatment, and an accounting environment that has repeatedly surprised foreign owners. Finance is ~22% of CNYA."},
+        "investability_etf_quality": {"v": 6, "c": "medium", "why": "CNYA: 0.40% TER, EUR 2.4bn, iShares - a Directa PAC issuer. The Harvest CSI300 alternative is dominated on both cost (0.65%) and size (EUR 304m)."}
+      },
+      "risks": {"hype_risk": 3, "drawdown_risk": 9, "cyclicality": 8, "china_dependency": 10,
+                "us_megacap_dependency": 0, "commodity_dependency": 4, "interest_rate_sensitivity": 4}
+    },
+    "semiconductors": {
+      "label": "4. Semiconductors / Semiconductor Equipment",
+      "primary_etfs": ["SEMI", "SMH_UCITS"],
+      "scores": {
+        "structural_demand": {"v": 10, "c": "high", "why": "The strongest demand evidence in the dataset. WFE USD 135.2bn in 2026 (+9%), total equipment forecast USD 156bn in 2027 and USD 229bn in 2028; DRAM equipment +39% and NAND +30.7% in 2026."},
+        "valuation": {"v": 2, "c": "medium", "why": "The counterweight, and it is severe. ASML at ~38-40x forward against a ~28.7x sector average; Lam Research at 41x forward in February 2026 and 65-76x trailing by mid-year after a ~138% six-month run. The 2028 equipment forecast implies +47% over 2027 - forecasts that steep are what cycle peaks look like."},
+        "moat_supply_constraint": {"v": 10, "c": "high", "why": "The genuine article: an EUV monopoly, a leading-edge foundry duopoly, and a three-firm oligopoly in deposition/etch. No other bucket has this."},
+        "diversification_benefit": {"v": 2, "c": "high", "why": "Near-zero. NVIDIA, Broadcom, TSMC and Samsung are already among the largest positions in both the DM core and the EM sleeve. A semiconductor position mostly re-buys what the portfolio already owns."},
+        "geopolitical_resilience": {"v": 3, "c": "high", "why": "Taiwan manufacturing concentration plus an export-control regime that is now a standing instrument of policy on both sides."},
+        "earnings_quality": {"v": 7, "c": "medium", "why": "Very high margins at the top of the cycle, and deeply cyclical - memory in particular has repeatedly gone from record margins to losses inside eight quarters."},
+        "investability_etf_quality": {"v": 8, "c": "high", "why": "SEMI (IE000I8KRLL9): 0.35% TER, 313 holdings, ACWI IMI universe including the Japanese and Dutch equipment names. SMH at the same TER holds 26 US-listed names with ~71% in the top ten."}
+      },
+      "risks": {"hype_risk": 10, "drawdown_risk": 9, "cyclicality": 10, "china_dependency": 5,
+                "us_megacap_dependency": 8, "commodity_dependency": 2, "interest_rate_sensitivity": 7}
+    },
+    "robotics_automation": {
+      "label": "5. Robotics / Industrial Automation",
+      "primary_etfs": ["ROBG", "RBOT"],
+      "scores": {
+        "structural_demand": {"v": 8, "c": "medium", "why": "Labour scarcity in DM and North Asia, reshoring capex, and humanoid/cobot optionality on top of a real installed-base replacement cycle."},
+        "valuation": {"v": 4, "c": "low", "why": "RBOT at 34.5x trailing. ROBO's valuation was NOT retrieved - a gap. Japanese automation names have historically been cheaper than the US-listed thematic basket, but that is inference, not data."},
+        "moat_supply_constraint": {"v": 7, "c": "medium", "why": "Harmonic Drive in precision strain-wave reducers and Fanuc in CNC/industrial robots are real bottlenecks with decades-long process know-how. Being competed hard by Chinese entrants (Leaderdrive, Estun) at the low end."},
+        "diversification_benefit": {"v": 5, "c": "high", "why": "SPLIT VERDICT, and this is the decisive finding of the bucket. ROBO (46.5% industrials, near-equal weight, Harmonic Drive / Fanuc / Zebra) genuinely diversifies. RBOT (73.25% technology, top holdings Snap, Xiaomi, Qualcomm, AMD, NVIDIA, Apple) does not - it is a mega-cap tech fund wearing a robotics label."},
+        "geopolitical_resilience": {"v": 6, "c": "medium", "why": "Japan/Germany/US manufacturing base, but heavily exposed to Chinese end-demand and to Chinese domestic substitution."},
+        "earnings_quality": {"v": 6, "c": "medium", "why": "Solid Japanese industrial balance sheets, but order books swing violently with the capex cycle."},
+        "investability_etf_quality": {"v": 4, "c": "high", "why": "The weakest investability in the table. The honest product (ROBO) costs 0.80% - double RBOT - and AUM was not retrieved for either. The cheap product is not the thing."}
+      },
+      "risks": {"hype_risk": 7, "drawdown_risk": 8, "cyclicality": 9, "china_dependency": 6,
+                "us_megacap_dependency": 4, "commodity_dependency": 2, "interest_rate_sensitivity": 6}
+    },
+    "electrification_grid": {
+      "label": "6. Electrification / Grid Infrastructure",
+      "primary_etfs": ["GRID", "WIRE", "PIKA"],
+      "scores": {
+        "structural_demand": {"v": 10, "c": "medium", "why": "Four independent demand streams stacking on one constrained asset base: datacentre load growth, vehicle electrification, heat/industrial electrification, and a replacement cycle on grids largely built in the 1960s-1980s. Unlike the AI-compute thesis, this one does not require any particular model architecture to win."},
+        "valuation": {"v": 6, "c": "low", "why": "Electrical-equipment industrials have re-rated substantially but nowhere near semicap multiples. FLAGGED: no fund-level P/E was retrieved for GRID or WIRE. This is a material gap and the sub-score is inference."},
+        "moat_supply_constraint": {"v": 8, "c": "medium", "why": "The supply constraint is physical and documented in industry practice: HV transformer, switchgear and HVDC lead times run to years, and the oligopoly (Hitachi Energy, Siemens Energy, GE Vernova, Schneider, ABB, Prysmian, Nexans) cannot be entered quickly - grid components are safety-certified, utility-qualified and relationship-sold."},
+        "diversification_benefit": {"v": 8, "c": "high", "why": "GRID's top ten - Schneider, Eaton, Johnson Controls, ABB, Quanta, National Grid, Prysmian, Hubbell, nVent, Terna - contains ZERO AI mega-caps and zero semiconductors. This is the rare theme that is adjacent to the AI build-out without re-buying it."},
+        "geopolitical_resilience": {"v": 8, "c": "medium", "why": "Highest in the table. Grid build-out is domestic policy in every bloc simultaneously - US, EU, China, India - and is not export-control exposed the way semiconductors are."},
+        "earnings_quality": {"v": 7, "c": "medium", "why": "Multi-year backlogs, regulated or quasi-regulated end customers, real pricing power currently. Utilities inside the index add rate-regulated stability and rate sensitivity at once."},
+        "investability_etf_quality": {"v": 5, "c": "medium", "why": "The weak link. GRID: 0.63% TER, EUR 2.3bn, ~60% in ten names - and First Trust does not appear on Directa's PAC issuer list. WIRE: 0.35% TER and a Directa PAC issuer, but listed 2026-04-22 with unknown AUM and no track record. PIKA: USD 49m and three months old."}
+      },
+      "risks": {"hype_risk": 5, "drawdown_risk": 6, "cyclicality": 6, "china_dependency": 3,
+                "us_megacap_dependency": 2, "commodity_dependency": 5, "interest_rate_sensitivity": 7}
+    },
+    "critical_materials": {
+      "label": "7. Critical Materials / Copper / Rare Earths / Magnets",
+      "primary_etfs": ["COPX", "REMX", "GDIG"],
+      "scores": {
+        "structural_demand": {"v": 9, "c": "medium", "why": "Refined copper deficit of ~330kt in 2026 after ~800kt/yr of supply outages; NdFeB magnets consume ~90% of rare-earth demand by value and sit in every EV motor, wind turbine and industrial servo."},
+        "valuation": {"v": 4, "c": "medium", "why": "The deficit is not an undiscovered fact. Copper has already traded into a USD 12,000-14,500/t range and the equities have re-rated with it. Buying a widely-forecast deficit after the re-rating is a materially worse trade than buying it before."},
+        "moat_supply_constraint": {"v": 7, "c": "high", "why": "Orebody scarcity and 10-15 year permitting timelines are real and unfakeable. But miners sell an undifferentiated commodity - the constraint accrues to the price, not reliably to the shareholder."},
+        "diversification_benefit": {"v": 9, "c": "high", "why": "Highest in the table. Driven by physical supply and inventory, not by discount rates or software margins. Genuinely different behaviour in a growth drawdown."},
+        "geopolitical_resilience": {"v": 5, "c": "medium", "why": "Cuts both ways. Chinese control of >80% of refining and ~90% of sintered NdFeB is precisely why the West is paying for alternatives - and precisely why Chinese policy can crush a Western project's economics by releasing supply."},
+        "earnings_quality": {"v": 2, "c": "high", "why": "Lowest in the table. Chronic capex overruns, no pricing power, serial equity dilution at juniors, and reserve write-downs. The sector's long-run return on capital is poor."},
+        "investability_etf_quality": {"v": 4, "c": "low", "why": "Genuinely bad. COPX has an UNRESOLVED TER conflict (0.55% vs 0.90%) and Global X is not on Directa's PAC issuer list. REMX is misnamed relative to the thesis - its largest positions include Pilbara and Liontown (LITHIUM) and Iluka (mineral sands), i.e. Australian junior MINING, not refining or magnets. GDIG is ~10% gold. NO UCITS ETF IN THIS UNIVERSE CLEANLY ISOLATES THE PROCESSING / REFINING / MAGNET BOTTLENECK."}
+      },
+      "risks": {"hype_risk": 6, "drawdown_risk": 10, "cyclicality": 10, "china_dependency": 7,
+                "us_megacap_dependency": 0, "commodity_dependency": 10, "interest_rate_sensitivity": 5}
+    },
+    "dividend_value": {
+      "label": "8. Dividend / Value as counterweight",
+      "primary_etfs": ["IDVY", "TDIV", "WTEQ", "FGQI", "SEDY", "FEMD"],
+      "scores": {
+        "structural_demand": {"v": 4, "c": "high", "why": "Weakest in the table, and this is the answer to the brief's central hypothesis. The constituents - eurozone banks, utilities, telecoms, oil majors, tobacco-adjacent staples - have no secular volume growth. SEDY's 5-year annualised total return of 4.06% against a 1-year of 21.59% is the empirical proof: the long record is poor and the recent number is a value/commodity rebound."},
+        "valuation": {"v": 9, "c": "high", "why": "Genuinely cheap and measured, not asserted: IDVY at 11.5x trailing earnings and 1.14x book with a 4.27% trailing distribution yield."},
+        "moat_supply_constraint": {"v": 4, "c": "medium", "why": "Yield-ranked selection actively selects AGAINST moats - a high yield is often the market pricing terminal decline. Neither the EURO STOXX Select Dividend 30 nor the DJ EM Select Dividend index applies a profitability gate."},
+        "diversification_benefit": {"v": 7, "c": "high", "why": "Real factor diversification against a quality-growth core, plus a Europe/EM regional tilt. This is the honest reason to hold some of it."},
+        "geopolitical_resilience": {"v": 7, "c": "medium", "why": "European names are domestically regulated and not export-control exposed. SEDY is a different story - Chinese state banks and Petrobras carry state-interference risk directly."},
+        "earnings_quality": {"v": 5, "c": "medium", "why": "Bank earnings are rate-cycle earnings. TDIV's 5.87% forward yield is high enough that payout sustainability needs checking - a check this project could not perform."},
+        "investability_etf_quality": {"v": 8, "c": "high", "why": "Cheap and liquid across the board (0.38-0.65%), all on Directa PAC issuers. The caveat is IDVY's THIRTY holdings - single-stock risk is structural there, not incidental."}
+      },
+      "risks": {"hype_risk": 1, "drawdown_risk": 6, "cyclicality": 8, "china_dependency": 3,
+                "us_megacap_dependency": 1, "commodity_dependency": 6, "interest_rate_sensitivity": 8}
+    },
+    "real_assets": {
+      "label": "9. Real Estate / Infrastructure as diversifier",
+      "primary_etfs": ["IPRP", "SPYJ", "INFR"],
+      "scores": {
+        "structural_demand": {"v": 5, "c": "medium", "why": "Split. European offices face a structural demand problem, and European demographics do not support broad residential rent growth. Logistics and data-centre-adjacent property do. The broad index owns all of it."},
+        "valuation": {"v": 6, "c": "low", "why": "European REITs de-rated hard through the rate cycle, so the entry point is better than in 2021. But IPRP yielding only 2.84% - on a fund whose index is literally named 'Dividend+' - is a warning sign, meaning payouts were cut or prices have already recovered."},
+        "moat_supply_constraint": {"v": 5, "c": "medium", "why": "Planning constraints are a real moat in prime locations and worth nothing in commodity office stock."},
+        "diversification_benefit": {"v": 7, "c": "medium", "why": "Genuine diversification against an equity growth core, though the correlation rises exactly in the drawdowns where it is wanted."},
+        "geopolitical_resilience": {"v": 8, "c": "high", "why": "Physically immovable, domestically regulated, not trade-exposed."},
+        "earnings_quality": {"v": 5, "c": "medium", "why": "Leverage-driven. Earnings are a spread between cap rates and funding costs, which is fragile by construction."},
+        "investability_etf_quality": {"v": 7, "c": "medium", "why": "IPRP 0.40%/EUR 862m and SPYJ 0.40%/EUR 330m are both workable. INFR could not be scored at all - its TER was not retrieved."}
+      },
+      "risks": {"hype_risk": 1, "drawdown_risk": 8, "cyclicality": 7, "china_dependency": 1,
+                "us_megacap_dependency": 1, "commodity_dependency": 2, "interest_rate_sensitivity": 10}
+    }
+  }
+}

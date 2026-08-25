@@ -1,0 +1,4 @@
+research/raw/http_cache/
+research/raw/fetch_log.json
+__pycache__/
+*.pyc

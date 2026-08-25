@@ -1,0 +1,63 @@
+{
+  "bucket": "china_asia",
+  "bucket_label": "China / Asia Industrial Growth",
+  "etfs": [
+    {
+      "id": "CNYA", "name": "iShares MSCI China A UCITS ETF USD (Acc)",
+      "isin": "IE00BQT3WG13", "ticker": "CNYA / IASH", "provider": "iShares (BlackRock)",
+      "index": "MSCI China A Inclusion", "ucits": true, "domicile": "IE",
+      "ter":       {"v": 0.40,  "s": "S1", "d": "2026-08-25", "dd": "2026-08", "c": "medium"},
+      "aum_eur_m": {"v": 2391,  "s": "S1", "d": "2026-08-25", "dd": "2026-08", "c": "medium"},
+      "dist_policy":{"v": "Acc","s": "S1", "d": "2026-08-25", "dd": "2026-08", "c": "high"},
+      "replication":{"v": "physical", "s": "S2", "d": "2026-08-25", "dd": "2026-08", "c": "medium"},
+      "n_holdings": {"v": null, "s": null, "d": "2026-08-25", "dd": null, "c": "missing"},
+      "inception": {"v": "2015", "s": "S1", "d": "2026-08-25", "dd": "2026-08", "c": "low"},
+      "trade_ccy": ["EUR", "USD"], "exchanges": ["Xetra", "Borsa Italiana", "LSE"],
+      "country_weights": {"v": {"CN": 100.0}, "s": "S8", "d": "2026-08-25", "dd": "2026-08", "c": "high"},
+      "sector_weights": {"v": {"Finance": 21.95, "ElectronicTechnology": 16.23, "ProducerManufacturing": 15.55},
+                         "s": "S4", "d": "2026-08-25", "dd": "2025-11", "c": "low",
+                         "note": "STALE - data date is 2025-11, nine months before the retrieval date. Scheme is the TradingView/FactSet sector taxonomy, not GICS. Top 3 only."},
+      "top_holdings": {"v": null, "s": null, "d": "2026-08-25", "dd": null, "c": "missing"},
+      "metrics": {},
+      "role": "china_onshore",
+      "segment_note": "A-shares. This is the ONSHORE market: domestic industrials, electronic technology, batteries, capital goods, domestic financials. Structurally different from the offshore MSCI China index, which is dominated by Tencent/Alibaba internet names held through VIE structures. ~32% of this fund's disclosed sectors sit in electronic technology + producer manufacturing, which is the industrial-growth exposure the brief asks for."
+    },
+    {
+      "id": "ASHR_UCITS", "name": "Xtrackers Harvest CSI 300 UCITS ETF 1D",
+      "isin": "LU0875160326", "ticker": "XCHA / ASHR", "provider": "Xtrackers (DWS) / Harvest",
+      "index": "CSI 300", "ucits": true, "domicile": "LU",
+      "ter":       {"v": 0.65,  "s": "S1", "d": "2026-08-25", "dd": "2026-08", "c": "medium"},
+      "aum_eur_m": {"v": 304,   "s": "S1", "d": "2026-08-25", "dd": "2026-08", "c": "medium"},
+      "dist_policy":{"v": "Dist","s": "S1", "d": "2026-08-25", "dd": "2026-08", "c": "high"},
+      "replication":{"v": "physical_direct_RQFII", "s": "S14", "d": "2026-08-25", "dd": "2026-08", "c": "low"},
+      "n_holdings": {"v": 300, "s": "S14", "d": "2026-08-25", "dd": "2026-08", "c": "medium", "note": "By index definition."},
+      "inception": {"v": "2014", "s": "S1", "d": "2026-08-25", "dd": "2026-08", "c": "low"},
+      "trade_ccy": ["EUR", "USD"], "exchanges": ["Xetra", "Borsa Italiana"],
+      "country_weights": {"v": {"CN": 100.0}, "s": "S14", "d": "2026-08-25", "dd": "2026-08", "c": "high"},
+      "sector_weights": {"v": null, "s": null, "d": "2026-08-25", "dd": null, "c": "missing"},
+      "top_holdings": {"v": null, "s": null, "d": "2026-08-25", "dd": null, "c": "missing"},
+      "metrics": {},
+      "role": "china_onshore",
+      "segment_note": "Pure onshore A-share large cap. Higher TER and far smaller AUM than CNYA with materially overlapping exposure - dominated on cost and liquidity."
+    },
+    {
+      "id": "IFFF", "name": "iShares MSCI AC Far East ex-Japan UCITS ETF USD (Dist)",
+      "isin": "IE00B0M63730", "ticker": "IFFF / IDFF", "provider": "iShares (BlackRock)",
+      "index": "MSCI AC Far East ex Japan", "ucits": true, "domicile": "IE",
+      "ter":       {"v": 0.74,  "s": "S1", "d": "2026-08-25", "dd": "2026-08", "c": "medium"},
+      "aum_eur_m": {"v": 1633,  "s": "S1", "d": "2026-08-25", "dd": "2026-08", "c": "medium"},
+      "dist_policy":{"v": "Dist","s": "S1", "d": "2026-08-25", "dd": "2026-08", "c": "high"},
+      "replication":{"v": "physical", "s": "S2", "d": "2026-08-25", "dd": "2026-08", "c": "low"},
+      "n_holdings": {"v": null, "s": null, "d": "2026-08-25", "dd": null, "c": "missing"},
+      "inception": {"v": "2005-10-28", "s": "S1", "d": "2026-08-25", "dd": "2026-08", "c": "medium"},
+      "trade_ccy": ["EUR", "USD"], "exchanges": ["Xetra", "Borsa Italiana", "LSE", "Euronext"],
+      "country_weights": {"v": null, "s": null, "d": "2026-08-25", "dd": null, "c": "missing",
+                          "note": "Structurally China + Taiwan + Korea + HK + Singapore. Overlaps heavily with the China and EM sleeves; adds no distinct exposure at a 0.74% TER."},
+      "sector_weights": {"v": null, "s": null, "d": "2026-08-25", "dd": null, "c": "missing"},
+      "top_holdings": {"v": null, "s": null, "d": "2026-08-25", "dd": null, "c": "missing"},
+      "metrics": {},
+      "role": "asia_broad",
+      "note": "An Acc share class exists: IE00BKPX3K41."
+    }
+  ]
+}

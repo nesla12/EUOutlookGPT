@@ -1,0 +1,10 @@
+bucket,label,primary_etfs,structural_demand,valuation,moat_supply_constraint,diversification_benefit,geopolitical_resilience,earnings_quality,investability_etf_quality,composite_score,evidence_confidence,hype_risk,drawdown_risk,cyclicality,china_dependency,us_megacap_dependency,commodity_dependency,interest_rate_sensitivity,risk_sum,etr_low_pct,etr_high_pct,etr_uncertainty_width_pct
+electrification_grid,6. Electrification / Grid Infrastructure,GRID|WIRE|PIKA,10,6,8,8,8,7,5,7.85,0.653,5,6,6,3,2,5,7,34,5.5,14.0,8.5
+em_broad,2. Emerging Markets broad,EIMI|XMME|AEEM|EXCS,8,9,4,8,4,5,9,6.95,0.736,2,7,7,8,1,5,6,36,8.5,14.7,6.2
+china_asia_industrial,3. China / Asia Industrial Growth,CNYA|ASHR_UCITS|IFFF,8,8,6,8,2,3,6,6.5,0.637,3,9,8,10,0,4,4,38,5.0,15.0,10.0
+global_quality_growth,1. Global / Developed Quality Growth,SWDA|VWCE|SPYI|IWQU|XDEQ,8,4,8,3,6,9,10,6.45,0.901,6,6,5,1,10,1,5,34,3.9,9.3,5.4
+critical_materials,7. Critical Materials / Copper / Rare Earths / Magnets,COPX|REMX|GDIG,9,4,7,9,5,2,4,6.35,0.786,6,10,10,7,0,10,5,48,0.5,13.0,12.5
+semiconductors,4. Semiconductors / Semiconductor Equipment,SEMI|SMH_UCITS,10,2,10,2,3,7,8,6.1,0.901,10,9,10,5,8,2,7,51,2.6,14.0,11.4
+dividend_value,8. Dividend / Value as counterweight,IDVY|TDIV|WTEQ|FGQI|SEDY|FEMD,4,9,4,7,7,5,8,6.05,0.885,1,6,8,3,1,6,8,33,4.5,10.5,6.0
+robotics_automation,5. Robotics / Industrial Automation,ROBG|RBOT,8,4,7,5,6,6,4,6.0,0.67,7,8,9,6,4,2,6,42,4.0,11.8,7.8
+real_assets,9. Real Estate / Infrastructure as diversifier,IPRP|SPYJ|INFR,5,6,5,7,8,5,7,5.9,0.637,1,8,7,1,1,2,10,30,3.0,10.0,7.0

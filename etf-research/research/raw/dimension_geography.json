@@ -1,0 +1,51 @@
+{
+  "_comment": "MODEL, NOT MEASURED DATA. Maps each exposure dimension onto country and sector splits so that portfolio-level concentration tests (USA >50%, China >20%, sector >30%, country >40%) can be evaluated for the whole portfolio rather than only for the ~25% of weight with retrieved country files. Every figure here is an assumption grounded in the index definitions recorded in research/raw/. Outputs derived from this file are labelled 'modelled' everywhere and are NEVER merged with the measured look-through.",
+  "confidence": "low_to_medium",
+  "country": {
+    "us_megacap_tech":           {"US": 100},
+    "dm_quality_ex_megacap":     {"US": 60, "JP": 8, "GB": 6, "CH": 5, "FR": 4, "CA": 4, "DE": 3, "NL": 2, "AU": 2, "OTHER_DM": 6},
+    "europe_value_financials":   {"FR": 20, "DE": 15, "IT": 13, "ES": 12, "NL": 10, "GB": 10, "CH": 6, "FI": 5, "BE": 4, "OTHER_EU": 5},
+    "japan_industrial":          {"JP": 100},
+    "em_asia_tech_hardware":     {"TW": 38, "KR": 27, "IN": 22, "CN": 8, "OTHER_EM": 5},
+    "china_onshore_industrial":  {"CN": 100},
+    "em_value_commodity_soe":    {"CN": 24, "BR": 18, "IN": 10, "ZA": 9, "SA": 9, "MX": 7, "TW": 7, "KR": 5, "OTHER_EM": 11},
+    "semis_pure":                {"US": 54, "TW": 18, "NL": 10, "JP": 8, "KR": 6, "OTHER_DM": 4},
+    "robotics_automation":       {"JP": 38, "US": 30, "DE": 11, "CH": 7, "TW": 5, "SE": 4, "OTHER_DM": 5},
+    "grid_electrical_equipment": {"US": 40, "FR": 12, "CH": 12, "IT": 10, "GB": 8, "IE": 5, "SE": 4, "JP": 4, "OTHER_DM": 5},
+    "mining_copper_diversified": {"CA": 26, "AU": 20, "US": 15, "GB": 13, "CL": 7, "ZA": 6, "PE": 4, "OTHER": 9},
+    "mining_re_lithium":         {"AU": 55, "US": 15, "CA": 11, "CN": 8, "BR": 4, "OTHER": 7},
+    "listed_real_estate_eu":     {"DE": 24, "SE": 18, "FR": 17, "BE": 12, "NL": 9, "ES": 7, "CH": 6, "OTHER_EU": 7},
+    "listed_real_estate_global": {"US": 63, "JP": 11, "AU": 6, "GB": 5, "SG": 4, "CA": 3, "OTHER_DM": 8},
+    "regulated_utilities":       {"US": 34, "GB": 14, "IT": 13, "ES": 11, "FR": 8, "DE": 6, "JP": 5, "OTHER_DM": 9},
+    "options_overlay":           {"US": 100}
+  },
+  "region_of_country": {
+    "US": "North America", "CA": "North America", "MX": "Latin America",
+    "BR": "Latin America", "CL": "Latin America", "PE": "Latin America",
+    "GB": "Europe", "FR": "Europe", "DE": "Europe", "IT": "Europe", "ES": "Europe",
+    "NL": "Europe", "CH": "Europe", "SE": "Europe", "BE": "Europe", "FI": "Europe",
+    "IE": "Europe", "OTHER_EU": "Europe",
+    "JP": "Developed Asia-Pacific", "AU": "Developed Asia-Pacific", "SG": "Developed Asia-Pacific",
+    "TW": "Emerging Asia", "KR": "Emerging Asia", "CN": "Emerging Asia", "IN": "Emerging Asia",
+    "ZA": "EMEA Emerging", "SA": "EMEA Emerging",
+    "OTHER_DM": "Other Developed", "OTHER_EM": "Other Emerging", "OTHER": "Unclassified"
+  },
+  "sector": {
+    "us_megacap_tech":           {"InformationTechnology": 62, "CommunicationServices": 22, "ConsumerDiscretionary": 16},
+    "dm_quality_ex_megacap":     {"Financials": 20, "HealthCare": 16, "Industrials": 16, "ConsumerStaples": 12, "InformationTechnology": 12, "ConsumerDiscretionary": 10, "Energy": 6, "Materials": 4, "Utilities": 4},
+    "europe_value_financials":   {"Financials": 46, "Utilities": 18, "Energy": 12, "Industrials": 10, "CommunicationServices": 8, "Materials": 6},
+    "japan_industrial":          {"Industrials": 68, "InformationTechnology": 20, "ConsumerDiscretionary": 12},
+    "em_asia_tech_hardware":     {"InformationTechnology": 52, "Financials": 20, "ConsumerDiscretionary": 14, "Industrials": 8, "CommunicationServices": 6},
+    "china_onshore_industrial":  {"Financials": 22, "InformationTechnology": 20, "Industrials": 20, "ConsumerStaples": 12, "ConsumerDiscretionary": 10, "HealthCare": 8, "Materials": 8},
+    "em_value_commodity_soe":    {"Financials": 32, "Energy": 20, "Materials": 16, "Industrials": 12, "Utilities": 10, "CommunicationServices": 10},
+    "semis_pure":                {"InformationTechnology": 100},
+    "robotics_automation":       {"Industrials": 52, "InformationTechnology": 38, "HealthCare": 6, "ConsumerDiscretionary": 4},
+    "grid_electrical_equipment": {"Industrials": 70, "Utilities": 18, "InformationTechnology": 8, "Materials": 4},
+    "mining_copper_diversified": {"Materials": 100},
+    "mining_re_lithium":         {"Materials": 100},
+    "listed_real_estate_eu":     {"RealEstate": 100},
+    "listed_real_estate_global": {"RealEstate": 100},
+    "regulated_utilities":       {"Utilities": 100},
+    "options_overlay":           {"InformationTechnology": 62, "CommunicationServices": 22, "ConsumerDiscretionary": 16}
+  }
+}
