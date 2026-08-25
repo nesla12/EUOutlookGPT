@@ -1,0 +1,8 @@
+datum,etf,isin,kanal,soll_betrag_eur,ist_betrag_eur,stueck,kurs_eur,spread_pct_geschaetzt,gebuehr_eur,kumuliert_eingezahlt_eur,notiz
+,IWQU,IE00BP3QZ601,PAC,300.0,,,,,0.0,,
+,EIMI,IE00BKM4GZ66,PAC,220.0,,,,,0.0,,
+,GRID,IE000J80JTL1,manuell,390.0,,,,,1.5,,
+,TDIV,NL0011683594,PAC,130.0,,,,,0.0,,
+,SEMI,IE000I8KRLL9,PAC,100.0,,,,,0.0,,
+,CNYA,IE00BQT3WG13,PAC,70.0,,,,,0.0,,
+,COPX,IE0003Z9E2Y3,manuell,150.0,,,,,1.5,,

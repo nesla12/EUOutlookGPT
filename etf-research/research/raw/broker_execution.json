@@ -1,0 +1,37 @@
+{
+  "_comment": "Broker-Ausfuehrungsparameter fuer Directa SIM. Treibt src/portfolio/execution_plan.py. Alle Werte am 2026-08-25 ueber Suchsynthese erhoben; Directa-Seiten waren nicht direkt abrufbar. Vor Einrichtung des Sparplans gegen directa.it/commissioni und die Live-PAC-Instrumentenliste pruefen.",
+  "broker": "Directa SIM",
+  "market": "Borsa Italiana ETFplus",
+  "pac": {
+    "execution_cost_eur": {"v": 0.0, "s": "S11", "d": "2026-08-25", "dd": "2026-08", "c": "medium",
+      "note": "Null Ausfuehrungsprovision auf teilnehmende ETFs. Beim VERKAUF greifen die regulaeren Provisionen."},
+    "min_rate_rule": {"v": "keine Euro-Untergrenze; die Rate muss mindestens einen ganzen Anteil des ETF abdecken",
+      "s": "S11", "d": "2026-08-25", "dd": "2026-08", "c": "medium",
+      "note": "ENTSCHEIDEND fuer kleine Positionen: nicht der Eurobetrag limitiert, sondern der Anteilspreis."},
+    "executions_per_month": {"v": [1, 4], "s": "S11", "d": "2026-08-25", "dd": "2026-08", "c": "medium",
+      "note": "1 bis 4 frei waehlbare Ausfuehrungstermine pro Monat."},
+    "instrument_count": {"v": 673, "s": "S11", "d": "2026-08-25", "dd": "2026-08", "c": "low",
+      "note": "Quellen nennen 300+, 673 und 700+ ETF/ETC zu verschiedenen Zeitpunkten. Die Liste waechst; State Street kam im Juni 2026 dazu. Deshalb ist die PAC-Faehigkeit von GRID und COPX heute OFFEN und nicht ausgeschlossen."},
+    "named_issuers": {"v": ["Amundi", "DWS Xtrackers", "iShares", "VanEck", "WisdomTree", "Vanguard",
+                            "Franklin Templeton", "Fidelity", "LGIM", "BNP Asset Management",
+                            "State Street Investment Management", "Leverage Shares", "GraniteShares"],
+      "s": "S11", "d": "2026-08-25", "dd": "2026-08", "c": "medium",
+      "note": "First Trust und Global X werden in keiner der abgerufenen Emittentenlisten genannt."}
+  },
+  "manual_order": {
+    "profile_simple_eur": {"v": 5.0, "s": "S11", "d": "2026-08-25", "dd": "2026-08", "c": "medium",
+      "note": "Fixpreis je Ausfuehrung, Borsa Italiana."},
+    "profile_dynamic_eur": {"v": [1.5, 8.0], "s": "S11", "d": "2026-08-25", "dd": "2026-08", "c": "medium",
+      "note": "8 EUR bis 1,50 EUR je nach Handelsfrequenz - fuer einen Sparplan-Anleger irrelevant, da die Frequenz zu niedrig ist."},
+    "profile_variable_pct": {"v": 0.19, "s": "S11", "d": "2026-08-25", "dd": "2026-08", "c": "medium",
+      "note": "0,19% mit Minimum 1,50 EUR und Maximum 18 EUR. Guenstiger als 5 EUR fix bei Ordern unter ~2.630 EUR, solange die Order ueber ~790 EUR liegt (darunter greift das 1,50-EUR-Minimum)."}
+  },
+  "holding_costs": {
+    "imposta_di_bollo_pct": {"v": 0.2, "s": "S11", "d": "2026-08-25", "dd": "2026-08", "c": "medium",
+      "note": "0,2% p.a. auf den Depotwert. Brokerunabhaengig, gesetzlich."}
+  },
+  "cost_policy": {
+    "max_execution_cost_pct": 0.40,
+    "note": "Zielgroesse: Ausfuehrungskosten je Kauf hoechstens 0,40% des Ordervolumens. Bei 5 EUR Fixprovision entspricht das einer Mindestorder von 1.250 EUR. Diese Schwelle ersetzt die frueher verwendete 100-EUR-Heuristik, die auf Ordergebuehren ausgelegt war und beim kostenlosen PAC keine Grundlage hat."
+  }
+}

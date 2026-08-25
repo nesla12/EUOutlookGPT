@@ -86,7 +86,7 @@ etf-research/
 │   ├── normalize/                  Schema, Normalisierung, Datenqualität, Quellenindex
 │   ├── scoring/                    gewichtetes Bucket-Scoring + Total-Return-Zerlegung
 │   ├── overlap/                    Look-through + Overlap-Matrix + Warnschwellen
-│   ├── portfolio/                  Szenarien, Sparplan-Logik, Report-Assembler
+│   ├── portfolio/                  Szenarien, Ausfuehrungsplan, Report-Assembler
 │   ├── charts/                     abhängigkeitsfreie SVG-Ausgabe
 │   └── run_all.py                  Gesamtpipeline
 └── outputs/
@@ -94,7 +94,12 @@ etf-research/
     ├── etf_scores.csv              9 Buckets, 7 Teilnoten, 7 Risikoachsen, ETR-Bandbreiten
     ├── overlap_matrix.csv          27×27 Exposure-Overlap
     ├── portfolio_scenarios.csv     6 Szenarien × Positionen × Sparplan
-    ├── final_recommendation.md     ← Hauptdokument
+    ├── final_recommendation.md     ← Analyse: warum diese Allokation
+    ├── kaufplan.md                 ← Ausfuehrung: was, wo, wann kaufen
+    ├── kaufroutine.html            ← dieselbe Routine als Artifact-Seite
+    ├── kaufplan_positionen.csv     Kanal/Frequenz/Gebuehr je Position
+    ├── kaufplan_12monate.csv       12-Monats-Kalender
+    ├── orderjournal_vorlage.csv    Tracking-Vorlage
     ├── bear_cases.md               Red Team, 5 Fragen je Position
     ├── data_gaps.md                fehlende Felder, Konflikte, Verifikationspunkte
     └── sources.md                  Quellenverzeichnis + Feld-Index
@@ -151,9 +156,22 @@ Einzelunternehmen >5% · Land >40% · Sektor >30% · USA >50% · China >20% · I
 
 Analyse-Warnschwellen, keine Portfolioregeln. Sie laufen gegen die **modellierte** Geografie, die 100% des Portfolios abdeckt; die gemessene Variante wird zusätzlich mit ihrem Abdeckungsgrad ausgewiesen. Liegt die Abdeckung unter 60%, gibt die Engine das explizit als eigene Warnung aus — eine Prüfung auf unvollständigen Daten ist „nicht widerlegt", nicht „bestanden".
 
-### 6. Sparplan-Logik
+### 6. Ausfuehrungslogik
 
-Bei 1.000 EUR/Monat: <30 EUR → `MERGE_OR_DROP` · <100 EUR → quartalsweise ansparen · sonst monatlich, auf 10 EUR gerundet.
+Die urspruengliche Heuristik ("unter 100 EUR → quartalsweise") war auf Ordergebuehren ausgelegt und hat
+beim **kostenlosen** Directa-PAC keine Grundlage. `src/portfolio/execution_plan.py` ersetzt sie durch ein
+Gesamtkostenmodell:
+
+- **PAC-faehige Position** → monatlich, Ausfuehrungskosten 0. Einzige echte Restriktion ist Directas Regel,
+  dass die Rate mindestens einen ganzen Anteil abdecken muss.
+- **Nicht PAC-faehig** → die Frequenz, die *Gebuehren + Cash-Drag* minimiert. Gebuehren allein wuerden
+  "einmal im Jahr kaufen" sagen; das ist falsch, weil ein Jahr uninvestierter Einzahlungen ein Vielfaches
+  der eingesparten Gebuehr kostet. Cash-Drag wird mit der ETR-Mitte des jeweiligen Buckets bepreist.
+- **Provisionsprofil je Ordergroesse.** Directas variables Profil (0,19 %, min 1,50 / max 18 EUR) schlaegt
+  die 5-EUR-Flat unterhalb von ~2.630 EUR — bei den hier anfallenden Ordergroessen also immer.
+- **Operative Vereinfachung:** alle manuellen Positionen laufen auf *derselben* Quartals-Session, auch wo
+  das Modell eine andere Frequenz vorzieht. Der Aufpreis dafuer wird berechnet und ausgewiesen (1 EUR/Jahr),
+  nicht verschwiegen.
 
 ---
 
@@ -168,6 +186,7 @@ Bei 1.000 EUR/Monat: <30 EUR → `MERGE_OR_DROP` · <100 EUR → quartalsweise a
 | 5 | 4 Szenarien + finale Empfehlung + Directa-PAC-Variante | `outputs/portfolio_scenarios.csv` |
 | 6 | Red Team: 5 Fragen je Position | `outputs/bear_cases.md` |
 | 7 | Synthese aus der Analyse, nicht aus der Ausgangsliste | `outputs/final_recommendation.md` |
+| 8 | Ausfuehrungssystem: Kanal, Frequenz, Order-Regeln, Kalender | `outputs/kaufplan.md` |
 
 ---
 
