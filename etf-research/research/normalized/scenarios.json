@@ -1,0 +1,3277 @@
+{
+  "1_balanced_total_return": {
+    "label": "Balanced Total Return",
+    "thesis": "Broad growth plus real diversification, with theme exposure sized so that no single theme can decide the outcome. The default for a 10-20 year holder who wants to stop thinking about it.",
+    "weights": {
+      "IWQU": 30,
+      "EIMI": 20,
+      "GRID": 12,
+      "TDIV": 12,
+      "SEMI": 10,
+      "CNYA": 6,
+      "COPX": 5,
+      "IPRP": 5
+    },
+    "n_positions": 8,
+    "weighted_ter_pct": 0.3387,
+    "ter_coverage_pct": 100.0,
+    "internal_exposure_overlap": 0.1077,
+    "underlying_cash_yield": {
+      "portfolio_cash_yield_pct": [
+        2.01,
+        2.8
+      ],
+      "coverage_pct": 100.0,
+      "by_position": [
+        {
+          "etf": "TDIV",
+          "weight_pct": 12,
+          "underlying_yield_pct": [
+            4.0,
+            5.5
+          ],
+          "contribution_pp": [
+            0.48,
+            0.66
+          ]
+        },
+        {
+          "etf": "EIMI",
+          "weight_pct": 20,
+          "underlying_yield_pct": [
+            2.5,
+            3.2
+          ],
+          "contribution_pp": [
+            0.5,
+            0.64
+          ]
+        },
+        {
+          "etf": "IWQU",
+          "weight_pct": 30,
+          "underlying_yield_pct": [
+            1.4,
+            1.8
+          ],
+          "contribution_pp": [
+            0.42,
+            0.54
+          ]
+        },
+        {
+          "etf": "GRID",
+          "weight_pct": 12,
+          "underlying_yield_pct": [
+            1.5,
+            2.5
+          ],
+          "contribution_pp": [
+            0.18,
+            0.3
+          ]
+        },
+        {
+          "etf": "COPX",
+          "weight_pct": 5,
+          "underlying_yield_pct": [
+            2.5,
+            4.0
+          ],
+          "contribution_pp": [
+            0.125,
+            0.2
+          ]
+        },
+        {
+          "etf": "CNYA",
+          "weight_pct": 6,
+          "underlying_yield_pct": [
+            2.0,
+            3.0
+          ],
+          "contribution_pp": [
+            0.12,
+            0.18
+          ]
+        },
+        {
+          "etf": "IPRP",
+          "weight_pct": 5,
+          "underlying_yield_pct": [
+            2.5,
+            3.5
+          ],
+          "contribution_pp": [
+            0.125,
+            0.175
+          ]
+        },
+        {
+          "etf": "SEMI",
+          "weight_pct": 10,
+          "underlying_yield_pct": [
+            0.6,
+            1.0
+          ],
+          "contribution_pp": [
+            0.06,
+            0.1
+          ]
+        }
+      ],
+      "basis": "Modelliert aus ETR_INPUTS je Bucket. Keine gemessenen Fonds-Bruttoertraege."
+    },
+    "distributing_weight_pct": 17,
+    "lookthrough": {
+      "portfolio_weight_total": 100,
+      "coverage": {
+        "holdings_pct": 54.0,
+        "country_pct": 26.0,
+        "sector_pct": 38.0
+      },
+      "top_lookthrough_holdings": {
+        "TSMC": {
+          "pct_of_portfolio": 3.31,
+          "pct_of_covered": 6.13
+        },
+        "Samsung Electronics": {
+          "pct_of_portfolio": 1.48,
+          "pct_of_covered": 2.741
+        },
+        "SK hynix": {
+          "pct_of_portfolio": 1.366,
+          "pct_of_covered": 2.53
+        },
+        "Schneider Electric": {
+          "pct_of_portfolio": 1.112,
+          "pct_of_covered": 2.06
+        },
+        "Eaton": {
+          "pct_of_portfolio": 1.111,
+          "pct_of_covered": 2.058
+        },
+        "Johnson Controls": {
+          "pct_of_portfolio": 1.015,
+          "pct_of_covered": 1.88
+        },
+        "ABB": {
+          "pct_of_portfolio": 0.938,
+          "pct_of_covered": 1.738
+        },
+        "Quanta Services": {
+          "pct_of_portfolio": 0.929,
+          "pct_of_covered": 1.72
+        },
+        "Micron": {
+          "pct_of_portfolio": 0.893,
+          "pct_of_covered": 1.654
+        },
+        "AMD": {
+          "pct_of_portfolio": 0.799,
+          "pct_of_covered": 1.48
+        },
+        "NVIDIA": {
+          "pct_of_portfolio": 0.695,
+          "pct_of_covered": 1.287
+        },
+        "Broadcom": {
+          "pct_of_portfolio": 0.693,
+          "pct_of_covered": 1.283
+        },
+        "HSBC": {
+          "pct_of_portfolio": 0.559,
+          "pct_of_covered": 1.036
+        },
+        "Verizon": {
+          "pct_of_portfolio": 0.54,
+          "pct_of_covered": 1.0
+        },
+        "Nestle": {
+          "pct_of_portfolio": 0.515,
+          "pct_of_covered": 0.953
+        },
+        "Tencent": {
+          "pct_of_portfolio": 0.472,
+          "pct_of_covered": 0.874
+        },
+        "Pfizer": {
+          "pct_of_portfolio": 0.458,
+          "pct_of_covered": 0.849
+        },
+        "Shell": {
+          "pct_of_portfolio": 0.392,
+          "pct_of_covered": 0.727
+        },
+        "Alibaba": {
+          "pct_of_portfolio": 0.308,
+          "pct_of_covered": 0.57
+        }
+      },
+      "country_weights": {
+        "CN": {
+          "pct_of_portfolio": 11.6,
+          "pct_of_covered": 44.615
+        },
+        "OTHER": {
+          "pct_of_portfolio": 3.7,
+          "pct_of_covered": 14.231
+        },
+        "IN": {
+          "pct_of_portfolio": 3.5,
+          "pct_of_covered": 13.462
+        },
+        "TW": {
+          "pct_of_portfolio": 3.5,
+          "pct_of_covered": 13.462
+        },
+        "KR": {
+          "pct_of_portfolio": 2.2,
+          "pct_of_covered": 8.462
+        },
+        "BR": {
+          "pct_of_portfolio": 0.8,
+          "pct_of_covered": 3.077
+        },
+        "SA": {
+          "pct_of_portfolio": 0.7,
+          "pct_of_covered": 2.692
+        }
+      },
+      "sector_weights": {
+        "SemisAndSemiEquipment": {
+          "pct_of_portfolio": 10.0,
+          "pct_of_covered": 26.316
+        },
+        "ElectronicAndElectricalEquipment": {
+          "pct_of_portfolio": 5.244,
+          "pct_of_covered": 13.8
+        },
+        "RealEstate": {
+          "pct_of_portfolio": 5.0,
+          "pct_of_covered": 13.158
+        },
+        "NonEnergyMinerals": {
+          "pct_of_portfolio": 4.601,
+          "pct_of_covered": 12.107
+        },
+        "GeneralIndustrials": {
+          "pct_of_portfolio": 1.404,
+          "pct_of_covered": 3.695
+        },
+        "ElectricityUtilities": {
+          "pct_of_portfolio": 1.368,
+          "pct_of_covered": 3.6
+        },
+        "Finance": {
+          "pct_of_portfolio": 1.317,
+          "pct_of_covered": 3.466
+        },
+        "ElectronicTechnology": {
+          "pct_of_portfolio": 0.974,
+          "pct_of_covered": 2.563
+        },
+        "ProducerManufacturing": {
+          "pct_of_portfolio": 0.933,
+          "pct_of_covered": 2.455
+        },
+        "DistributionServices": {
+          "pct_of_portfolio": 0.231,
+          "pct_of_covered": 0.608
+        }
+      },
+      "sector_taxonomy_warning": "Sector figures mix GICS, ICB and vendor taxonomies across funds and are indicative only."
+    },
+    "warnings": [
+      "HOLDINGS COVERAGE ONLY 54% - the single-company figures above are lower bounds. True concentration is higher, possibly much higher.",
+      "COUNTRY COVERAGE ONLY 26% - country figures are lower bounds and the USA/China tests are NOT conclusive."
+    ],
+    "modelled_geography": {
+      "model_coverage_pct": 100.0,
+      "country": {
+        "US": 34.84,
+        "CN": 10.08,
+        "TW": 5.99,
+        "JP": 5.04,
+        "FR": 4.51,
+        "GB": 3.99,
+        "KR": 3.46,
+        "DE": 3.21,
+        "CH": 2.86,
+        "NL": 2.82,
+        "IN": 2.71,
+        "OTHER_DM": 2.54,
+        "CA": 2.46,
+        "IT": 2.23,
+        "AU": 1.83,
+        "ES": 1.62,
+        "BR": 1.41,
+        "OTHER_EM": 1.29,
+        "SE": 1.23,
+        "ZA": 1.05,
+        "BE": 0.9,
+        "OTHER_EU": 0.72,
+        "SA": 0.7,
+        "OTHER": 0.55,
+        "MX": 0.54,
+        "IE": 0.41,
+        "CL": 0.41,
+        "FI": 0.38,
+        "PE": 0.23
+      },
+      "region": {
+        "North America": 37.3,
+        "Europe": 24.86,
+        "Emerging Asia": 22.24,
+        "Developed Asia-Pacific": 6.88,
+        "Latin America": 2.59,
+        "Other Developed": 2.54,
+        "EMEA Emerging": 1.74,
+        "Other Emerging": 1.29,
+        "Unclassified": 0.55
+      },
+      "sector": {
+        "InformationTechnology": 27.42,
+        "Industrials": 14.45,
+        "Financials": 13.87,
+        "Materials": 9.72,
+        "Utilities": 7.86,
+        "ConsumerDiscretionary": 6.0,
+        "RealEstate": 5.0,
+        "HealthCare": 4.23,
+        "CommunicationServices": 4.02,
+        "Energy": 3.81,
+        "ConsumerStaples": 3.62
+      },
+      "basis": "MODELLED from research/raw/exposure_vectors.json x research/raw/dimension_geography.json. Not measured holdings data."
+    },
+    "modelled_warnings": [],
+    "savings_plan": [
+      {
+        "etf": "IWQU",
+        "weight_pct": 30,
+        "eur_per_month_exact": 300.0,
+        "execution_frequency": "monthly",
+        "eur_per_execution_rounded": 300.0,
+        "action": "MONTHLY",
+        "note": ""
+      },
+      {
+        "etf": "EIMI",
+        "weight_pct": 20,
+        "eur_per_month_exact": 200.0,
+        "execution_frequency": "monthly",
+        "eur_per_execution_rounded": 200.0,
+        "action": "MONTHLY",
+        "note": ""
+      },
+      {
+        "etf": "GRID",
+        "weight_pct": 12,
+        "eur_per_month_exact": 120.0,
+        "execution_frequency": "monthly",
+        "eur_per_execution_rounded": 120.0,
+        "action": "MONTHLY",
+        "note": ""
+      },
+      {
+        "etf": "TDIV",
+        "weight_pct": 12,
+        "eur_per_month_exact": 120.0,
+        "execution_frequency": "monthly",
+        "eur_per_execution_rounded": 120.0,
+        "action": "MONTHLY",
+        "note": ""
+      },
+      {
+        "etf": "SEMI",
+        "weight_pct": 10,
+        "eur_per_month_exact": 100.0,
+        "execution_frequency": "monthly",
+        "eur_per_execution_rounded": 100.0,
+        "action": "MONTHLY",
+        "note": ""
+      },
+      {
+        "etf": "CNYA",
+        "weight_pct": 6,
+        "eur_per_month_exact": 60.0,
+        "execution_frequency": "quarterly",
+        "eur_per_execution_rounded": 180.0,
+        "action": "QUARTERLY",
+        "note": "60 EUR/month is below the 100 EUR guideline. Accumulate and buy quarterly at ~180 EUR to keep spread cost per execution sensible."
+      },
+      {
+        "etf": "COPX",
+        "weight_pct": 5,
+        "eur_per_month_exact": 50.0,
+        "execution_frequency": "quarterly",
+        "eur_per_execution_rounded": 150.0,
+        "action": "QUARTERLY",
+        "note": "50 EUR/month is below the 100 EUR guideline. Accumulate and buy quarterly at ~150 EUR to keep spread cost per execution sensible."
+      },
+      {
+        "etf": "IPRP",
+        "weight_pct": 5,
+        "eur_per_month_exact": 50.0,
+        "execution_frequency": "quarterly",
+        "eur_per_execution_rounded": 150.0,
+        "action": "QUARTERLY",
+        "note": "50 EUR/month is below the 100 EUR guideline. Accumulate and buy quarterly at ~150 EUR to keep spread cost per execution sensible."
+      }
+    ],
+    "savings_plan_summary": {
+      "positions": 8,
+      "monthly_executions": 5,
+      "eur_committed_monthly": 840.0,
+      "eur_parked_for_quarterly": 160.0,
+      "quarterly_positions": [
+        "CNYA",
+        "COPX",
+        "IPRP"
+      ],
+      "micro_positions_flagged": [],
+      "residual_from_rounding_eur": 0.0
+    }
+  },
+  "2_structural_growth": {
+    "label": "Structural Growth",
+    "thesis": "Overweights the four buckets with the highest structural-demand scores - grid, semiconductors, China industrial, automation - and pays for it by cutting the income and real-asset sleeves to zero.",
+    "weights": {
+      "IWQU": 26,
+      "EIMI": 16,
+      "GRID": 16,
+      "SEMI": 14,
+      "CNYA": 12,
+      "ROBG": 8,
+      "COPX": 8
+    },
+    "n_positions": 7,
+    "weighted_ter_pct": 0.3996,
+    "ter_coverage_pct": 100.0,
+    "internal_exposure_overlap": 0.0826,
+    "underlying_cash_yield": {
+      "portfolio_cash_yield_pct": [
+        1.61,
+        2.34
+      ],
+      "coverage_pct": 100.0,
+      "by_position": [
+        {
+          "etf": "EIMI",
+          "weight_pct": 16,
+          "underlying_yield_pct": [
+            2.5,
+            3.2
+          ],
+          "contribution_pp": [
+            0.4,
+            0.512
+          ]
+        },
+        {
+          "etf": "IWQU",
+          "weight_pct": 26,
+          "underlying_yield_pct": [
+            1.4,
+            1.8
+          ],
+          "contribution_pp": [
+            0.364,
+            0.468
+          ]
+        },
+        {
+          "etf": "GRID",
+          "weight_pct": 16,
+          "underlying_yield_pct": [
+            1.5,
+            2.5
+          ],
+          "contribution_pp": [
+            0.24,
+            0.4
+          ]
+        },
+        {
+          "etf": "CNYA",
+          "weight_pct": 12,
+          "underlying_yield_pct": [
+            2.0,
+            3.0
+          ],
+          "contribution_pp": [
+            0.24,
+            0.36
+          ]
+        },
+        {
+          "etf": "COPX",
+          "weight_pct": 8,
+          "underlying_yield_pct": [
+            2.5,
+            4.0
+          ],
+          "contribution_pp": [
+            0.2,
+            0.32
+          ]
+        },
+        {
+          "etf": "ROBG",
+          "weight_pct": 8,
+          "underlying_yield_pct": [
+            1.0,
+            1.8
+          ],
+          "contribution_pp": [
+            0.08,
+            0.144
+          ]
+        },
+        {
+          "etf": "SEMI",
+          "weight_pct": 14,
+          "underlying_yield_pct": [
+            0.6,
+            1.0
+          ],
+          "contribution_pp": [
+            0.084,
+            0.14
+          ]
+        }
+      ],
+      "basis": "Modelliert aus ETR_INPUTS je Bucket. Keine gemessenen Fonds-Bruttoertraege."
+    },
+    "distributing_weight_pct": 0,
+    "lookthrough": {
+      "portfolio_weight_total": 100,
+      "coverage": {
+        "holdings_pct": 54.0,
+        "country_pct": 28.0,
+        "sector_pct": 58.0
+      },
+      "top_lookthrough_holdings": {
+        "TSMC": {
+          "pct_of_portfolio": 3.091,
+          "pct_of_covered": 5.724
+        },
+        "Schneider Electric": {
+          "pct_of_portfolio": 1.483,
+          "pct_of_covered": 2.747
+        },
+        "Eaton": {
+          "pct_of_portfolio": 1.482,
+          "pct_of_covered": 2.744
+        },
+        "Johnson Controls": {
+          "pct_of_portfolio": 1.354,
+          "pct_of_covered": 2.507
+        },
+        "ABB": {
+          "pct_of_portfolio": 1.251,
+          "pct_of_covered": 2.317
+        },
+        "Micron": {
+          "pct_of_portfolio": 1.25,
+          "pct_of_covered": 2.315
+        },
+        "Quanta Services": {
+          "pct_of_portfolio": 1.238,
+          "pct_of_covered": 2.293
+        },
+        "Samsung Electronics": {
+          "pct_of_portfolio": 1.184,
+          "pct_of_covered": 2.193
+        },
+        "AMD": {
+          "pct_of_portfolio": 1.119,
+          "pct_of_covered": 2.071
+        },
+        "SK hynix": {
+          "pct_of_portfolio": 1.093,
+          "pct_of_covered": 2.024
+        },
+        "NVIDIA": {
+          "pct_of_portfolio": 0.973,
+          "pct_of_covered": 1.802
+        },
+        "Broadcom": {
+          "pct_of_portfolio": 0.97,
+          "pct_of_covered": 1.797
+        },
+        "Tencent": {
+          "pct_of_portfolio": 0.378,
+          "pct_of_covered": 0.699
+        },
+        "Alibaba": {
+          "pct_of_portfolio": 0.246,
+          "pct_of_covered": 0.456
+        },
+        "Harmonic Drive Systems": {
+          "pct_of_portfolio": 0.163,
+          "pct_of_covered": 0.302
+        },
+        "Illumina": {
+          "pct_of_portfolio": 0.162,
+          "pct_of_covered": 0.299
+        },
+        "Fanuc": {
+          "pct_of_portfolio": 0.155,
+          "pct_of_covered": 0.287
+        },
+        "Zebra Technologies": {
+          "pct_of_portfolio": 0.154,
+          "pct_of_covered": 0.284
+        }
+      },
+      "country_weights": {
+        "CN": {
+          "pct_of_portfolio": 16.48,
+          "pct_of_covered": 58.857
+        },
+        "OTHER": {
+          "pct_of_portfolio": 2.96,
+          "pct_of_covered": 10.571
+        },
+        "IN": {
+          "pct_of_portfolio": 2.8,
+          "pct_of_covered": 10.0
+        },
+        "TW": {
+          "pct_of_portfolio": 2.8,
+          "pct_of_covered": 10.0
+        },
+        "KR": {
+          "pct_of_portfolio": 1.76,
+          "pct_of_covered": 6.286
+        },
+        "BR": {
+          "pct_of_portfolio": 0.64,
+          "pct_of_covered": 2.286
+        },
+        "SA": {
+          "pct_of_portfolio": 0.56,
+          "pct_of_covered": 2.0
+        }
+      },
+      "sector_weights": {
+        "SemisAndSemiEquipment": {
+          "pct_of_portfolio": 14.0,
+          "pct_of_covered": 24.138
+        },
+        "NonEnergyMinerals": {
+          "pct_of_portfolio": 7.361,
+          "pct_of_covered": 12.691
+        },
+        "ElectronicAndElectricalEquipment": {
+          "pct_of_portfolio": 6.992,
+          "pct_of_covered": 12.055
+        },
+        "Industrials": {
+          "pct_of_portfolio": 3.717,
+          "pct_of_covered": 6.408
+        },
+        "InformationTechnology": {
+          "pct_of_portfolio": 3.418,
+          "pct_of_covered": 5.892
+        },
+        "Finance": {
+          "pct_of_portfolio": 2.634,
+          "pct_of_covered": 4.541
+        },
+        "ElectronicTechnology": {
+          "pct_of_portfolio": 1.948,
+          "pct_of_covered": 3.358
+        },
+        "GeneralIndustrials": {
+          "pct_of_portfolio": 1.872,
+          "pct_of_covered": 3.228
+        },
+        "ProducerManufacturing": {
+          "pct_of_portfolio": 1.866,
+          "pct_of_covered": 3.217
+        },
+        "ElectricityUtilities": {
+          "pct_of_portfolio": 1.824,
+          "pct_of_covered": 3.145
+        },
+        "HealthCare": {
+          "pct_of_portfolio": 0.496,
+          "pct_of_covered": 0.855
+        },
+        "DistributionServices": {
+          "pct_of_portfolio": 0.37,
+          "pct_of_covered": 0.637
+        },
+        "ConsumerDiscretionary": {
+          "pct_of_portfolio": 0.316,
+          "pct_of_covered": 0.545
+        }
+      },
+      "sector_taxonomy_warning": "Sector figures mix GICS, ICB and vendor taxonomies across funds and are indicative only."
+    },
+    "warnings": [
+      "HOLDINGS COVERAGE ONLY 54% - the single-company figures above are lower bounds. True concentration is higher, possibly much higher.",
+      "COUNTRY COVERAGE ONLY 28% - country figures are lower bounds and the USA/China tests are NOT conclusive."
+    ],
+    "modelled_geography": {
+      "model_coverage_pct": 100.0,
+      "country": {
+        "US": 35.85,
+        "CN": 14.02,
+        "JP": 8.25,
+        "TW": 6.32,
+        "GB": 3.48,
+        "KR": 3.32,
+        "CA": 2.7,
+        "FR": 2.67,
+        "OTHER_DM": 2.64,
+        "CH": 2.59,
+        "IN": 2.39,
+        "AU": 2.18,
+        "NL": 2.12,
+        "IT": 1.71,
+        "DE": 1.43,
+        "BR": 1.35,
+        "OTHER_EM": 1.19,
+        "ZA": 1.1,
+        "OTHER": 0.71,
+        "SA": 0.66,
+        "SE": 0.58,
+        "ES": 0.55,
+        "IE": 0.54,
+        "MX": 0.52,
+        "CL": 0.52,
+        "PE": 0.29,
+        "FI": 0.11,
+        "OTHER_EU": 0.11,
+        "BE": 0.09
+      },
+      "region": {
+        "North America": 38.55,
+        "Emerging Asia": 26.05,
+        "Europe": 16.0,
+        "Developed Asia-Pacific": 10.43,
+        "Latin America": 2.68,
+        "Other Developed": 2.64,
+        "EMEA Emerging": 1.77,
+        "Other Emerging": 1.19,
+        "Unclassified": 0.71
+      },
+      "sector": {
+        "InformationTechnology": 32.51,
+        "Industrials": 18.88,
+        "Materials": 11.39,
+        "Financials": 11.01,
+        "Utilities": 6.37,
+        "ConsumerDiscretionary": 6.07,
+        "HealthCare": 4.0,
+        "ConsumerStaples": 3.53,
+        "CommunicationServices": 3.43,
+        "Energy": 2.81
+      },
+      "basis": "MODELLED from research/raw/exposure_vectors.json x research/raw/dimension_geography.json. Not measured holdings data."
+    },
+    "modelled_warnings": [
+      "[modelled] SECTOR InformationTechnology 32.5% > 30.0%."
+    ],
+    "savings_plan": [
+      {
+        "etf": "IWQU",
+        "weight_pct": 26,
+        "eur_per_month_exact": 260.0,
+        "execution_frequency": "monthly",
+        "eur_per_execution_rounded": 260.0,
+        "action": "MONTHLY",
+        "note": ""
+      },
+      {
+        "etf": "EIMI",
+        "weight_pct": 16,
+        "eur_per_month_exact": 160.0,
+        "execution_frequency": "monthly",
+        "eur_per_execution_rounded": 160.0,
+        "action": "MONTHLY",
+        "note": ""
+      },
+      {
+        "etf": "GRID",
+        "weight_pct": 16,
+        "eur_per_month_exact": 160.0,
+        "execution_frequency": "monthly",
+        "eur_per_execution_rounded": 160.0,
+        "action": "MONTHLY",
+        "note": ""
+      },
+      {
+        "etf": "SEMI",
+        "weight_pct": 14,
+        "eur_per_month_exact": 140.0,
+        "execution_frequency": "monthly",
+        "eur_per_execution_rounded": 140.0,
+        "action": "MONTHLY",
+        "note": ""
+      },
+      {
+        "etf": "CNYA",
+        "weight_pct": 12,
+        "eur_per_month_exact": 120.0,
+        "execution_frequency": "monthly",
+        "eur_per_execution_rounded": 120.0,
+        "action": "MONTHLY",
+        "note": ""
+      },
+      {
+        "etf": "ROBG",
+        "weight_pct": 8,
+        "eur_per_month_exact": 80.0,
+        "execution_frequency": "quarterly",
+        "eur_per_execution_rounded": 240.0,
+        "action": "QUARTERLY",
+        "note": "80 EUR/month is below the 100 EUR guideline. Accumulate and buy quarterly at ~240 EUR to keep spread cost per execution sensible."
+      },
+      {
+        "etf": "COPX",
+        "weight_pct": 8,
+        "eur_per_month_exact": 80.0,
+        "execution_frequency": "quarterly",
+        "eur_per_execution_rounded": 240.0,
+        "action": "QUARTERLY",
+        "note": "80 EUR/month is below the 100 EUR guideline. Accumulate and buy quarterly at ~240 EUR to keep spread cost per execution sensible."
+      }
+    ],
+    "savings_plan_summary": {
+      "positions": 7,
+      "monthly_executions": 5,
+      "eur_committed_monthly": 840.0,
+      "eur_parked_for_quarterly": 160.0,
+      "quarterly_positions": [
+        "ROBG",
+        "COPX"
+      ],
+      "micro_positions_flagged": [],
+      "residual_from_rounding_eur": 0.0
+    }
+  },
+  "3_contrarian_value_rotation": {
+    "label": "Contrarian / Value Rotation",
+    "thesis": "Leans on the two hardest valuation facts in the dataset - EM at a ~40% discount to DM, and eurozone value at 11.5x earnings and 1.14x book - and deliberately underweights the expensive US growth complex.",
+    "weights": {
+      "EIMI": 22,
+      "TDIV": 16,
+      "IDVY": 14,
+      "IPRP": 12,
+      "GDIG": 10,
+      "CNYA": 10,
+      "IWQU": 8,
+      "COPX": 8
+    },
+    "n_positions": 8,
+    "weighted_ter_pct": 0.3584,
+    "ter_coverage_pct": 100.0,
+    "internal_exposure_overlap": 0.1215,
+    "underlying_cash_yield": {
+      "portfolio_cash_yield_pct": [
+        2.81,
+        3.94
+      ],
+      "coverage_pct": 100.0,
+      "by_position": [
+        {
+          "etf": "TDIV",
+          "weight_pct": 16,
+          "underlying_yield_pct": [
+            4.0,
+            5.5
+          ],
+          "contribution_pp": [
+            0.64,
+            0.88
+          ]
+        },
+        {
+          "etf": "IDVY",
+          "weight_pct": 14,
+          "underlying_yield_pct": [
+            4.0,
+            5.5
+          ],
+          "contribution_pp": [
+            0.56,
+            0.77
+          ]
+        },
+        {
+          "etf": "EIMI",
+          "weight_pct": 22,
+          "underlying_yield_pct": [
+            2.5,
+            3.2
+          ],
+          "contribution_pp": [
+            0.55,
+            0.704
+          ]
+        },
+        {
+          "etf": "IPRP",
+          "weight_pct": 12,
+          "underlying_yield_pct": [
+            2.5,
+            3.5
+          ],
+          "contribution_pp": [
+            0.3,
+            0.42
+          ]
+        },
+        {
+          "etf": "GDIG",
+          "weight_pct": 10,
+          "underlying_yield_pct": [
+            2.5,
+            4.0
+          ],
+          "contribution_pp": [
+            0.25,
+            0.4
+          ]
+        },
+        {
+          "etf": "COPX",
+          "weight_pct": 8,
+          "underlying_yield_pct": [
+            2.5,
+            4.0
+          ],
+          "contribution_pp": [
+            0.2,
+            0.32
+          ]
+        },
+        {
+          "etf": "CNYA",
+          "weight_pct": 10,
+          "underlying_yield_pct": [
+            2.0,
+            3.0
+          ],
+          "contribution_pp": [
+            0.2,
+            0.3
+          ]
+        },
+        {
+          "etf": "IWQU",
+          "weight_pct": 8,
+          "underlying_yield_pct": [
+            1.4,
+            1.8
+          ],
+          "contribution_pp": [
+            0.112,
+            0.144
+          ]
+        }
+      ],
+      "basis": "Modelliert aus ETR_INPUTS je Bucket. Keine gemessenen Fonds-Bruttoertraege."
+    },
+    "distributing_weight_pct": 42,
+    "lookthrough": {
+      "portfolio_weight_total": 100,
+      "coverage": {
+        "holdings_pct": 48.0,
+        "country_pct": 32.0,
+        "sector_pct": 40.0
+      },
+      "top_lookthrough_holdings": {
+        "TSMC": {
+          "pct_of_portfolio": 2.829,
+          "pct_of_covered": 5.894
+        },
+        "Samsung Electronics": {
+          "pct_of_portfolio": 1.628,
+          "pct_of_covered": 3.392
+        },
+        "SK hynix": {
+          "pct_of_portfolio": 1.503,
+          "pct_of_covered": 3.13
+        },
+        "BHP": {
+          "pct_of_portfolio": 1.041,
+          "pct_of_covered": 2.169
+        },
+        "HSBC": {
+          "pct_of_portfolio": 0.746,
+          "pct_of_covered": 1.553
+        },
+        "Verizon": {
+          "pct_of_portfolio": 0.72,
+          "pct_of_covered": 1.5
+        },
+        "Nestle": {
+          "pct_of_portfolio": 0.686,
+          "pct_of_covered": 1.43
+        },
+        "Pfizer": {
+          "pct_of_portfolio": 0.611,
+          "pct_of_covered": 1.273
+        },
+        "Newmont": {
+          "pct_of_portfolio": 0.548,
+          "pct_of_covered": 1.142
+        },
+        "Rio Tinto": {
+          "pct_of_portfolio": 0.524,
+          "pct_of_covered": 1.092
+        },
+        "Shell": {
+          "pct_of_portfolio": 0.523,
+          "pct_of_covered": 1.09
+        },
+        "Tencent": {
+          "pct_of_portfolio": 0.519,
+          "pct_of_covered": 1.082
+        },
+        "Freeport-McMoRan": {
+          "pct_of_portfolio": 0.432,
+          "pct_of_covered": 0.9
+        },
+        "Agnico Eagle": {
+          "pct_of_portfolio": 0.422,
+          "pct_of_covered": 0.879
+        },
+        "Alibaba": {
+          "pct_of_portfolio": 0.339,
+          "pct_of_covered": 0.706
+        }
+      },
+      "country_weights": {
+        "CN": {
+          "pct_of_portfolio": 16.16,
+          "pct_of_covered": 50.5
+        },
+        "OTHER": {
+          "pct_of_portfolio": 4.07,
+          "pct_of_covered": 12.719
+        },
+        "IN": {
+          "pct_of_portfolio": 3.85,
+          "pct_of_covered": 12.031
+        },
+        "TW": {
+          "pct_of_portfolio": 3.85,
+          "pct_of_covered": 12.031
+        },
+        "KR": {
+          "pct_of_portfolio": 2.42,
+          "pct_of_covered": 7.562
+        },
+        "BR": {
+          "pct_of_portfolio": 0.88,
+          "pct_of_covered": 2.75
+        },
+        "SA": {
+          "pct_of_portfolio": 0.77,
+          "pct_of_covered": 2.406
+        }
+      },
+      "sector_weights": {
+        "RealEstate": {
+          "pct_of_portfolio": 12.0,
+          "pct_of_covered": 30.0
+        },
+        "Materials": {
+          "pct_of_portfolio": 10.0,
+          "pct_of_covered": 25.0
+        },
+        "NonEnergyMinerals": {
+          "pct_of_portfolio": 7.361,
+          "pct_of_covered": 18.402
+        },
+        "Finance": {
+          "pct_of_portfolio": 2.195,
+          "pct_of_covered": 5.487
+        },
+        "ElectronicTechnology": {
+          "pct_of_portfolio": 1.623,
+          "pct_of_covered": 4.058
+        },
+        "ProducerManufacturing": {
+          "pct_of_portfolio": 1.555,
+          "pct_of_covered": 3.888
+        },
+        "DistributionServices": {
+          "pct_of_portfolio": 0.37,
+          "pct_of_covered": 0.924
+        }
+      },
+      "sector_taxonomy_warning": "Sector figures mix GICS, ICB and vendor taxonomies across funds and are indicative only."
+    },
+    "warnings": [
+      "HOLDINGS COVERAGE ONLY 48% - the single-company figures above are lower bounds. True concentration is higher, possibly much higher.",
+      "COUNTRY COVERAGE ONLY 32% - country figures are lower bounds and the USA/China tests are NOT conclusive."
+    ],
+    "modelled_geography": {
+      "model_coverage_pct": 100.0,
+      "country": {
+        "US": 15.2,
+        "CN": 14.18,
+        "FR": 6.37,
+        "DE": 6.13,
+        "GB": 5.26,
+        "CA": 4.99,
+        "TW": 4.69,
+        "AU": 4.48,
+        "ES": 3.46,
+        "NL": 3.4,
+        "KR": 3.1,
+        "IN": 2.96,
+        "IT": 2.89,
+        "CH": 2.33,
+        "SE": 2.16,
+        "BE": 2.14,
+        "ZA": 1.93,
+        "BR": 1.92,
+        "JP": 1.89,
+        "OTHER_EU": 1.72,
+        "OTHER": 1.62,
+        "OTHER_EM": 1.57,
+        "OTHER_DM": 1.24,
+        "CL": 1.17,
+        "SA": 0.93,
+        "FI": 0.88,
+        "MX": 0.72,
+        "PE": 0.67
+      },
+      "region": {
+        "Europe": 36.74,
+        "Emerging Asia": 24.94,
+        "North America": 20.19,
+        "Developed Asia-Pacific": 6.37,
+        "Latin America": 4.48,
+        "EMEA Emerging": 2.86,
+        "Unclassified": 1.62,
+        "Other Emerging": 1.57,
+        "Other Developed": 1.24
+      },
+      "sector": {
+        "Materials": 22.41,
+        "Financials": 17.74,
+        "InformationTechnology": 13.06,
+        "RealEstate": 12.0,
+        "Utilities": 9.35,
+        "Industrials": 7.98,
+        "Energy": 4.83,
+        "ConsumerDiscretionary": 3.86,
+        "CommunicationServices": 3.45,
+        "HealthCare": 2.66,
+        "ConsumerStaples": 2.65
+      },
+      "basis": "MODELLED from research/raw/exposure_vectors.json x research/raw/dimension_geography.json. Not measured holdings data."
+    },
+    "modelled_warnings": [],
+    "savings_plan": [
+      {
+        "etf": "EIMI",
+        "weight_pct": 22,
+        "eur_per_month_exact": 220.0,
+        "execution_frequency": "monthly",
+        "eur_per_execution_rounded": 220.0,
+        "action": "MONTHLY",
+        "note": ""
+      },
+      {
+        "etf": "TDIV",
+        "weight_pct": 16,
+        "eur_per_month_exact": 160.0,
+        "execution_frequency": "monthly",
+        "eur_per_execution_rounded": 160.0,
+        "action": "MONTHLY",
+        "note": ""
+      },
+      {
+        "etf": "IDVY",
+        "weight_pct": 14,
+        "eur_per_month_exact": 140.0,
+        "execution_frequency": "monthly",
+        "eur_per_execution_rounded": 140.0,
+        "action": "MONTHLY",
+        "note": ""
+      },
+      {
+        "etf": "IPRP",
+        "weight_pct": 12,
+        "eur_per_month_exact": 120.0,
+        "execution_frequency": "monthly",
+        "eur_per_execution_rounded": 120.0,
+        "action": "MONTHLY",
+        "note": ""
+      },
+      {
+        "etf": "GDIG",
+        "weight_pct": 10,
+        "eur_per_month_exact": 100.0,
+        "execution_frequency": "monthly",
+        "eur_per_execution_rounded": 100.0,
+        "action": "MONTHLY",
+        "note": ""
+      },
+      {
+        "etf": "CNYA",
+        "weight_pct": 10,
+        "eur_per_month_exact": 100.0,
+        "execution_frequency": "monthly",
+        "eur_per_execution_rounded": 100.0,
+        "action": "MONTHLY",
+        "note": ""
+      },
+      {
+        "etf": "IWQU",
+        "weight_pct": 8,
+        "eur_per_month_exact": 80.0,
+        "execution_frequency": "quarterly",
+        "eur_per_execution_rounded": 240.0,
+        "action": "QUARTERLY",
+        "note": "80 EUR/month is below the 100 EUR guideline. Accumulate and buy quarterly at ~240 EUR to keep spread cost per execution sensible."
+      },
+      {
+        "etf": "COPX",
+        "weight_pct": 8,
+        "eur_per_month_exact": 80.0,
+        "execution_frequency": "quarterly",
+        "eur_per_execution_rounded": 240.0,
+        "action": "QUARTERLY",
+        "note": "80 EUR/month is below the 100 EUR guideline. Accumulate and buy quarterly at ~240 EUR to keep spread cost per execution sensible."
+      }
+    ],
+    "savings_plan_summary": {
+      "positions": 8,
+      "monthly_executions": 6,
+      "eur_committed_monthly": 840.0,
+      "eur_parked_for_quarterly": 160.0,
+      "quarterly_positions": [
+        "IWQU",
+        "COPX"
+      ],
+      "micro_positions_flagged": [],
+      "residual_from_rounding_eur": 0.0
+    }
+  },
+  "6_codex_gpt56_balanced": {
+    "label": "GPT-5.6 (Codex) Balanced Total Return",
+    "thesis": "Independently produced from the same brief by GPT-5.6. A 45% ACWI IMI core, 15% EM overweight, and five small satellites. Reproduced here verbatim so the two answers can be compared on the brief's own concentration tests rather than on assertion - that model flagged its own USA and sector figures as 'requires manual verification' and could not compute them.",
+    "weights": {
+      "SPYI": 45,
+      "EIMI": 15,
+      "GRID": 12,
+      "ROBG": 8,
+      "SMH_UCITS": 8,
+      "SPY2": 7,
+      "COPX": 5
+    },
+    "n_positions": 7,
+    "weighted_ter_pct": 0.2986,
+    "ter_coverage_pct": 93.0,
+    "internal_exposure_overlap": 0.1092,
+    "underlying_cash_yield": {
+      "portfolio_cash_yield_pct": [
+        1.61,
+        2.26
+      ],
+      "coverage_pct": 100.0,
+      "by_position": [
+        {
+          "etf": "SPYI",
+          "weight_pct": 45,
+          "underlying_yield_pct": [
+            1.4,
+            1.8
+          ],
+          "contribution_pp": [
+            0.63,
+            0.81
+          ]
+        },
+        {
+          "etf": "EIMI",
+          "weight_pct": 15,
+          "underlying_yield_pct": [
+            2.5,
+            3.2
+          ],
+          "contribution_pp": [
+            0.375,
+            0.48
+          ]
+        },
+        {
+          "etf": "GRID",
+          "weight_pct": 12,
+          "underlying_yield_pct": [
+            1.5,
+            2.5
+          ],
+          "contribution_pp": [
+            0.18,
+            0.3
+          ]
+        },
+        {
+          "etf": "SPY2",
+          "weight_pct": 7,
+          "underlying_yield_pct": [
+            2.5,
+            3.5
+          ],
+          "contribution_pp": [
+            0.175,
+            0.245
+          ]
+        },
+        {
+          "etf": "COPX",
+          "weight_pct": 5,
+          "underlying_yield_pct": [
+            2.5,
+            4.0
+          ],
+          "contribution_pp": [
+            0.125,
+            0.2
+          ]
+        },
+        {
+          "etf": "ROBG",
+          "weight_pct": 8,
+          "underlying_yield_pct": [
+            1.0,
+            1.8
+          ],
+          "contribution_pp": [
+            0.08,
+            0.144
+          ]
+        },
+        {
+          "etf": "SMH_UCITS",
+          "weight_pct": 8,
+          "underlying_yield_pct": [
+            0.6,
+            1.0
+          ],
+          "contribution_pp": [
+            0.048,
+            0.08
+          ]
+        }
+      ],
+      "basis": "Modelliert aus ETR_INPUTS je Bucket. Keine gemessenen Fonds-Bruttoertraege."
+    },
+    "distributing_weight_pct": 0,
+    "lookthrough": {
+      "portfolio_weight_total": 100,
+      "coverage": {
+        "holdings_pct": 43.0,
+        "country_pct": 15.0,
+        "sector_pct": 33.0
+      },
+      "top_lookthrough_holdings": {
+        "TSMC": {
+          "pct_of_portfolio": 2.751,
+          "pct_of_covered": 6.399
+        },
+        "Schneider Electric": {
+          "pct_of_portfolio": 1.112,
+          "pct_of_covered": 2.587
+        },
+        "Eaton": {
+          "pct_of_portfolio": 1.111,
+          "pct_of_covered": 2.584
+        },
+        "Samsung Electronics": {
+          "pct_of_portfolio": 1.11,
+          "pct_of_covered": 2.581
+        },
+        "SK hynix": {
+          "pct_of_portfolio": 1.024,
+          "pct_of_covered": 2.383
+        },
+        "Johnson Controls": {
+          "pct_of_portfolio": 1.015,
+          "pct_of_covered": 2.361
+        },
+        "ABB": {
+          "pct_of_portfolio": 0.938,
+          "pct_of_covered": 2.182
+        },
+        "Quanta Services": {
+          "pct_of_portfolio": 0.929,
+          "pct_of_covered": 2.16
+        },
+        "NVIDIA": {
+          "pct_of_portfolio": 0.886,
+          "pct_of_covered": 2.06
+        },
+        "Micron": {
+          "pct_of_portfolio": 0.857,
+          "pct_of_covered": 1.993
+        },
+        "AMD": {
+          "pct_of_portfolio": 0.841,
+          "pct_of_covered": 1.955
+        },
+        "Tencent": {
+          "pct_of_portfolio": 0.354,
+          "pct_of_covered": 0.823
+        },
+        "Alibaba": {
+          "pct_of_portfolio": 0.231,
+          "pct_of_covered": 0.537
+        },
+        "Harmonic Drive Systems": {
+          "pct_of_portfolio": 0.163,
+          "pct_of_covered": 0.38
+        },
+        "Illumina": {
+          "pct_of_portfolio": 0.162,
+          "pct_of_covered": 0.376
+        },
+        "Fanuc": {
+          "pct_of_portfolio": 0.155,
+          "pct_of_covered": 0.361
+        },
+        "Zebra Technologies": {
+          "pct_of_portfolio": 0.154,
+          "pct_of_covered": 0.357
+        }
+      },
+      "country_weights": {
+        "CN": {
+          "pct_of_portfolio": 4.2,
+          "pct_of_covered": 28.0
+        },
+        "OTHER": {
+          "pct_of_portfolio": 2.775,
+          "pct_of_covered": 18.5
+        },
+        "IN": {
+          "pct_of_portfolio": 2.625,
+          "pct_of_covered": 17.5
+        },
+        "TW": {
+          "pct_of_portfolio": 2.625,
+          "pct_of_covered": 17.5
+        },
+        "KR": {
+          "pct_of_portfolio": 1.65,
+          "pct_of_covered": 11.0
+        },
+        "BR": {
+          "pct_of_portfolio": 0.6,
+          "pct_of_covered": 4.0
+        },
+        "SA": {
+          "pct_of_portfolio": 0.525,
+          "pct_of_covered": 3.5
+        }
+      },
+      "sector_weights": {
+        "Semiconductors": {
+          "pct_of_portfolio": 8.0,
+          "pct_of_covered": 24.242
+        },
+        "ElectronicAndElectricalEquipment": {
+          "pct_of_portfolio": 5.244,
+          "pct_of_covered": 15.891
+        },
+        "NonEnergyMinerals": {
+          "pct_of_portfolio": 4.601,
+          "pct_of_covered": 13.941
+        },
+        "Industrials": {
+          "pct_of_portfolio": 3.717,
+          "pct_of_covered": 11.263
+        },
+        "InformationTechnology": {
+          "pct_of_portfolio": 3.418,
+          "pct_of_covered": 10.356
+        },
+        "GeneralIndustrials": {
+          "pct_of_portfolio": 1.404,
+          "pct_of_covered": 4.255
+        },
+        "ElectricityUtilities": {
+          "pct_of_portfolio": 1.368,
+          "pct_of_covered": 4.145
+        },
+        "HealthCare": {
+          "pct_of_portfolio": 0.496,
+          "pct_of_covered": 1.503
+        },
+        "ConsumerDiscretionary": {
+          "pct_of_portfolio": 0.316,
+          "pct_of_covered": 0.958
+        },
+        "DistributionServices": {
+          "pct_of_portfolio": 0.231,
+          "pct_of_covered": 0.7
+        }
+      },
+      "sector_taxonomy_warning": "Sector figures mix GICS, ICB and vendor taxonomies across funds and are indicative only."
+    },
+    "warnings": [
+      "HOLDINGS COVERAGE ONLY 43% - the single-company figures above are lower bounds. True concentration is higher, possibly much higher.",
+      "COUNTRY COVERAGE ONLY 15% - country figures are lower bounds and the USA/China tests are NOT conclusive."
+    ],
+    "modelled_geography": {
+      "model_coverage_pct": 100.0,
+      "country": {
+        "US": 42.87,
+        "JP": 9.57,
+        "TW": 6.06,
+        "CN": 4.56,
+        "GB": 3.75,
+        "KR": 3.52,
+        "OTHER_DM": 3.12,
+        "FR": 3.03,
+        "IN": 2.81,
+        "CH": 2.7,
+        "CA": 2.39,
+        "AU": 2.03,
+        "DE": 1.94,
+        "NL": 1.91,
+        "IT": 1.69,
+        "BR": 1.26,
+        "OTHER_EM": 1.24,
+        "ZA": 0.9,
+        "ES": 0.78,
+        "SA": 0.62,
+        "MX": 0.48,
+        "SE": 0.47,
+        "OTHER": 0.44,
+        "IE": 0.41,
+        "CL": 0.32,
+        "SG": 0.28,
+        "FI": 0.24,
+        "OTHER_EU": 0.24,
+        "BE": 0.19,
+        "PE": 0.18
+      },
+      "region": {
+        "North America": 45.26,
+        "Europe": 17.34,
+        "Emerging Asia": 16.95,
+        "Developed Asia-Pacific": 11.88,
+        "Other Developed": 3.12,
+        "Latin America": 2.25,
+        "EMEA Emerging": 1.52,
+        "Other Emerging": 1.24,
+        "Unclassified": 0.44
+      },
+      "sector": {
+        "InformationTechnology": 29.11,
+        "Industrials": 16.82,
+        "Financials": 11.48,
+        "Materials": 7.82,
+        "RealEstate": 7.0,
+        "ConsumerDiscretionary": 6.72,
+        "Utilities": 5.88,
+        "CommunicationServices": 4.6,
+        "HealthCare": 4.14,
+        "Energy": 3.36,
+        "ConsumerStaples": 3.07
+      },
+      "basis": "MODELLED from research/raw/exposure_vectors.json x research/raw/dimension_geography.json. Not measured holdings data."
+    },
+    "modelled_warnings": [
+      "[modelled] COUNTRY US 42.9% > 40.0%."
+    ],
+    "savings_plan": [
+      {
+        "etf": "SPYI",
+        "weight_pct": 45,
+        "eur_per_month_exact": 450.0,
+        "execution_frequency": "monthly",
+        "eur_per_execution_rounded": 450.0,
+        "action": "MONTHLY",
+        "note": ""
+      },
+      {
+        "etf": "EIMI",
+        "weight_pct": 15,
+        "eur_per_month_exact": 150.0,
+        "execution_frequency": "monthly",
+        "eur_per_execution_rounded": 150.0,
+        "action": "MONTHLY",
+        "note": ""
+      },
+      {
+        "etf": "GRID",
+        "weight_pct": 12,
+        "eur_per_month_exact": 120.0,
+        "execution_frequency": "monthly",
+        "eur_per_execution_rounded": 120.0,
+        "action": "MONTHLY",
+        "note": ""
+      },
+      {
+        "etf": "ROBG",
+        "weight_pct": 8,
+        "eur_per_month_exact": 80.0,
+        "execution_frequency": "quarterly",
+        "eur_per_execution_rounded": 240.0,
+        "action": "QUARTERLY",
+        "note": "80 EUR/month is below the 100 EUR guideline. Accumulate and buy quarterly at ~240 EUR to keep spread cost per execution sensible."
+      },
+      {
+        "etf": "SMH_UCITS",
+        "weight_pct": 8,
+        "eur_per_month_exact": 80.0,
+        "execution_frequency": "quarterly",
+        "eur_per_execution_rounded": 240.0,
+        "action": "QUARTERLY",
+        "note": "80 EUR/month is below the 100 EUR guideline. Accumulate and buy quarterly at ~240 EUR to keep spread cost per execution sensible."
+      },
+      {
+        "etf": "SPY2",
+        "weight_pct": 7,
+        "eur_per_month_exact": 70.0,
+        "execution_frequency": "quarterly",
+        "eur_per_execution_rounded": 210.0,
+        "action": "QUARTERLY",
+        "note": "70 EUR/month is below the 100 EUR guideline. Accumulate and buy quarterly at ~210 EUR to keep spread cost per execution sensible."
+      },
+      {
+        "etf": "COPX",
+        "weight_pct": 5,
+        "eur_per_month_exact": 50.0,
+        "execution_frequency": "quarterly",
+        "eur_per_execution_rounded": 150.0,
+        "action": "QUARTERLY",
+        "note": "50 EUR/month is below the 100 EUR guideline. Accumulate and buy quarterly at ~150 EUR to keep spread cost per execution sensible."
+      }
+    ],
+    "savings_plan_summary": {
+      "positions": 7,
+      "monthly_executions": 3,
+      "eur_committed_monthly": 720.0,
+      "eur_parked_for_quarterly": 280.0,
+      "quarterly_positions": [
+        "ROBG",
+        "SMH_UCITS",
+        "SPY2",
+        "COPX"
+      ],
+      "micro_positions_flagged": [],
+      "residual_from_rounding_eur": 0.0
+    }
+  },
+  "7_synthesis": {
+    "label": "Synthese aus beiden Analysen",
+    "thesis": "Concedes the core criticism (a sector-neutral quality screen adds mega-cap overlap, not diversification, and owns no small caps), keeps the value counterweight the other portfolio lacks and names as its own main weakness, and swaps the concentrated 26-name semiconductor basket for the 313-name one that actually reaches the equipment segment both analyses call the real moat.",
+    "weights": {
+      "SPYI": 40,
+      "EIMI": 14,
+      "GRID": 13,
+      "TDIV": 12,
+      "SEMI": 9,
+      "ROBG": 7,
+      "COPX": 5
+    },
+    "n_positions": 7,
+    "weighted_ter_pct": 0.3357,
+    "ter_coverage_pct": 100.0,
+    "internal_exposure_overlap": 0.1798,
+    "underlying_cash_yield": {
+      "portfolio_cash_yield_pct": [
+        1.83,
+        2.57
+      ],
+      "coverage_pct": 100.0,
+      "by_position": [
+        {
+          "etf": "SPYI",
+          "weight_pct": 40,
+          "underlying_yield_pct": [
+            1.4,
+            1.8
+          ],
+          "contribution_pp": [
+            0.56,
+            0.72
+          ]
+        },
+        {
+          "etf": "TDIV",
+          "weight_pct": 12,
+          "underlying_yield_pct": [
+            4.0,
+            5.5
+          ],
+          "contribution_pp": [
+            0.48,
+            0.66
+          ]
+        },
+        {
+          "etf": "EIMI",
+          "weight_pct": 14,
+          "underlying_yield_pct": [
+            2.5,
+            3.2
+          ],
+          "contribution_pp": [
+            0.35,
+            0.448
+          ]
+        },
+        {
+          "etf": "GRID",
+          "weight_pct": 13,
+          "underlying_yield_pct": [
+            1.5,
+            2.5
+          ],
+          "contribution_pp": [
+            0.195,
+            0.325
+          ]
+        },
+        {
+          "etf": "COPX",
+          "weight_pct": 5,
+          "underlying_yield_pct": [
+            2.5,
+            4.0
+          ],
+          "contribution_pp": [
+            0.125,
+            0.2
+          ]
+        },
+        {
+          "etf": "ROBG",
+          "weight_pct": 7,
+          "underlying_yield_pct": [
+            1.0,
+            1.8
+          ],
+          "contribution_pp": [
+            0.07,
+            0.126
+          ]
+        },
+        {
+          "etf": "SEMI",
+          "weight_pct": 9,
+          "underlying_yield_pct": [
+            0.6,
+            1.0
+          ],
+          "contribution_pp": [
+            0.054,
+            0.09
+          ]
+        }
+      ],
+      "basis": "Modelliert aus ETR_INPUTS je Bucket. Keine gemessenen Fonds-Bruttoertraege."
+    },
+    "distributing_weight_pct": 12,
+    "lookthrough": {
+      "portfolio_weight_total": 100,
+      "coverage": {
+        "holdings_pct": 55.0,
+        "country_pct": 14.0,
+        "sector_pct": 34.0
+      },
+      "top_lookthrough_holdings": {
+        "TSMC": {
+          "pct_of_portfolio": 2.465,
+          "pct_of_covered": 4.481
+        },
+        "Schneider Electric": {
+          "pct_of_portfolio": 1.205,
+          "pct_of_covered": 2.191
+        },
+        "Eaton": {
+          "pct_of_portfolio": 1.204,
+          "pct_of_covered": 2.189
+        },
+        "Johnson Controls": {
+          "pct_of_portfolio": 1.1,
+          "pct_of_covered": 2.0
+        },
+        "Samsung Electronics": {
+          "pct_of_portfolio": 1.036,
+          "pct_of_covered": 1.884
+        },
+        "ABB": {
+          "pct_of_portfolio": 1.017,
+          "pct_of_covered": 1.848
+        },
+        "Quanta Services": {
+          "pct_of_portfolio": 1.006,
+          "pct_of_covered": 1.829
+        },
+        "SK hynix": {
+          "pct_of_portfolio": 0.956,
+          "pct_of_covered": 1.739
+        },
+        "Micron": {
+          "pct_of_portfolio": 0.804,
+          "pct_of_covered": 1.461
+        },
+        "AMD": {
+          "pct_of_portfolio": 0.719,
+          "pct_of_covered": 1.307
+        },
+        "NVIDIA": {
+          "pct_of_portfolio": 0.626,
+          "pct_of_covered": 1.137
+        },
+        "Broadcom": {
+          "pct_of_portfolio": 0.624,
+          "pct_of_covered": 1.134
+        },
+        "HSBC": {
+          "pct_of_portfolio": 0.559,
+          "pct_of_covered": 1.017
+        },
+        "Verizon": {
+          "pct_of_portfolio": 0.54,
+          "pct_of_covered": 0.982
+        },
+        "Nestle": {
+          "pct_of_portfolio": 0.515,
+          "pct_of_covered": 0.936
+        },
+        "Pfizer": {
+          "pct_of_portfolio": 0.458,
+          "pct_of_covered": 0.833
+        },
+        "Shell": {
+          "pct_of_portfolio": 0.392,
+          "pct_of_covered": 0.713
+        },
+        "Tencent": {
+          "pct_of_portfolio": 0.33,
+          "pct_of_covered": 0.601
+        },
+        "Alibaba": {
+          "pct_of_portfolio": 0.216,
+          "pct_of_covered": 0.392
+        },
+        "Harmonic Drive Systems": {
+          "pct_of_portfolio": 0.143,
+          "pct_of_covered": 0.26
+        }
+      },
+      "country_weights": {
+        "CN": {
+          "pct_of_portfolio": 3.92,
+          "pct_of_covered": 28.0
+        },
+        "OTHER": {
+          "pct_of_portfolio": 2.59,
+          "pct_of_covered": 18.5
+        },
+        "IN": {
+          "pct_of_portfolio": 2.45,
+          "pct_of_covered": 17.5
+        },
+        "TW": {
+          "pct_of_portfolio": 2.45,
+          "pct_of_covered": 17.5
+        },
+        "KR": {
+          "pct_of_portfolio": 1.54,
+          "pct_of_covered": 11.0
+        },
+        "BR": {
+          "pct_of_portfolio": 0.56,
+          "pct_of_covered": 4.0
+        },
+        "SA": {
+          "pct_of_portfolio": 0.49,
+          "pct_of_covered": 3.5
+        }
+      },
+      "sector_weights": {
+        "SemisAndSemiEquipment": {
+          "pct_of_portfolio": 9.0,
+          "pct_of_covered": 26.471
+        },
+        "ElectronicAndElectricalEquipment": {
+          "pct_of_portfolio": 5.681,
+          "pct_of_covered": 16.709
+        },
+        "NonEnergyMinerals": {
+          "pct_of_portfolio": 4.601,
+          "pct_of_covered": 13.531
+        },
+        "Industrials": {
+          "pct_of_portfolio": 3.252,
+          "pct_of_covered": 9.565
+        },
+        "InformationTechnology": {
+          "pct_of_portfolio": 2.99,
+          "pct_of_covered": 8.795
+        },
+        "GeneralIndustrials": {
+          "pct_of_portfolio": 1.521,
+          "pct_of_covered": 4.474
+        },
+        "ElectricityUtilities": {
+          "pct_of_portfolio": 1.482,
+          "pct_of_covered": 4.359
+        },
+        "HealthCare": {
+          "pct_of_portfolio": 0.434,
+          "pct_of_covered": 1.276
+        },
+        "ConsumerDiscretionary": {
+          "pct_of_portfolio": 0.277,
+          "pct_of_covered": 0.813
+        },
+        "DistributionServices": {
+          "pct_of_portfolio": 0.231,
+          "pct_of_covered": 0.679
+        }
+      },
+      "sector_taxonomy_warning": "Sector figures mix GICS, ICB and vendor taxonomies across funds and are indicative only."
+    },
+    "warnings": [
+      "HOLDINGS COVERAGE ONLY 55% - the single-company figures above are lower bounds. True concentration is higher, possibly much higher.",
+      "COUNTRY COVERAGE ONLY 14% - country figures are lower bounds and the USA/China tests are NOT conclusive."
+    ],
+    "modelled_geography": {
+      "model_coverage_pct": 100.0,
+      "country": {
+        "US": 38.94,
+        "JP": 8.44,
+        "TW": 6.0,
+        "GB": 4.43,
+        "FR": 4.28,
+        "CN": 4.25,
+        "KR": 3.42,
+        "CH": 3.12,
+        "OTHER_DM": 2.86,
+        "DE": 2.77,
+        "IN": 2.64,
+        "IT": 2.6,
+        "CA": 2.56,
+        "NL": 2.54,
+        "AU": 1.88,
+        "ES": 1.55,
+        "BR": 1.16,
+        "OTHER_EM": 1.16,
+        "ZA": 0.92,
+        "SA": 0.57,
+        "OTHER": 0.55,
+        "FI": 0.48,
+        "OTHER_EU": 0.48,
+        "SE": 0.48,
+        "MX": 0.45,
+        "IE": 0.44,
+        "CL": 0.41,
+        "BE": 0.39,
+        "PE": 0.23
+      },
+      "region": {
+        "North America": 41.5,
+        "Europe": 23.56,
+        "Emerging Asia": 16.31,
+        "Developed Asia-Pacific": 10.33,
+        "Other Developed": 2.86,
+        "Latin America": 2.24,
+        "EMEA Emerging": 1.49,
+        "Other Emerging": 1.16,
+        "Unclassified": 0.55
+      },
+      "sector": {
+        "InformationTechnology": 28.64,
+        "Industrials": 17.34,
+        "Financials": 13.77,
+        "Materials": 9.31,
+        "Utilities": 8.49,
+        "ConsumerDiscretionary": 6.4,
+        "CommunicationServices": 4.47,
+        "HealthCare": 4.38,
+        "Energy": 3.94,
+        "ConsumerStaples": 3.25
+      },
+      "basis": "MODELLED from research/raw/exposure_vectors.json x research/raw/dimension_geography.json. Not measured holdings data."
+    },
+    "modelled_warnings": [],
+    "savings_plan": [
+      {
+        "etf": "SPYI",
+        "weight_pct": 40,
+        "eur_per_month_exact": 400.0,
+        "execution_frequency": "monthly",
+        "eur_per_execution_rounded": 400.0,
+        "action": "MONTHLY",
+        "note": ""
+      },
+      {
+        "etf": "EIMI",
+        "weight_pct": 14,
+        "eur_per_month_exact": 140.0,
+        "execution_frequency": "monthly",
+        "eur_per_execution_rounded": 140.0,
+        "action": "MONTHLY",
+        "note": ""
+      },
+      {
+        "etf": "GRID",
+        "weight_pct": 13,
+        "eur_per_month_exact": 130.0,
+        "execution_frequency": "monthly",
+        "eur_per_execution_rounded": 130.0,
+        "action": "MONTHLY",
+        "note": ""
+      },
+      {
+        "etf": "TDIV",
+        "weight_pct": 12,
+        "eur_per_month_exact": 120.0,
+        "execution_frequency": "monthly",
+        "eur_per_execution_rounded": 120.0,
+        "action": "MONTHLY",
+        "note": ""
+      },
+      {
+        "etf": "SEMI",
+        "weight_pct": 9,
+        "eur_per_month_exact": 90.0,
+        "execution_frequency": "quarterly",
+        "eur_per_execution_rounded": 270.0,
+        "action": "QUARTERLY",
+        "note": "90 EUR/month is below the 100 EUR guideline. Accumulate and buy quarterly at ~270 EUR to keep spread cost per execution sensible."
+      },
+      {
+        "etf": "ROBG",
+        "weight_pct": 7,
+        "eur_per_month_exact": 70.0,
+        "execution_frequency": "quarterly",
+        "eur_per_execution_rounded": 210.0,
+        "action": "QUARTERLY",
+        "note": "70 EUR/month is below the 100 EUR guideline. Accumulate and buy quarterly at ~210 EUR to keep spread cost per execution sensible."
+      },
+      {
+        "etf": "COPX",
+        "weight_pct": 5,
+        "eur_per_month_exact": 50.0,
+        "execution_frequency": "quarterly",
+        "eur_per_execution_rounded": 150.0,
+        "action": "QUARTERLY",
+        "note": "50 EUR/month is below the 100 EUR guideline. Accumulate and buy quarterly at ~150 EUR to keep spread cost per execution sensible."
+      }
+    ],
+    "savings_plan_summary": {
+      "positions": 7,
+      "monthly_executions": 4,
+      "eur_committed_monthly": 790.0,
+      "eur_parked_for_quarterly": 210.0,
+      "quarterly_positions": [
+        "SEMI",
+        "ROBG",
+        "COPX"
+      ],
+      "micro_positions_flagged": [],
+      "residual_from_rounding_eur": 0.0
+    }
+  },
+  "5_final_recommendation": {
+    "label": "FINAL RECOMMENDATION",
+    "thesis": "Derived from the bucket ranking, not from the starting list. Keeps the two highest-scoring buckets large (EM on valuation, grid on demand-plus-diversification), sizes semiconductors DOWN despite the best demand score because valuation and overlap both argue against it, and drops robotics and real estate entirely rather than carry two sub-scale positions.",
+    "weights": {
+      "IWQU": 30,
+      "EIMI": 22,
+      "GRID": 13,
+      "TDIV": 13,
+      "SEMI": 10,
+      "CNYA": 7,
+      "COPX": 5
+    },
+    "n_positions": 7,
+    "weighted_ter_pct": 0.3364,
+    "ter_coverage_pct": 100.0,
+    "internal_exposure_overlap": 0.121,
+    "underlying_cash_yield": {
+      "portfolio_cash_yield_pct": [
+        2.01,
+        2.79
+      ],
+      "coverage_pct": 100.0,
+      "by_position": [
+        {
+          "etf": "TDIV",
+          "weight_pct": 13,
+          "underlying_yield_pct": [
+            4.0,
+            5.5
+          ],
+          "contribution_pp": [
+            0.52,
+            0.715
+          ]
+        },
+        {
+          "etf": "EIMI",
+          "weight_pct": 22,
+          "underlying_yield_pct": [
+            2.5,
+            3.2
+          ],
+          "contribution_pp": [
+            0.55,
+            0.704
+          ]
+        },
+        {
+          "etf": "IWQU",
+          "weight_pct": 30,
+          "underlying_yield_pct": [
+            1.4,
+            1.8
+          ],
+          "contribution_pp": [
+            0.42,
+            0.54
+          ]
+        },
+        {
+          "etf": "GRID",
+          "weight_pct": 13,
+          "underlying_yield_pct": [
+            1.5,
+            2.5
+          ],
+          "contribution_pp": [
+            0.195,
+            0.325
+          ]
+        },
+        {
+          "etf": "CNYA",
+          "weight_pct": 7,
+          "underlying_yield_pct": [
+            2.0,
+            3.0
+          ],
+          "contribution_pp": [
+            0.14,
+            0.21
+          ]
+        },
+        {
+          "etf": "COPX",
+          "weight_pct": 5,
+          "underlying_yield_pct": [
+            2.5,
+            4.0
+          ],
+          "contribution_pp": [
+            0.125,
+            0.2
+          ]
+        },
+        {
+          "etf": "SEMI",
+          "weight_pct": 10,
+          "underlying_yield_pct": [
+            0.6,
+            1.0
+          ],
+          "contribution_pp": [
+            0.06,
+            0.1
+          ]
+        }
+      ],
+      "basis": "Modelliert aus ETR_INPUTS je Bucket. Keine gemessenen Fonds-Bruttoertraege."
+    },
+    "distributing_weight_pct": 13,
+    "lookthrough": {
+      "portfolio_weight_total": 100,
+      "coverage": {
+        "holdings_pct": 58.0,
+        "country_pct": 29.0,
+        "sector_pct": 35.0
+      },
+      "top_lookthrough_holdings": {
+        "TSMC": {
+          "pct_of_portfolio": 3.567,
+          "pct_of_covered": 6.15
+        },
+        "Samsung Electronics": {
+          "pct_of_portfolio": 1.628,
+          "pct_of_covered": 2.807
+        },
+        "SK hynix": {
+          "pct_of_portfolio": 1.503,
+          "pct_of_covered": 2.591
+        },
+        "Schneider Electric": {
+          "pct_of_portfolio": 1.205,
+          "pct_of_covered": 2.078
+        },
+        "Eaton": {
+          "pct_of_portfolio": 1.204,
+          "pct_of_covered": 2.076
+        },
+        "Johnson Controls": {
+          "pct_of_portfolio": 1.1,
+          "pct_of_covered": 1.896
+        },
+        "ABB": {
+          "pct_of_portfolio": 1.017,
+          "pct_of_covered": 1.753
+        },
+        "Quanta Services": {
+          "pct_of_portfolio": 1.006,
+          "pct_of_covered": 1.735
+        },
+        "Micron": {
+          "pct_of_portfolio": 0.893,
+          "pct_of_covered": 1.54
+        },
+        "AMD": {
+          "pct_of_portfolio": 0.799,
+          "pct_of_covered": 1.378
+        },
+        "NVIDIA": {
+          "pct_of_portfolio": 0.695,
+          "pct_of_covered": 1.198
+        },
+        "Broadcom": {
+          "pct_of_portfolio": 0.693,
+          "pct_of_covered": 1.195
+        },
+        "HSBC": {
+          "pct_of_portfolio": 0.606,
+          "pct_of_covered": 1.044
+        },
+        "Verizon": {
+          "pct_of_portfolio": 0.585,
+          "pct_of_covered": 1.009
+        },
+        "Nestle": {
+          "pct_of_portfolio": 0.558,
+          "pct_of_covered": 0.962
+        },
+        "Tencent": {
+          "pct_of_portfolio": 0.519,
+          "pct_of_covered": 0.895
+        },
+        "Pfizer": {
+          "pct_of_portfolio": 0.497,
+          "pct_of_covered": 0.856
+        },
+        "Shell": {
+          "pct_of_portfolio": 0.425,
+          "pct_of_covered": 0.733
+        },
+        "Alibaba": {
+          "pct_of_portfolio": 0.339,
+          "pct_of_covered": 0.584
+        }
+      },
+      "country_weights": {
+        "CN": {
+          "pct_of_portfolio": 13.16,
+          "pct_of_covered": 45.379
+        },
+        "OTHER": {
+          "pct_of_portfolio": 4.07,
+          "pct_of_covered": 14.034
+        },
+        "IN": {
+          "pct_of_portfolio": 3.85,
+          "pct_of_covered": 13.276
+        },
+        "TW": {
+          "pct_of_portfolio": 3.85,
+          "pct_of_covered": 13.276
+        },
+        "KR": {
+          "pct_of_portfolio": 2.42,
+          "pct_of_covered": 8.345
+        },
+        "BR": {
+          "pct_of_portfolio": 0.88,
+          "pct_of_covered": 3.034
+        },
+        "SA": {
+          "pct_of_portfolio": 0.77,
+          "pct_of_covered": 2.655
+        }
+      },
+      "sector_weights": {
+        "SemisAndSemiEquipment": {
+          "pct_of_portfolio": 10.0,
+          "pct_of_covered": 28.571
+        },
+        "ElectronicAndElectricalEquipment": {
+          "pct_of_portfolio": 5.681,
+          "pct_of_covered": 16.231
+        },
+        "NonEnergyMinerals": {
+          "pct_of_portfolio": 4.601,
+          "pct_of_covered": 13.144
+        },
+        "Finance": {
+          "pct_of_portfolio": 1.536,
+          "pct_of_covered": 4.39
+        },
+        "GeneralIndustrials": {
+          "pct_of_portfolio": 1.521,
+          "pct_of_covered": 4.346
+        },
+        "ElectricityUtilities": {
+          "pct_of_portfolio": 1.482,
+          "pct_of_covered": 4.234
+        },
+        "ElectronicTechnology": {
+          "pct_of_portfolio": 1.136,
+          "pct_of_covered": 3.246
+        },
+        "ProducerManufacturing": {
+          "pct_of_portfolio": 1.089,
+          "pct_of_covered": 3.11
+        },
+        "DistributionServices": {
+          "pct_of_portfolio": 0.231,
+          "pct_of_covered": 0.66
+        }
+      },
+      "sector_taxonomy_warning": "Sector figures mix GICS, ICB and vendor taxonomies across funds and are indicative only."
+    },
+    "warnings": [
+      "HOLDINGS COVERAGE ONLY 58% - the single-company figures above are lower bounds. True concentration is higher, possibly much higher.",
+      "COUNTRY COVERAGE ONLY 29% - country figures are lower bounds and the USA/China tests are NOT conclusive."
+    ],
+    "modelled_geography": {
+      "model_coverage_pct": 100.0,
+      "country": {
+        "US": 35.65,
+        "CN": 11.4,
+        "TW": 6.4,
+        "JP": 5.14,
+        "GB": 4.17,
+        "FR": 3.88,
+        "KR": 3.74,
+        "IN": 2.97,
+        "CH": 2.7,
+        "OTHER_DM": 2.64,
+        "CA": 2.5,
+        "NL": 2.46,
+        "IT": 2.4,
+        "DE": 2.11,
+        "AU": 1.86,
+        "BR": 1.56,
+        "OTHER_EM": 1.43,
+        "ES": 1.36,
+        "ZA": 1.13,
+        "SA": 0.77,
+        "MX": 0.6,
+        "OTHER": 0.56,
+        "IE": 0.44,
+        "CL": 0.41,
+        "FI": 0.4,
+        "OTHER_EU": 0.4,
+        "SE": 0.35,
+        "BE": 0.32,
+        "PE": 0.24
+      },
+      "region": {
+        "North America": 38.15,
+        "Emerging Asia": 24.52,
+        "Europe": 20.99,
+        "Developed Asia-Pacific": 7.0,
+        "Latin America": 2.81,
+        "Other Developed": 2.64,
+        "EMEA Emerging": 1.9,
+        "Other Emerging": 1.43,
+        "Unclassified": 0.56
+      },
+      "sector": {
+        "InformationTechnology": 28.45,
+        "Industrials": 15.42,
+        "Financials": 14.85,
+        "Materials": 10.12,
+        "Utilities": 8.46,
+        "ConsumerDiscretionary": 6.26,
+        "HealthCare": 4.38,
+        "CommunicationServices": 4.19,
+        "Energy": 4.07,
+        "ConsumerStaples": 3.8
+      },
+      "basis": "MODELLED from research/raw/exposure_vectors.json x research/raw/dimension_geography.json. Not measured holdings data."
+    },
+    "modelled_warnings": [],
+    "savings_plan": [
+      {
+        "etf": "IWQU",
+        "weight_pct": 30,
+        "eur_per_month_exact": 300.0,
+        "execution_frequency": "monthly",
+        "eur_per_execution_rounded": 300.0,
+        "action": "MONTHLY",
+        "note": ""
+      },
+      {
+        "etf": "EIMI",
+        "weight_pct": 22,
+        "eur_per_month_exact": 220.0,
+        "execution_frequency": "monthly",
+        "eur_per_execution_rounded": 220.0,
+        "action": "MONTHLY",
+        "note": ""
+      },
+      {
+        "etf": "GRID",
+        "weight_pct": 13,
+        "eur_per_month_exact": 130.0,
+        "execution_frequency": "monthly",
+        "eur_per_execution_rounded": 130.0,
+        "action": "MONTHLY",
+        "note": ""
+      },
+      {
+        "etf": "TDIV",
+        "weight_pct": 13,
+        "eur_per_month_exact": 130.0,
+        "execution_frequency": "monthly",
+        "eur_per_execution_rounded": 130.0,
+        "action": "MONTHLY",
+        "note": ""
+      },
+      {
+        "etf": "SEMI",
+        "weight_pct": 10,
+        "eur_per_month_exact": 100.0,
+        "execution_frequency": "monthly",
+        "eur_per_execution_rounded": 100.0,
+        "action": "MONTHLY",
+        "note": ""
+      },
+      {
+        "etf": "CNYA",
+        "weight_pct": 7,
+        "eur_per_month_exact": 70.0,
+        "execution_frequency": "quarterly",
+        "eur_per_execution_rounded": 210.0,
+        "action": "QUARTERLY",
+        "note": "70 EUR/month is below the 100 EUR guideline. Accumulate and buy quarterly at ~210 EUR to keep spread cost per execution sensible."
+      },
+      {
+        "etf": "COPX",
+        "weight_pct": 5,
+        "eur_per_month_exact": 50.0,
+        "execution_frequency": "quarterly",
+        "eur_per_execution_rounded": 150.0,
+        "action": "QUARTERLY",
+        "note": "50 EUR/month is below the 100 EUR guideline. Accumulate and buy quarterly at ~150 EUR to keep spread cost per execution sensible."
+      }
+    ],
+    "savings_plan_summary": {
+      "positions": 7,
+      "monthly_executions": 5,
+      "eur_committed_monthly": 880.0,
+      "eur_parked_for_quarterly": 120.0,
+      "quarterly_positions": [
+        "CNYA",
+        "COPX"
+      ],
+      "micro_positions_flagged": [],
+      "residual_from_rounding_eur": 0.0
+    }
+  },
+  "5b_final_directa_pac_variant": {
+    "label": "FINAL RECOMMENDATION - Directa PAC variant",
+    "thesis": "Identical thesis, but GRID (First Trust) and COPX (Global X) are replaced because neither issuer appears on Directa's published commission-free savings-plan issuer list. Both substitutes are worse expressions of the same idea and the report says so explicitly.",
+    "weights": {
+      "IWQU": 30,
+      "EIMI": 22,
+      "WIRE": 13,
+      "TDIV": 13,
+      "SEMI": 10,
+      "CNYA": 7,
+      "GDIG": 5
+    },
+    "n_positions": 7,
+    "weighted_ter_pct": 0.2975,
+    "ter_coverage_pct": 100.0,
+    "internal_exposure_overlap": 0.1529,
+    "underlying_cash_yield": {
+      "portfolio_cash_yield_pct": [
+        2.01,
+        2.79
+      ],
+      "coverage_pct": 100.0,
+      "by_position": [
+        {
+          "etf": "TDIV",
+          "weight_pct": 13,
+          "underlying_yield_pct": [
+            4.0,
+            5.5
+          ],
+          "contribution_pp": [
+            0.52,
+            0.715
+          ]
+        },
+        {
+          "etf": "EIMI",
+          "weight_pct": 22,
+          "underlying_yield_pct": [
+            2.5,
+            3.2
+          ],
+          "contribution_pp": [
+            0.55,
+            0.704
+          ]
+        },
+        {
+          "etf": "IWQU",
+          "weight_pct": 30,
+          "underlying_yield_pct": [
+            1.4,
+            1.8
+          ],
+          "contribution_pp": [
+            0.42,
+            0.54
+          ]
+        },
+        {
+          "etf": "WIRE",
+          "weight_pct": 13,
+          "underlying_yield_pct": [
+            1.5,
+            2.5
+          ],
+          "contribution_pp": [
+            0.195,
+            0.325
+          ]
+        },
+        {
+          "etf": "CNYA",
+          "weight_pct": 7,
+          "underlying_yield_pct": [
+            2.0,
+            3.0
+          ],
+          "contribution_pp": [
+            0.14,
+            0.21
+          ]
+        },
+        {
+          "etf": "GDIG",
+          "weight_pct": 5,
+          "underlying_yield_pct": [
+            2.5,
+            4.0
+          ],
+          "contribution_pp": [
+            0.125,
+            0.2
+          ]
+        },
+        {
+          "etf": "SEMI",
+          "weight_pct": 10,
+          "underlying_yield_pct": [
+            0.6,
+            1.0
+          ],
+          "contribution_pp": [
+            0.06,
+            0.1
+          ]
+        }
+      ],
+      "basis": "Modelliert aus ETR_INPUTS je Bucket. Keine gemessenen Fonds-Bruttoertraege."
+    },
+    "distributing_weight_pct": 13,
+    "lookthrough": {
+      "portfolio_weight_total": 100,
+      "coverage": {
+        "holdings_pct": 50.0,
+        "country_pct": 29.0,
+        "sector_pct": 35.0
+      },
+      "top_lookthrough_holdings": {
+        "TSMC": {
+          "pct_of_portfolio": 3.567,
+          "pct_of_covered": 7.134
+        },
+        "Samsung Electronics": {
+          "pct_of_portfolio": 1.628,
+          "pct_of_covered": 3.256
+        },
+        "SK hynix": {
+          "pct_of_portfolio": 1.503,
+          "pct_of_covered": 3.005
+        },
+        "Micron": {
+          "pct_of_portfolio": 0.893,
+          "pct_of_covered": 1.786
+        },
+        "AMD": {
+          "pct_of_portfolio": 0.799,
+          "pct_of_covered": 1.598
+        },
+        "NVIDIA": {
+          "pct_of_portfolio": 0.695,
+          "pct_of_covered": 1.39
+        },
+        "Broadcom": {
+          "pct_of_portfolio": 0.693,
+          "pct_of_covered": 1.386
+        },
+        "HSBC": {
+          "pct_of_portfolio": 0.606,
+          "pct_of_covered": 1.212
+        },
+        "Verizon": {
+          "pct_of_portfolio": 0.585,
+          "pct_of_covered": 1.17
+        },
+        "Nestle": {
+          "pct_of_portfolio": 0.558,
+          "pct_of_covered": 1.115
+        },
+        "BHP": {
+          "pct_of_portfolio": 0.52,
+          "pct_of_covered": 1.041
+        },
+        "Tencent": {
+          "pct_of_portfolio": 0.519,
+          "pct_of_covered": 1.038
+        },
+        "Pfizer": {
+          "pct_of_portfolio": 0.497,
+          "pct_of_covered": 0.993
+        },
+        "Shell": {
+          "pct_of_portfolio": 0.425,
+          "pct_of_covered": 0.85
+        },
+        "Alibaba": {
+          "pct_of_portfolio": 0.339,
+          "pct_of_covered": 0.678
+        },
+        "Newmont": {
+          "pct_of_portfolio": 0.274,
+          "pct_of_covered": 0.548
+        },
+        "Rio Tinto": {
+          "pct_of_portfolio": 0.262,
+          "pct_of_covered": 0.524
+        },
+        "Freeport-McMoRan": {
+          "pct_of_portfolio": 0.216,
+          "pct_of_covered": 0.432
+        },
+        "Agnico Eagle": {
+          "pct_of_portfolio": 0.211,
+          "pct_of_covered": 0.422
+        }
+      },
+      "country_weights": {
+        "CN": {
+          "pct_of_portfolio": 13.16,
+          "pct_of_covered": 45.379
+        },
+        "OTHER": {
+          "pct_of_portfolio": 4.07,
+          "pct_of_covered": 14.034
+        },
+        "IN": {
+          "pct_of_portfolio": 3.85,
+          "pct_of_covered": 13.276
+        },
+        "TW": {
+          "pct_of_portfolio": 3.85,
+          "pct_of_covered": 13.276
+        },
+        "KR": {
+          "pct_of_portfolio": 2.42,
+          "pct_of_covered": 8.345
+        },
+        "BR": {
+          "pct_of_portfolio": 0.88,
+          "pct_of_covered": 3.034
+        },
+        "SA": {
+          "pct_of_portfolio": 0.77,
+          "pct_of_covered": 2.655
+        }
+      },
+      "sector_weights": {
+        "SemisAndSemiEquipment": {
+          "pct_of_portfolio": 10.0,
+          "pct_of_covered": 28.571
+        },
+        "Industrials": {
+          "pct_of_portfolio": 6.6,
+          "pct_of_covered": 18.857
+        },
+        "Technology": {
+          "pct_of_portfolio": 5.686,
+          "pct_of_covered": 16.246
+        },
+        "Materials": {
+          "pct_of_portfolio": 5.0,
+          "pct_of_covered": 14.286
+        },
+        "Finance": {
+          "pct_of_portfolio": 1.536,
+          "pct_of_covered": 4.39
+        },
+        "ElectronicTechnology": {
+          "pct_of_portfolio": 1.136,
+          "pct_of_covered": 3.246
+        },
+        "ProducerManufacturing": {
+          "pct_of_portfolio": 1.089,
+          "pct_of_covered": 3.11
+        },
+        "ConsumerCyclical": {
+          "pct_of_portfolio": 0.357,
+          "pct_of_covered": 1.021
+        },
+        "Utilities": {
+          "pct_of_portfolio": 0.356,
+          "pct_of_covered": 1.018
+        }
+      },
+      "sector_taxonomy_warning": "Sector figures mix GICS, ICB and vendor taxonomies across funds and are indicative only."
+    },
+    "warnings": [
+      "HOLDINGS COVERAGE ONLY 50% - the single-company figures above are lower bounds. True concentration is higher, possibly much higher.",
+      "COUNTRY COVERAGE ONLY 29% - country figures are lower bounds and the USA/China tests are NOT conclusive."
+    ],
+    "modelled_geography": {
+      "model_coverage_pct": 100.0,
+      "country": {
+        "US": 37.32,
+        "CN": 11.56,
+        "TW": 6.77,
+        "JP": 5.18,
+        "KR": 3.88,
+        "GB": 3.72,
+        "FR": 3.39,
+        "IN": 3.03,
+        "NL": 2.57,
+        "OTHER_DM": 2.54,
+        "CH": 2.38,
+        "CA": 2.34,
+        "IT": 1.96,
+        "DE": 1.96,
+        "AU": 1.78,
+        "BR": 1.68,
+        "OTHER_EM": 1.49,
+        "ES": 1.18,
+        "ZA": 1.14,
+        "SA": 0.83,
+        "MX": 0.64,
+        "OTHER": 0.5,
+        "CL": 0.36,
+        "FI": 0.36,
+        "OTHER_EU": 0.36,
+        "IE": 0.33,
+        "BE": 0.29,
+        "SE": 0.26,
+        "PE": 0.21
+      },
+      "region": {
+        "North America": 39.66,
+        "Emerging Asia": 25.24,
+        "Europe": 18.75,
+        "Developed Asia-Pacific": 6.96,
+        "Latin America": 2.89,
+        "Other Developed": 2.54,
+        "EMEA Emerging": 1.97,
+        "Other Emerging": 1.49,
+        "Unclassified": 0.5
+      },
+      "sector": {
+        "InformationTechnology": 31.25,
+        "Financials": 14.74,
+        "Industrials": 13.82,
+        "Materials": 9.48,
+        "Utilities": 7.18,
+        "ConsumerDiscretionary": 6.58,
+        "CommunicationServices": 4.59,
+        "HealthCare": 4.42,
+        "Energy": 4.11,
+        "ConsumerStaples": 3.83
+      },
+      "basis": "MODELLED from research/raw/exposure_vectors.json x research/raw/dimension_geography.json. Not measured holdings data."
+    },
+    "modelled_warnings": [
+      "[modelled] SECTOR InformationTechnology 31.2% > 30.0%."
+    ],
+    "savings_plan": [
+      {
+        "etf": "IWQU",
+        "weight_pct": 30,
+        "eur_per_month_exact": 300.0,
+        "execution_frequency": "monthly",
+        "eur_per_execution_rounded": 300.0,
+        "action": "MONTHLY",
+        "note": ""
+      },
+      {
+        "etf": "EIMI",
+        "weight_pct": 22,
+        "eur_per_month_exact": 220.0,
+        "execution_frequency": "monthly",
+        "eur_per_execution_rounded": 220.0,
+        "action": "MONTHLY",
+        "note": ""
+      },
+      {
+        "etf": "WIRE",
+        "weight_pct": 13,
+        "eur_per_month_exact": 130.0,
+        "execution_frequency": "monthly",
+        "eur_per_execution_rounded": 130.0,
+        "action": "MONTHLY",
+        "note": ""
+      },
+      {
+        "etf": "TDIV",
+        "weight_pct": 13,
+        "eur_per_month_exact": 130.0,
+        "execution_frequency": "monthly",
+        "eur_per_execution_rounded": 130.0,
+        "action": "MONTHLY",
+        "note": ""
+      },
+      {
+        "etf": "SEMI",
+        "weight_pct": 10,
+        "eur_per_month_exact": 100.0,
+        "execution_frequency": "monthly",
+        "eur_per_execution_rounded": 100.0,
+        "action": "MONTHLY",
+        "note": ""
+      },
+      {
+        "etf": "CNYA",
+        "weight_pct": 7,
+        "eur_per_month_exact": 70.0,
+        "execution_frequency": "quarterly",
+        "eur_per_execution_rounded": 210.0,
+        "action": "QUARTERLY",
+        "note": "70 EUR/month is below the 100 EUR guideline. Accumulate and buy quarterly at ~210 EUR to keep spread cost per execution sensible."
+      },
+      {
+        "etf": "GDIG",
+        "weight_pct": 5,
+        "eur_per_month_exact": 50.0,
+        "execution_frequency": "quarterly",
+        "eur_per_execution_rounded": 150.0,
+        "action": "QUARTERLY",
+        "note": "50 EUR/month is below the 100 EUR guideline. Accumulate and buy quarterly at ~150 EUR to keep spread cost per execution sensible."
+      }
+    ],
+    "savings_plan_summary": {
+      "positions": 7,
+      "monthly_executions": 5,
+      "eur_committed_monthly": 880.0,
+      "eur_parked_for_quarterly": 120.0,
+      "quarterly_positions": [
+        "CNYA",
+        "GDIG"
+      ],
+      "micro_positions_flagged": [],
+      "residual_from_rounding_eur": 0.0
+    }
+  },
+  "4_barbell": {
+    "label": "Barbell",
+    "thesis": "A large cheap-and-broad base at one end, small high-conviction bottleneck positions at the other, and nothing in the expensive middle. Fewest moving parts of the four.",
+    "weights": {
+      "IWQU": 40,
+      "EIMI": 22,
+      "GRID": 12,
+      "TDIV": 12,
+      "SEMI": 7,
+      "COPX": 7
+    },
+    "n_positions": 6,
+    "weighted_ter_pct": 0.3238,
+    "ter_coverage_pct": 100.0,
+    "internal_exposure_overlap": 0.1247,
+    "underlying_cash_yield": {
+      "portfolio_cash_yield_pct": [
+        1.99,
+        2.73
+      ],
+      "coverage_pct": 100.0,
+      "by_position": [
+        {
+          "etf": "IWQU",
+          "weight_pct": 40,
+          "underlying_yield_pct": [
+            1.4,
+            1.8
+          ],
+          "contribution_pp": [
+            0.56,
+            0.72
+          ]
+        },
+        {
+          "etf": "EIMI",
+          "weight_pct": 22,
+          "underlying_yield_pct": [
+            2.5,
+            3.2
+          ],
+          "contribution_pp": [
+            0.55,
+            0.704
+          ]
+        },
+        {
+          "etf": "TDIV",
+          "weight_pct": 12,
+          "underlying_yield_pct": [
+            4.0,
+            5.5
+          ],
+          "contribution_pp": [
+            0.48,
+            0.66
+          ]
+        },
+        {
+          "etf": "GRID",
+          "weight_pct": 12,
+          "underlying_yield_pct": [
+            1.5,
+            2.5
+          ],
+          "contribution_pp": [
+            0.18,
+            0.3
+          ]
+        },
+        {
+          "etf": "COPX",
+          "weight_pct": 7,
+          "underlying_yield_pct": [
+            2.5,
+            4.0
+          ],
+          "contribution_pp": [
+            0.175,
+            0.28
+          ]
+        },
+        {
+          "etf": "SEMI",
+          "weight_pct": 7,
+          "underlying_yield_pct": [
+            0.6,
+            1.0
+          ],
+          "contribution_pp": [
+            0.042,
+            0.07
+          ]
+        }
+      ],
+      "basis": "Modelliert aus ETR_INPUTS je Bucket. Keine gemessenen Fonds-Bruttoertraege."
+    },
+    "distributing_weight_pct": 12,
+    "lookthrough": {
+      "portfolio_weight_total": 100,
+      "coverage": {
+        "holdings_pct": 53.0,
+        "country_pct": 22.0,
+        "sector_pct": 26.0
+      },
+      "top_lookthrough_holdings": {
+        "TSMC": {
+          "pct_of_portfolio": 3.346,
+          "pct_of_covered": 6.313
+        },
+        "Samsung Electronics": {
+          "pct_of_portfolio": 1.628,
+          "pct_of_covered": 3.072
+        },
+        "SK hynix": {
+          "pct_of_portfolio": 1.503,
+          "pct_of_covered": 2.835
+        },
+        "Schneider Electric": {
+          "pct_of_portfolio": 1.112,
+          "pct_of_covered": 2.099
+        },
+        "Eaton": {
+          "pct_of_portfolio": 1.111,
+          "pct_of_covered": 2.097
+        },
+        "Johnson Controls": {
+          "pct_of_portfolio": 1.015,
+          "pct_of_covered": 1.915
+        },
+        "ABB": {
+          "pct_of_portfolio": 0.938,
+          "pct_of_covered": 1.771
+        },
+        "Quanta Services": {
+          "pct_of_portfolio": 0.929,
+          "pct_of_covered": 1.752
+        },
+        "Micron": {
+          "pct_of_portfolio": 0.625,
+          "pct_of_covered": 1.179
+        },
+        "AMD": {
+          "pct_of_portfolio": 0.559,
+          "pct_of_covered": 1.055
+        },
+        "HSBC": {
+          "pct_of_portfolio": 0.559,
+          "pct_of_covered": 1.055
+        },
+        "Verizon": {
+          "pct_of_portfolio": 0.54,
+          "pct_of_covered": 1.019
+        },
+        "Tencent": {
+          "pct_of_portfolio": 0.519,
+          "pct_of_covered": 0.98
+        },
+        "Nestle": {
+          "pct_of_portfolio": 0.515,
+          "pct_of_covered": 0.971
+        },
+        "NVIDIA": {
+          "pct_of_portfolio": 0.486,
+          "pct_of_covered": 0.918
+        },
+        "Broadcom": {
+          "pct_of_portfolio": 0.485,
+          "pct_of_covered": 0.915
+        },
+        "Pfizer": {
+          "pct_of_portfolio": 0.458,
+          "pct_of_covered": 0.865
+        },
+        "Shell": {
+          "pct_of_portfolio": 0.392,
+          "pct_of_covered": 0.74
+        },
+        "Alibaba": {
+          "pct_of_portfolio": 0.339,
+          "pct_of_covered": 0.639
+        }
+      },
+      "country_weights": {
+        "CN": {
+          "pct_of_portfolio": 6.16,
+          "pct_of_covered": 28.0
+        },
+        "OTHER": {
+          "pct_of_portfolio": 4.07,
+          "pct_of_covered": 18.5
+        },
+        "IN": {
+          "pct_of_portfolio": 3.85,
+          "pct_of_covered": 17.5
+        },
+        "TW": {
+          "pct_of_portfolio": 3.85,
+          "pct_of_covered": 17.5
+        },
+        "KR": {
+          "pct_of_portfolio": 2.42,
+          "pct_of_covered": 11.0
+        },
+        "BR": {
+          "pct_of_portfolio": 0.88,
+          "pct_of_covered": 4.0
+        },
+        "SA": {
+          "pct_of_portfolio": 0.77,
+          "pct_of_covered": 3.5
+        }
+      },
+      "sector_weights": {
+        "SemisAndSemiEquipment": {
+          "pct_of_portfolio": 7.0,
+          "pct_of_covered": 26.923
+        },
+        "NonEnergyMinerals": {
+          "pct_of_portfolio": 6.441,
+          "pct_of_covered": 24.772
+        },
+        "ElectronicAndElectricalEquipment": {
+          "pct_of_portfolio": 5.244,
+          "pct_of_covered": 20.169
+        },
+        "GeneralIndustrials": {
+          "pct_of_portfolio": 1.404,
+          "pct_of_covered": 5.4
+        },
+        "ElectricityUtilities": {
+          "pct_of_portfolio": 1.368,
+          "pct_of_covered": 5.262
+        },
+        "DistributionServices": {
+          "pct_of_portfolio": 0.323,
+          "pct_of_covered": 1.244
+        }
+      },
+      "sector_taxonomy_warning": "Sector figures mix GICS, ICB and vendor taxonomies across funds and are indicative only."
+    },
+    "warnings": [
+      "HOLDINGS COVERAGE ONLY 53% - the single-company figures above are lower bounds. True concentration is higher, possibly much higher.",
+      "COUNTRY COVERAGE ONLY 22% - country figures are lower bounds and the USA/China tests are NOT conclusive."
+    ],
+    "modelled_geography": {
+      "model_coverage_pct": 100.0,
+      "country": {
+        "US": 39.86,
+        "JP": 5.93,
+        "TW": 5.78,
+        "CN": 5.67,
+        "GB": 4.63,
+        "FR": 3.99,
+        "KR": 3.47,
+        "CA": 3.19,
+        "CH": 2.88,
+        "IN": 2.81,
+        "OTHER_DM": 2.8,
+        "AU": 2.41,
+        "NL": 2.31,
+        "IT": 2.29,
+        "DE": 2.26,
+        "BR": 1.37,
+        "ES": 1.33,
+        "OTHER_EM": 1.29,
+        "ZA": 1.13,
+        "OTHER": 0.73,
+        "SA": 0.67,
+        "CL": 0.53,
+        "MX": 0.52,
+        "IE": 0.41,
+        "FI": 0.4,
+        "OTHER_EU": 0.4,
+        "SE": 0.33,
+        "BE": 0.32,
+        "PE": 0.31
+      },
+      "region": {
+        "North America": 43.05,
+        "Europe": 21.54,
+        "Emerging Asia": 17.72,
+        "Developed Asia-Pacific": 8.33,
+        "Other Developed": 2.8,
+        "Latin America": 2.73,
+        "EMEA Emerging": 1.8,
+        "Other Emerging": 1.29,
+        "Unclassified": 0.73
+      },
+      "sector": {
+        "InformationTechnology": 26.94,
+        "Industrials": 14.96,
+        "Financials": 14.32,
+        "Materials": 11.59,
+        "Utilities": 8.16,
+        "ConsumerDiscretionary": 6.68,
+        "HealthCare": 4.8,
+        "CommunicationServices": 4.6,
+        "Energy": 4.16,
+        "ConsumerStaples": 3.79
+      },
+      "basis": "MODELLED from research/raw/exposure_vectors.json x research/raw/dimension_geography.json. Not measured holdings data."
+    },
+    "modelled_warnings": [],
+    "savings_plan": [
+      {
+        "etf": "IWQU",
+        "weight_pct": 40,
+        "eur_per_month_exact": 400.0,
+        "execution_frequency": "monthly",
+        "eur_per_execution_rounded": 400.0,
+        "action": "MONTHLY",
+        "note": ""
+      },
+      {
+        "etf": "EIMI",
+        "weight_pct": 22,
+        "eur_per_month_exact": 220.0,
+        "execution_frequency": "monthly",
+        "eur_per_execution_rounded": 220.0,
+        "action": "MONTHLY",
+        "note": ""
+      },
+      {
+        "etf": "GRID",
+        "weight_pct": 12,
+        "eur_per_month_exact": 120.0,
+        "execution_frequency": "monthly",
+        "eur_per_execution_rounded": 120.0,
+        "action": "MONTHLY",
+        "note": ""
+      },
+      {
+        "etf": "TDIV",
+        "weight_pct": 12,
+        "eur_per_month_exact": 120.0,
+        "execution_frequency": "monthly",
+        "eur_per_execution_rounded": 120.0,
+        "action": "MONTHLY",
+        "note": ""
+      },
+      {
+        "etf": "SEMI",
+        "weight_pct": 7,
+        "eur_per_month_exact": 70.0,
+        "execution_frequency": "quarterly",
+        "eur_per_execution_rounded": 210.0,
+        "action": "QUARTERLY",
+        "note": "70 EUR/month is below the 100 EUR guideline. Accumulate and buy quarterly at ~210 EUR to keep spread cost per execution sensible."
+      },
+      {
+        "etf": "COPX",
+        "weight_pct": 7,
+        "eur_per_month_exact": 70.0,
+        "execution_frequency": "quarterly",
+        "eur_per_execution_rounded": 210.0,
+        "action": "QUARTERLY",
+        "note": "70 EUR/month is below the 100 EUR guideline. Accumulate and buy quarterly at ~210 EUR to keep spread cost per execution sensible."
+      }
+    ],
+    "savings_plan_summary": {
+      "positions": 6,
+      "monthly_executions": 4,
+      "eur_committed_monthly": 860.0,
+      "eur_parked_for_quarterly": 140.0,
+      "quarterly_positions": [
+        "SEMI",
+        "COPX"
+      ],
+      "micro_positions_flagged": [],
+      "residual_from_rounding_eur": 0.0
+    }
+  }
+}

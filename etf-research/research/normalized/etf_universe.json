@@ -1,0 +1,5797 @@
+{
+  "retrieval_session": {
+    "date": "2026-08-25",
+    "channel": "WebSearch result synthesis (search-engine summarisation of the listed pages)",
+    "limitation": "Direct HTTP access to issuer / justETF / Morningstar pages was blocked by the execution environment's network egress policy. No factsheet PDF, no issuer API and no index-provider file could be downloaded or parsed. Every value in research/raw/ therefore has a maximum confidence of 'medium' and must be re-verified against the primary document before any real capital is committed. src/fetch/ contains the fetcher that does exactly that when run in an environment with network access."
+  },
+  "n_etfs": 38,
+  "etfs": [
+    {
+      "id": "SWDA",
+      "bucket": "core_quality",
+      "bucket_label": "Global / Developed Quality Growth",
+      "sub_bucket": "core_quality",
+      "name": "iShares Core MSCI World UCITS ETF USD (Acc)",
+      "isin": "IE00B4L5Y983",
+      "ticker": "SWDA / EUNL / IWDA",
+      "provider": "iShares (BlackRock)",
+      "index": "MSCI World",
+      "ucits": true,
+      "domicile": "IE",
+      "trade_ccy": [
+        "EUR",
+        "USD",
+        "GBP"
+      ],
+      "exchanges": [
+        "Xetra",
+        "Borsa Italiana",
+        "LSE",
+        "Euronext AMS",
+        "SIX"
+      ],
+      "role": "core",
+      "methodology": null,
+      "note": null,
+      "segment_note": null,
+      "availability_flag": null,
+      "provenance": {
+        "ter": {
+          "value": 0.2,
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "medium"
+        },
+        "aum_eur_m": {
+          "value": 126682,
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "medium"
+        },
+        "dist_policy": {
+          "value": "Acc",
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "high"
+        },
+        "replication": {
+          "value": "physical_optimised",
+          "source": "S2",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "medium"
+        },
+        "n_holdings": {
+          "value": null,
+          "source": null,
+          "retrieval_date": "2026-08-25",
+          "data_date": null,
+          "confidence": "missing",
+          "note": "MSCI World ~1350-1400 constituents; fund holding count not retrieved."
+        },
+        "inception": {
+          "value": "2009-09-25",
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "low"
+        },
+        "country_weights": {
+          "value": {
+            "US": 72.03,
+            "JP": 5.73,
+            "GB": 3.61,
+            "CA": 3.41,
+            "FR": 2.44,
+            "OTHER": 12.78
+          },
+          "source": "S8",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-07-31",
+          "confidence": "medium",
+          "note": "Index-level weights (MSCI World), used as proxy for the fund."
+        },
+        "sector_weights": {
+          "value": {
+            "InfoTech": 28.87,
+            "Financials": 16.81,
+            "Industrials": 11.45
+          },
+          "source": "S8",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-07-31",
+          "confidence": "medium",
+          "note": "Partial - only top 3 sectors retrieved."
+        },
+        "top_holdings": {
+          "value": [
+            [
+              "NVIDIA",
+              5.18
+            ],
+            [
+              "Apple",
+              5.07
+            ],
+            [
+              "Microsoft",
+              3.66
+            ],
+            [
+              "Amazon",
+              2.94
+            ],
+            [
+              "Alphabet A",
+              2.32
+            ],
+            [
+              "Broadcom",
+              1.96
+            ]
+          ],
+          "source": "S8",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-07-31",
+          "confidence": "medium",
+          "note": "Index-level top 6 only. Positions 7-10 (Meta, Tesla, Eli Lilly, Alphabet C) named but unweighted in the retrieved summary."
+        },
+        "metrics.fwd_pe": {
+          "value": 18.5,
+          "source": "S9",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "low",
+          "note": "Global equity aggregate, not strictly MSCI World; a second source quotes 19.4x for developed markets."
+        },
+        "metrics.pe_trailing": {
+          "value": 22.85,
+          "source": "S4",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08-24",
+          "confidence": "low"
+        }
+      },
+      "gaps": [
+        {
+          "field": "n_holdings",
+          "note": "MSCI World ~1350-1400 constituents; fund holding count not retrieved."
+        }
+      ],
+      "conflicts": [],
+      "ter": 0.2,
+      "aum_eur_m": 126682,
+      "aum_usd_m": null,
+      "dist_policy": "Acc",
+      "replication": "physical_optimised",
+      "n_holdings": null,
+      "inception": "2009-09-25",
+      "country_weights": {
+        "US": 72.03,
+        "JP": 5.73,
+        "GB": 3.61,
+        "CA": 3.41,
+        "FR": 2.44,
+        "OTHER": 12.78
+      },
+      "sector_weights": {
+        "InfoTech": 28.87,
+        "Financials": 16.81,
+        "Industrials": 11.45
+      },
+      "top_holdings": [
+        [
+          "NVIDIA",
+          5.18
+        ],
+        [
+          "Apple",
+          5.07
+        ],
+        [
+          "Microsoft",
+          3.66
+        ],
+        [
+          "Amazon",
+          2.94
+        ],
+        [
+          "Alphabet A",
+          2.32
+        ],
+        [
+          "Broadcom",
+          1.96
+        ]
+      ],
+      "metrics": {
+        "fwd_pe": 18.5,
+        "pe_trailing": 22.85
+      },
+      "concentration": {},
+      "dq_mean_confidence": 0.549,
+      "dq_core_completeness": 1.0,
+      "dq_lookthrough_completeness": 1.0,
+      "dq_gap_count": 1
+    },
+    {
+      "id": "VWCE",
+      "bucket": "core_quality",
+      "bucket_label": "Global / Developed Quality Growth",
+      "sub_bucket": "core_quality",
+      "name": "Vanguard FTSE All-World UCITS ETF (USD) Accumulating",
+      "isin": "IE00BK5BQT80",
+      "ticker": "VWCE",
+      "provider": "Vanguard",
+      "index": "FTSE All-World",
+      "ucits": true,
+      "domicile": "IE",
+      "trade_ccy": [
+        "EUR",
+        "USD"
+      ],
+      "exchanges": [
+        "Xetra",
+        "Borsa Italiana",
+        "LSE",
+        "Euronext AMS"
+      ],
+      "role": "core",
+      "methodology": null,
+      "note": null,
+      "segment_note": null,
+      "availability_flag": null,
+      "provenance": {
+        "ter": {
+          "value": 0.14,
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "medium"
+        },
+        "aum_eur_m": {
+          "value": 49047,
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "medium"
+        },
+        "dist_policy": {
+          "value": "Acc",
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "high"
+        },
+        "replication": {
+          "value": "physical_optimised",
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "medium"
+        },
+        "n_holdings": {
+          "value": null,
+          "source": null,
+          "retrieval_date": "2026-08-25",
+          "data_date": null,
+          "confidence": "missing"
+        },
+        "inception": {
+          "value": "2019-07-23",
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "low"
+        },
+        "country_weights": {
+          "value": {
+            "US": 61.8,
+            "JP": 5.0,
+            "GB": 3.0,
+            "CN": 3.0,
+            "OTHER": 27.2
+          },
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "low",
+          "note": "US weight retrieved precisely; JP/GB/CN are rounded 'around' figures from the same summary. OTHER is a residual, not a reported value."
+        },
+        "sector_weights": {
+          "value": null,
+          "source": null,
+          "retrieval_date": "2026-08-25",
+          "data_date": null,
+          "confidence": "missing"
+        },
+        "top_holdings": {
+          "value": null,
+          "source": null,
+          "retrieval_date": "2026-08-25",
+          "data_date": null,
+          "confidence": "missing",
+          "note": "Assume approximately MSCI-World-like mega-cap top 10 scaled by ~0.88 for the EM sleeve; NOT retrieved, do not treat as data."
+        }
+      },
+      "gaps": [
+        {
+          "field": "n_holdings",
+          "note": null
+        },
+        {
+          "field": "sector_weights",
+          "note": null
+        },
+        {
+          "field": "top_holdings",
+          "note": "Assume approximately MSCI-World-like mega-cap top 10 scaled by ~0.88 for the EM sleeve; NOT retrieved, do not treat as data."
+        }
+      ],
+      "conflicts": [],
+      "ter": 0.14,
+      "aum_eur_m": 49047,
+      "aum_usd_m": null,
+      "dist_policy": "Acc",
+      "replication": "physical_optimised",
+      "n_holdings": null,
+      "inception": "2019-07-23",
+      "country_weights": {
+        "US": 61.8,
+        "JP": 5.0,
+        "GB": 3.0,
+        "CN": 3.0,
+        "OTHER": 27.2
+      },
+      "sector_weights": null,
+      "top_holdings": null,
+      "metrics": {},
+      "concentration": {},
+      "dq_mean_confidence": 0.41,
+      "dq_core_completeness": 1.0,
+      "dq_lookthrough_completeness": 0.333,
+      "dq_gap_count": 3
+    },
+    {
+      "id": "SPYI",
+      "bucket": "core_quality",
+      "bucket_label": "Global / Developed Quality Growth",
+      "sub_bucket": "core_quality",
+      "name": "State Street SPDR MSCI ACWI IMI UCITS ETF (Acc)",
+      "isin": "IE00B3YLTY66",
+      "ticker": "SPYI / IMIE",
+      "provider": "State Street (SPDR)",
+      "index": "MSCI ACWI IMI",
+      "ucits": true,
+      "domicile": "IE",
+      "trade_ccy": [
+        "EUR",
+        "USD"
+      ],
+      "exchanges": [
+        "Xetra",
+        "Borsa Italiana",
+        "Euronext PAR"
+      ],
+      "role": "core",
+      "methodology": null,
+      "note": "Broadest single-ticker option retrieved: 23 DM + 24 EM, large/mid/small cap.",
+      "segment_note": null,
+      "availability_flag": null,
+      "provenance": {
+        "ter": {
+          "value": 0.17,
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "medium"
+        },
+        "aum_eur_m": {
+          "value": 7158,
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "medium"
+        },
+        "dist_policy": {
+          "value": "Acc",
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "high"
+        },
+        "replication": {
+          "value": "physical_optimised",
+          "source": "S7",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "medium"
+        },
+        "n_holdings": {
+          "value": null,
+          "source": null,
+          "retrieval_date": "2026-08-25",
+          "data_date": null,
+          "confidence": "missing"
+        },
+        "inception": {
+          "value": "2011-05-31",
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "low"
+        },
+        "country_weights": {
+          "value": null,
+          "source": null,
+          "retrieval_date": "2026-08-25",
+          "data_date": null,
+          "confidence": "missing"
+        },
+        "sector_weights": {
+          "value": null,
+          "source": null,
+          "retrieval_date": "2026-08-25",
+          "data_date": null,
+          "confidence": "missing"
+        },
+        "top_holdings": {
+          "value": null,
+          "source": null,
+          "retrieval_date": "2026-08-25",
+          "data_date": null,
+          "confidence": "missing"
+        }
+      },
+      "gaps": [
+        {
+          "field": "n_holdings",
+          "note": null
+        },
+        {
+          "field": "country_weights",
+          "note": null
+        },
+        {
+          "field": "sector_weights",
+          "note": null
+        },
+        {
+          "field": "top_holdings",
+          "note": null
+        }
+      ],
+      "conflicts": [],
+      "ter": 0.17,
+      "aum_eur_m": 7158,
+      "aum_usd_m": null,
+      "dist_policy": "Acc",
+      "replication": "physical_optimised",
+      "n_holdings": null,
+      "inception": "2011-05-31",
+      "country_weights": null,
+      "sector_weights": null,
+      "top_holdings": null,
+      "metrics": {},
+      "concentration": {},
+      "dq_mean_confidence": 0.372,
+      "dq_core_completeness": 1.0,
+      "dq_lookthrough_completeness": 0.0,
+      "dq_gap_count": 4
+    },
+    {
+      "id": "IWQU",
+      "bucket": "core_quality",
+      "bucket_label": "Global / Developed Quality Growth",
+      "sub_bucket": "core_quality",
+      "name": "iShares Edge MSCI World Quality Factor UCITS ETF USD (Acc)",
+      "isin": "IE00BP3QZ601",
+      "ticker": "IWQU / QDVB",
+      "provider": "iShares (BlackRock)",
+      "index": "MSCI World Sector Neutral Quality",
+      "ucits": true,
+      "domicile": "IE",
+      "trade_ccy": [
+        "EUR",
+        "USD"
+      ],
+      "exchanges": [
+        "Xetra",
+        "Borsa Italiana",
+        "LSE",
+        "SIX"
+      ],
+      "role": "core_tilt",
+      "methodology": "Screens MSCI World on high ROE, low debt/equity, low earnings variability; re-weighted sector-neutral vs MSCI World.",
+      "note": null,
+      "segment_note": null,
+      "availability_flag": null,
+      "provenance": {
+        "ter": {
+          "value": 0.25,
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "medium"
+        },
+        "aum_eur_m": {
+          "value": 5295,
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "medium",
+          "note": "Conflicting figure of USD 4.20bn from a second source - different share class or date."
+        },
+        "dist_policy": {
+          "value": "Acc",
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "high"
+        },
+        "replication": {
+          "value": "physical_full",
+          "source": "S2",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "low"
+        },
+        "n_holdings": {
+          "value": null,
+          "source": null,
+          "retrieval_date": "2026-08-25",
+          "data_date": null,
+          "confidence": "missing"
+        },
+        "inception": {
+          "value": "2014-10-31",
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "low"
+        },
+        "country_weights": {
+          "value": null,
+          "source": null,
+          "retrieval_date": "2026-08-25",
+          "data_date": null,
+          "confidence": "missing"
+        },
+        "sector_weights": {
+          "value": null,
+          "source": null,
+          "retrieval_date": "2026-08-25",
+          "data_date": null,
+          "confidence": "missing",
+          "note": "Index is SECTOR NEUTRAL vs MSCI World - sector weights track the parent index by construction. This is the key methodological fact."
+        },
+        "top_holdings": {
+          "value": null,
+          "source": null,
+          "retrieval_date": "2026-08-25",
+          "data_date": null,
+          "confidence": "missing"
+        }
+      },
+      "gaps": [
+        {
+          "field": "n_holdings",
+          "note": null
+        },
+        {
+          "field": "country_weights",
+          "note": null
+        },
+        {
+          "field": "sector_weights",
+          "note": "Index is SECTOR NEUTRAL vs MSCI World - sector weights track the parent index by construction. This is the key methodological fact."
+        },
+        {
+          "field": "top_holdings",
+          "note": null
+        }
+      ],
+      "conflicts": [
+        {
+          "field": "aum_eur_m",
+          "note": "Conflicting figure of USD 4.20bn from a second source - different share class or date."
+        }
+      ],
+      "ter": 0.25,
+      "aum_eur_m": 5295,
+      "aum_usd_m": null,
+      "dist_policy": "Acc",
+      "replication": "physical_full",
+      "n_holdings": null,
+      "inception": "2014-10-31",
+      "country_weights": null,
+      "sector_weights": null,
+      "top_holdings": null,
+      "metrics": {},
+      "concentration": {},
+      "dq_mean_confidence": 0.336,
+      "dq_core_completeness": 1.0,
+      "dq_lookthrough_completeness": 0.0,
+      "dq_gap_count": 4
+    },
+    {
+      "id": "XDEQ",
+      "bucket": "core_quality",
+      "bucket_label": "Global / Developed Quality Growth",
+      "sub_bucket": "core_quality",
+      "name": "Xtrackers MSCI World Quality UCITS ETF 1C",
+      "isin": "IE00BL25JL35",
+      "ticker": "XDEQ",
+      "provider": "Xtrackers (DWS)",
+      "index": "MSCI World Sector Neutral Quality",
+      "ucits": true,
+      "domicile": "IE",
+      "trade_ccy": [
+        "EUR",
+        "USD"
+      ],
+      "exchanges": [
+        "Xetra",
+        "Borsa Italiana",
+        "LSE"
+      ],
+      "role": "core_tilt",
+      "methodology": null,
+      "note": "Same index as IWQU, same TER. Choice between the two is a liquidity / broker-availability decision, not an exposure decision.",
+      "segment_note": null,
+      "availability_flag": null,
+      "provenance": {
+        "ter": {
+          "value": 0.25,
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "medium"
+        },
+        "aum_eur_m": {
+          "value": 2680,
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "medium"
+        },
+        "dist_policy": {
+          "value": "Acc",
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "high"
+        },
+        "replication": {
+          "value": "physical",
+          "source": "S14",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "low"
+        },
+        "n_holdings": {
+          "value": null,
+          "source": null,
+          "retrieval_date": "2026-08-25",
+          "data_date": null,
+          "confidence": "missing"
+        },
+        "inception": {
+          "value": null,
+          "source": null,
+          "retrieval_date": "2026-08-25",
+          "data_date": null,
+          "confidence": "missing"
+        },
+        "country_weights": {
+          "value": null,
+          "source": null,
+          "retrieval_date": "2026-08-25",
+          "data_date": null,
+          "confidence": "missing"
+        },
+        "sector_weights": {
+          "value": null,
+          "source": null,
+          "retrieval_date": "2026-08-25",
+          "data_date": null,
+          "confidence": "missing"
+        },
+        "top_holdings": {
+          "value": null,
+          "source": null,
+          "retrieval_date": "2026-08-25",
+          "data_date": null,
+          "confidence": "missing"
+        }
+      },
+      "gaps": [
+        {
+          "field": "n_holdings",
+          "note": null
+        },
+        {
+          "field": "inception",
+          "note": null
+        },
+        {
+          "field": "country_weights",
+          "note": null
+        },
+        {
+          "field": "sector_weights",
+          "note": null
+        },
+        {
+          "field": "top_holdings",
+          "note": null
+        }
+      ],
+      "conflicts": [],
+      "ter": 0.25,
+      "aum_eur_m": 2680,
+      "aum_usd_m": null,
+      "dist_policy": "Acc",
+      "replication": "physical",
+      "n_holdings": null,
+      "inception": null,
+      "country_weights": null,
+      "sector_weights": null,
+      "top_holdings": null,
+      "metrics": {},
+      "concentration": {},
+      "dq_mean_confidence": 0.298,
+      "dq_core_completeness": 1.0,
+      "dq_lookthrough_completeness": 0.0,
+      "dq_gap_count": 5
+    },
+    {
+      "id": "XDEV",
+      "bucket": "core_quality",
+      "bucket_label": "Global / Developed Quality Growth",
+      "sub_bucket": "core_quality",
+      "name": "Xtrackers MSCI World Value UCITS ETF 1C",
+      "isin": "IE00BL25JM42",
+      "ticker": "XDEV",
+      "provider": "Xtrackers (DWS)",
+      "index": "MSCI World Enhanced Value",
+      "ucits": true,
+      "domicile": "IE",
+      "trade_ccy": [
+        "EUR",
+        "USD"
+      ],
+      "exchanges": [
+        "Xetra",
+        "Borsa Italiana"
+      ],
+      "role": "core_tilt",
+      "methodology": "Selects value stocks on price/book, price/forward-earnings and EV/CFO; sector-relative selection.",
+      "note": null,
+      "segment_note": null,
+      "availability_flag": null,
+      "provenance": {
+        "ter": {
+          "value": 0.25,
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "medium"
+        },
+        "aum_eur_m": {
+          "value": null,
+          "source": null,
+          "retrieval_date": "2026-08-25",
+          "data_date": null,
+          "confidence": "missing"
+        },
+        "dist_policy": {
+          "value": "Acc",
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "high"
+        },
+        "replication": {
+          "value": "physical",
+          "source": "S14",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "low"
+        },
+        "n_holdings": {
+          "value": null,
+          "source": null,
+          "retrieval_date": "2026-08-25",
+          "data_date": null,
+          "confidence": "missing"
+        },
+        "inception": {
+          "value": null,
+          "source": null,
+          "retrieval_date": "2026-08-25",
+          "data_date": null,
+          "confidence": "missing"
+        },
+        "country_weights": {
+          "value": null,
+          "source": null,
+          "retrieval_date": "2026-08-25",
+          "data_date": null,
+          "confidence": "missing"
+        },
+        "sector_weights": {
+          "value": null,
+          "source": null,
+          "retrieval_date": "2026-08-25",
+          "data_date": null,
+          "confidence": "missing"
+        },
+        "top_holdings": {
+          "value": null,
+          "source": null,
+          "retrieval_date": "2026-08-25",
+          "data_date": null,
+          "confidence": "missing"
+        }
+      },
+      "gaps": [
+        {
+          "field": "aum_eur_m",
+          "note": null
+        },
+        {
+          "field": "n_holdings",
+          "note": null
+        },
+        {
+          "field": "inception",
+          "note": null
+        },
+        {
+          "field": "country_weights",
+          "note": null
+        },
+        {
+          "field": "sector_weights",
+          "note": null
+        },
+        {
+          "field": "top_holdings",
+          "note": null
+        }
+      ],
+      "conflicts": [],
+      "ter": 0.25,
+      "aum_eur_m": null,
+      "aum_usd_m": null,
+      "dist_policy": "Acc",
+      "replication": "physical",
+      "n_holdings": null,
+      "inception": null,
+      "country_weights": null,
+      "sector_weights": null,
+      "top_holdings": null,
+      "metrics": {},
+      "concentration": {},
+      "dq_mean_confidence": 0.223,
+      "dq_core_completeness": 0.833,
+      "dq_lookthrough_completeness": 0.0,
+      "dq_gap_count": 6
+    },
+    {
+      "id": "FGQI",
+      "bucket": "core_quality",
+      "bucket_label": "Global / Developed Quality Growth",
+      "sub_bucket": "core_quality",
+      "name": "Fidelity Global Quality Income UCITS ETF (Dist)",
+      "isin": "IE00BYXVGZ48",
+      "ticker": "FGQI / FGQD",
+      "provider": "Fidelity International",
+      "index": "Fidelity Global Quality Income Index",
+      "ucits": true,
+      "domicile": "IE",
+      "trade_ccy": [
+        "EUR",
+        "USD"
+      ],
+      "exchanges": [
+        "Xetra",
+        "Borsa Italiana",
+        "LSE"
+      ],
+      "role": "income_quality",
+      "methodology": null,
+      "note": "An Acc share class exists in the same range; ISIN not verified in this session.",
+      "segment_note": null,
+      "availability_flag": null,
+      "provenance": {
+        "ter": {
+          "value": 0.4,
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "medium"
+        },
+        "aum_eur_m": {
+          "value": 780,
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "medium"
+        },
+        "dist_policy": {
+          "value": "Dist_quarterly",
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "high"
+        },
+        "replication": {
+          "value": "physical_full",
+          "source": "S21",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "low"
+        },
+        "n_holdings": {
+          "value": 250,
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "low",
+          "note": "'approximately 250' in the retrieved summary."
+        },
+        "inception": {
+          "value": "2017-03",
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "low"
+        },
+        "country_weights": {
+          "value": null,
+          "source": null,
+          "retrieval_date": "2026-08-25",
+          "data_date": null,
+          "confidence": "missing"
+        },
+        "sector_weights": {
+          "value": null,
+          "source": null,
+          "retrieval_date": "2026-08-25",
+          "data_date": null,
+          "confidence": "missing"
+        },
+        "top_holdings": {
+          "value": null,
+          "source": null,
+          "retrieval_date": "2026-08-25",
+          "data_date": null,
+          "confidence": "missing"
+        },
+        "metrics.div_yield": {
+          "value": 2.75,
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "low",
+          "note": "Retrieved as a range 2.5-3.0%; midpoint recorded. Treat as an estimate."
+        }
+      },
+      "gaps": [
+        {
+          "field": "country_weights",
+          "note": null
+        },
+        {
+          "field": "sector_weights",
+          "note": null
+        },
+        {
+          "field": "top_holdings",
+          "note": null
+        }
+      ],
+      "conflicts": [],
+      "ter": 0.4,
+      "aum_eur_m": 780,
+      "aum_usd_m": null,
+      "dist_policy": "Dist_quarterly",
+      "replication": "physical_full",
+      "n_holdings": 250,
+      "inception": "2017-03",
+      "country_weights": null,
+      "sector_weights": null,
+      "top_holdings": null,
+      "metrics": {
+        "div_yield": 2.75
+      },
+      "concentration": {},
+      "dq_mean_confidence": 0.37,
+      "dq_core_completeness": 1.0,
+      "dq_lookthrough_completeness": 0.0,
+      "dq_gap_count": 3
+    },
+    {
+      "id": "FUSA",
+      "bucket": "core_quality",
+      "bucket_label": "Global / Developed Quality Growth",
+      "sub_bucket": "core_quality",
+      "name": "Fidelity US Quality Income UCITS ETF USD (Acc)",
+      "isin": "IE00BYXVGY31",
+      "ticker": "FUSA / FUQA",
+      "provider": "Fidelity International",
+      "index": "Fidelity US Quality Income Index (S&P DJI custom)",
+      "ucits": true,
+      "domicile": "IE",
+      "trade_ccy": [
+        "EUR",
+        "USD"
+      ],
+      "exchanges": [
+        "Xetra",
+        "Borsa Italiana",
+        "LSE"
+      ],
+      "role": "income_quality",
+      "methodology": null,
+      "note": "The user's starting list named this ETF. ISIN IE00BL9ZH170 quoted in the brief could not be resolved to any product and is treated as a typo. Verified Acc ISIN is IE00BYXVGY31, Dist is IE00BYXVGX24.",
+      "segment_note": null,
+      "availability_flag": null,
+      "provenance": {
+        "ter": {
+          "value": 0.25,
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "medium"
+        },
+        "aum_eur_m": {
+          "value": null,
+          "source": null,
+          "retrieval_date": "2026-08-25",
+          "data_date": null,
+          "confidence": "missing"
+        },
+        "dist_policy": {
+          "value": "Acc",
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "high"
+        },
+        "replication": {
+          "value": "physical_full",
+          "source": "S21",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "low"
+        },
+        "n_holdings": {
+          "value": null,
+          "source": null,
+          "retrieval_date": "2026-08-25",
+          "data_date": null,
+          "confidence": "missing"
+        },
+        "inception": {
+          "value": "2017-03",
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "low"
+        },
+        "country_weights": {
+          "value": {
+            "US": 100.0
+          },
+          "source": "S21",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "high",
+          "note": "By index definition."
+        },
+        "sector_weights": {
+          "value": null,
+          "source": null,
+          "retrieval_date": "2026-08-25",
+          "data_date": null,
+          "confidence": "missing"
+        },
+        "top_holdings": {
+          "value": null,
+          "source": null,
+          "retrieval_date": "2026-08-25",
+          "data_date": null,
+          "confidence": "missing"
+        }
+      },
+      "gaps": [
+        {
+          "field": "aum_eur_m",
+          "note": null
+        },
+        {
+          "field": "n_holdings",
+          "note": null
+        },
+        {
+          "field": "sector_weights",
+          "note": null
+        },
+        {
+          "field": "top_holdings",
+          "note": null
+        }
+      ],
+      "conflicts": [],
+      "ter": 0.25,
+      "aum_eur_m": null,
+      "aum_usd_m": null,
+      "dist_policy": "Acc",
+      "replication": "physical_full",
+      "n_holdings": null,
+      "inception": "2017-03",
+      "country_weights": {
+        "US": 100.0
+      },
+      "sector_weights": null,
+      "top_holdings": null,
+      "metrics": {},
+      "concentration": {},
+      "dq_mean_confidence": 0.372,
+      "dq_core_completeness": 0.833,
+      "dq_lookthrough_completeness": 0.333,
+      "dq_gap_count": 4
+    },
+    {
+      "id": "EIMI",
+      "bucket": "emerging_markets",
+      "bucket_label": "Emerging Markets broad / factor / income",
+      "sub_bucket": "emerging_markets",
+      "name": "iShares Core MSCI EM IMI UCITS ETF USD (Acc)",
+      "isin": "IE00BKM4GZ66",
+      "ticker": "EIMI / IS3N",
+      "provider": "iShares (BlackRock)",
+      "index": "MSCI Emerging Markets IMI",
+      "ucits": true,
+      "domicile": "IE",
+      "trade_ccy": [
+        "EUR",
+        "USD"
+      ],
+      "exchanges": [
+        "Xetra",
+        "Borsa Italiana",
+        "LSE",
+        "Euronext AMS"
+      ],
+      "role": "em_core",
+      "methodology": null,
+      "note": null,
+      "segment_note": null,
+      "availability_flag": null,
+      "provenance": {
+        "ter": {
+          "value": 0.18,
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "medium"
+        },
+        "aum_eur_m": {
+          "value": 33418,
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-02-28",
+          "confidence": "medium",
+          "note": "A second source reports USD 44,420m as of 2026-06-30. Both are plausible at different dates/FX; the older EUR figure is used for consistency and flagged."
+        },
+        "dist_policy": {
+          "value": "Acc",
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "high"
+        },
+        "replication": {
+          "value": "physical_optimised",
+          "source": "S2",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "medium"
+        },
+        "n_holdings": {
+          "value": 3061,
+          "source": "S5",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "medium"
+        },
+        "inception": {
+          "value": "2014-05-30",
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "low"
+        },
+        "country_weights": {
+          "value": {
+            "CN": 28.0,
+            "IN": 17.5,
+            "TW": 17.5,
+            "KR": 11.0,
+            "BR": 4.0,
+            "SA": 3.5,
+            "OTHER": 18.5
+          },
+          "source": "S5",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "low",
+          "note": "IMPORTANT: retrieved only as approximate ranges ('China ~25-30%, India and Taiwan ~15-20% each'). Midpoints recorded and residual balanced to 100. These are ESTIMATES, not reported weights. Re-verify before use."
+        },
+        "sector_weights": {
+          "value": null,
+          "source": null,
+          "retrieval_date": "2026-08-25",
+          "data_date": null,
+          "confidence": "missing"
+        },
+        "top_holdings": {
+          "value": [
+            [
+              "TSMC",
+              12.86
+            ],
+            [
+              "Samsung Electronics",
+              7.4
+            ],
+            [
+              "SK hynix",
+              6.83
+            ],
+            [
+              "Tencent",
+              2.36
+            ],
+            [
+              "Alibaba",
+              1.54
+            ]
+          ],
+          "source": "S5",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "medium",
+          "note": "TSMC at 12.86% is very high for an IMI index and may reflect a data-provider quirk. Flagged as a verification item."
+        },
+        "metrics.pe_trailing": {
+          "value": 19.81,
+          "source": "S5",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "medium"
+        },
+        "metrics.pb": {
+          "value": 2.58,
+          "source": "S5",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "medium"
+        },
+        "metrics.fwd_pe": {
+          "value": 11.7,
+          "source": "S9",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "medium",
+          "note": "MSCI EM index level, not IMI. Quoted as a ~40% discount to DM at 19.4x vs a long-run average discount nearer 25%."
+        }
+      },
+      "gaps": [
+        {
+          "field": "sector_weights",
+          "note": null
+        }
+      ],
+      "conflicts": [],
+      "ter": 0.18,
+      "aum_eur_m": 33418,
+      "aum_usd_m": null,
+      "dist_policy": "Acc",
+      "replication": "physical_optimised",
+      "n_holdings": 3061,
+      "inception": "2014-05-30",
+      "country_weights": {
+        "CN": 28.0,
+        "IN": 17.5,
+        "TW": 17.5,
+        "KR": 11.0,
+        "BR": 4.0,
+        "SA": 3.5,
+        "OTHER": 18.5
+      },
+      "sector_weights": null,
+      "top_holdings": [
+        [
+          "TSMC",
+          12.86
+        ],
+        [
+          "Samsung Electronics",
+          7.4
+        ],
+        [
+          "SK hynix",
+          6.83
+        ],
+        [
+          "Tencent",
+          2.36
+        ],
+        [
+          "Alibaba",
+          1.54
+        ]
+      ],
+      "metrics": {
+        "pe_trailing": 19.81,
+        "pb": 2.58,
+        "fwd_pe": 11.7
+      },
+      "concentration": {},
+      "dq_mean_confidence": 0.587,
+      "dq_core_completeness": 1.0,
+      "dq_lookthrough_completeness": 0.667,
+      "dq_gap_count": 1
+    },
+    {
+      "id": "XMME",
+      "bucket": "emerging_markets",
+      "bucket_label": "Emerging Markets broad / factor / income",
+      "sub_bucket": "emerging_markets",
+      "name": "Xtrackers MSCI Emerging Markets UCITS ETF 1C",
+      "isin": "IE00BTJRMP35",
+      "ticker": "XMME",
+      "provider": "Xtrackers (DWS)",
+      "index": "MSCI Emerging Markets",
+      "ucits": true,
+      "domicile": "IE",
+      "trade_ccy": [
+        "EUR",
+        "USD"
+      ],
+      "exchanges": [
+        "Xetra",
+        "Borsa Italiana"
+      ],
+      "role": "em_core",
+      "methodology": null,
+      "note": "Large-/mid-cap only (no small caps) vs EIMI. Same TER.",
+      "segment_note": null,
+      "availability_flag": null,
+      "provenance": {
+        "ter": {
+          "value": 0.18,
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "medium"
+        },
+        "aum_eur_m": {
+          "value": null,
+          "source": null,
+          "retrieval_date": "2026-08-25",
+          "data_date": null,
+          "confidence": "missing"
+        },
+        "dist_policy": {
+          "value": "Acc",
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "high"
+        },
+        "replication": {
+          "value": "physical_optimised",
+          "source": "S14",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "low"
+        },
+        "n_holdings": {
+          "value": null,
+          "source": null,
+          "retrieval_date": "2026-08-25",
+          "data_date": null,
+          "confidence": "missing"
+        },
+        "inception": {
+          "value": null,
+          "source": null,
+          "retrieval_date": "2026-08-25",
+          "data_date": null,
+          "confidence": "missing"
+        },
+        "country_weights": {
+          "value": null,
+          "source": null,
+          "retrieval_date": "2026-08-25",
+          "data_date": null,
+          "confidence": "missing"
+        },
+        "sector_weights": {
+          "value": null,
+          "source": null,
+          "retrieval_date": "2026-08-25",
+          "data_date": null,
+          "confidence": "missing"
+        },
+        "top_holdings": {
+          "value": null,
+          "source": null,
+          "retrieval_date": "2026-08-25",
+          "data_date": null,
+          "confidence": "missing"
+        }
+      },
+      "gaps": [
+        {
+          "field": "aum_eur_m",
+          "note": null
+        },
+        {
+          "field": "n_holdings",
+          "note": null
+        },
+        {
+          "field": "inception",
+          "note": null
+        },
+        {
+          "field": "country_weights",
+          "note": null
+        },
+        {
+          "field": "sector_weights",
+          "note": null
+        },
+        {
+          "field": "top_holdings",
+          "note": null
+        }
+      ],
+      "conflicts": [],
+      "ter": 0.18,
+      "aum_eur_m": null,
+      "aum_usd_m": null,
+      "dist_policy": "Acc",
+      "replication": "physical_optimised",
+      "n_holdings": null,
+      "inception": null,
+      "country_weights": null,
+      "sector_weights": null,
+      "top_holdings": null,
+      "metrics": {},
+      "concentration": {},
+      "dq_mean_confidence": 0.223,
+      "dq_core_completeness": 0.833,
+      "dq_lookthrough_completeness": 0.0,
+      "dq_gap_count": 6
+    },
+    {
+      "id": "AEEM",
+      "bucket": "emerging_markets",
+      "bucket_label": "Emerging Markets broad / factor / income",
+      "sub_bucket": "emerging_markets",
+      "name": "Amundi MSCI Emerging Markets Swap UCITS ETF EUR Acc",
+      "isin": "LU1681045370",
+      "ticker": "AEEM",
+      "provider": "Amundi",
+      "index": "MSCI Emerging Markets",
+      "ucits": true,
+      "domicile": "LU",
+      "trade_ccy": [
+        "EUR"
+      ],
+      "exchanges": [
+        "Euronext PAR",
+        "Borsa Italiana",
+        "Xetra"
+      ],
+      "role": "em_core",
+      "methodology": null,
+      "note": null,
+      "segment_note": null,
+      "availability_flag": null,
+      "provenance": {
+        "ter": {
+          "value": 0.2,
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "medium"
+        },
+        "aum_eur_m": {
+          "value": null,
+          "source": null,
+          "retrieval_date": "2026-08-25",
+          "data_date": null,
+          "confidence": "missing"
+        },
+        "dist_policy": {
+          "value": "Acc",
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "high"
+        },
+        "replication": {
+          "value": "synthetic_swap",
+          "source": "S22",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "high",
+          "note": "Unfunded swap. Adds counterparty risk but historically improves tracking on EM withholding tax."
+        },
+        "n_holdings": {
+          "value": null,
+          "source": null,
+          "retrieval_date": "2026-08-25",
+          "data_date": null,
+          "confidence": "missing"
+        },
+        "inception": {
+          "value": null,
+          "source": null,
+          "retrieval_date": "2026-08-25",
+          "data_date": null,
+          "confidence": "missing"
+        },
+        "country_weights": {
+          "value": null,
+          "source": null,
+          "retrieval_date": "2026-08-25",
+          "data_date": null,
+          "confidence": "missing"
+        },
+        "sector_weights": {
+          "value": null,
+          "source": null,
+          "retrieval_date": "2026-08-25",
+          "data_date": null,
+          "confidence": "missing"
+        },
+        "top_holdings": {
+          "value": null,
+          "source": null,
+          "retrieval_date": "2026-08-25",
+          "data_date": null,
+          "confidence": "missing"
+        }
+      },
+      "gaps": [
+        {
+          "field": "aum_eur_m",
+          "note": null
+        },
+        {
+          "field": "n_holdings",
+          "note": null
+        },
+        {
+          "field": "inception",
+          "note": null
+        },
+        {
+          "field": "country_weights",
+          "note": null
+        },
+        {
+          "field": "sector_weights",
+          "note": null
+        },
+        {
+          "field": "top_holdings",
+          "note": null
+        }
+      ],
+      "conflicts": [],
+      "ter": 0.2,
+      "aum_eur_m": null,
+      "aum_usd_m": null,
+      "dist_policy": "Acc",
+      "replication": "synthetic_swap",
+      "n_holdings": null,
+      "inception": null,
+      "country_weights": null,
+      "sector_weights": null,
+      "top_holdings": null,
+      "metrics": {},
+      "concentration": {},
+      "dq_mean_confidence": 0.297,
+      "dq_core_completeness": 0.833,
+      "dq_lookthrough_completeness": 0.0,
+      "dq_gap_count": 6
+    },
+    {
+      "id": "EXCS",
+      "bucket": "emerging_markets",
+      "bucket_label": "Emerging Markets broad / factor / income",
+      "sub_bucket": "emerging_markets",
+      "name": "iShares MSCI EM ex-China UCITS ETF USD (Acc)",
+      "isin": "IE00BMG6Z448",
+      "ticker": "EXCS / EMXC",
+      "provider": "iShares (BlackRock)",
+      "index": "MSCI Emerging Markets ex China",
+      "ucits": true,
+      "domicile": "IE",
+      "trade_ccy": [
+        "EUR",
+        "USD"
+      ],
+      "exchanges": [
+        "Xetra",
+        "Borsa Italiana",
+        "LSE"
+      ],
+      "role": "em_alt",
+      "methodology": null,
+      "note": null,
+      "segment_note": null,
+      "availability_flag": null,
+      "provenance": {
+        "ter": {
+          "value": 0.18,
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "medium"
+        },
+        "aum_eur_m": {
+          "value": 4755,
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "medium"
+        },
+        "dist_policy": {
+          "value": "Acc",
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "high"
+        },
+        "replication": {
+          "value": "physical_optimised",
+          "source": "S2",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "low"
+        },
+        "n_holdings": {
+          "value": null,
+          "source": null,
+          "retrieval_date": "2026-08-25",
+          "data_date": null,
+          "confidence": "missing"
+        },
+        "inception": {
+          "value": "2021",
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "low"
+        },
+        "country_weights": {
+          "value": null,
+          "source": null,
+          "retrieval_date": "2026-08-25",
+          "data_date": null,
+          "confidence": "missing",
+          "note": "Structurally: removing China concentrates the index further into Taiwan + Korea + India, i.e. it RAISES semiconductor and North-Asia exposure. This is an analytical inference, not retrieved data."
+        },
+        "sector_weights": {
+          "value": null,
+          "source": null,
+          "retrieval_date": "2026-08-25",
+          "data_date": null,
+          "confidence": "missing"
+        },
+        "top_holdings": {
+          "value": null,
+          "source": null,
+          "retrieval_date": "2026-08-25",
+          "data_date": null,
+          "confidence": "missing"
+        }
+      },
+      "gaps": [
+        {
+          "field": "n_holdings",
+          "note": null
+        },
+        {
+          "field": "country_weights",
+          "note": "Structurally: removing China concentrates the index further into Taiwan + Korea + India, i.e. it RAISES semiconductor and North-Asia exposure. This is an analytical inference, not retrieved data."
+        },
+        {
+          "field": "sector_weights",
+          "note": null
+        },
+        {
+          "field": "top_holdings",
+          "note": null
+        }
+      ],
+      "conflicts": [],
+      "ter": 0.18,
+      "aum_eur_m": 4755,
+      "aum_usd_m": null,
+      "dist_policy": "Acc",
+      "replication": "physical_optimised",
+      "n_holdings": null,
+      "inception": "2021",
+      "country_weights": null,
+      "sector_weights": null,
+      "top_holdings": null,
+      "metrics": {},
+      "concentration": {},
+      "dq_mean_confidence": 0.336,
+      "dq_core_completeness": 1.0,
+      "dq_lookthrough_completeness": 0.0,
+      "dq_gap_count": 4
+    },
+    {
+      "id": "FEMD",
+      "bucket": "emerging_markets",
+      "bucket_label": "Emerging Markets broad / factor / income",
+      "sub_bucket": "emerging_markets",
+      "name": "Fidelity Emerging Markets Quality Income UCITS ETF USD (Dist)",
+      "isin": "IE00BYSX4739",
+      "ticker": "FEMD / FYEQ",
+      "provider": "Fidelity International",
+      "index": "Fidelity Emerging Markets Quality Income Index",
+      "ucits": true,
+      "domicile": "IE",
+      "trade_ccy": [
+        "EUR",
+        "USD"
+      ],
+      "exchanges": [
+        "Xetra",
+        "Borsa Italiana",
+        "LSE"
+      ],
+      "role": "em_income_quality",
+      "methodology": null,
+      "note": "The structural middle ground between EIMI and SEDY: an income screen that keeps a quality/tech tilt instead of a deep-value/financials tilt.",
+      "segment_note": null,
+      "availability_flag": null,
+      "provenance": {
+        "ter": {
+          "value": 0.5,
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "medium"
+        },
+        "aum_eur_m": {
+          "value": null,
+          "source": null,
+          "retrieval_date": "2026-08-25",
+          "data_date": null,
+          "confidence": "missing"
+        },
+        "dist_policy": {
+          "value": "Dist_quarterly",
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "high"
+        },
+        "replication": {
+          "value": "physical",
+          "source": "S21",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "low"
+        },
+        "n_holdings": {
+          "value": null,
+          "source": null,
+          "retrieval_date": "2026-08-25",
+          "data_date": null,
+          "confidence": "missing"
+        },
+        "inception": {
+          "value": null,
+          "source": null,
+          "retrieval_date": "2026-08-25",
+          "data_date": null,
+          "confidence": "missing"
+        },
+        "country_weights": {
+          "value": null,
+          "source": null,
+          "retrieval_date": "2026-08-25",
+          "data_date": null,
+          "confidence": "missing"
+        },
+        "sector_weights": {
+          "value": {
+            "_ordered_top3": [
+              "InformationTechnology",
+              "Financials",
+              "ConsumerDiscretionary"
+            ]
+          },
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "low",
+          "note": "Order only, no weights retrieved. Note the contrast with SEDY: IT ranks FIRST here, and does not appear in SEDY's top three."
+        },
+        "top_holdings": {
+          "value": null,
+          "source": null,
+          "retrieval_date": "2026-08-25",
+          "data_date": null,
+          "confidence": "missing"
+        },
+        "metrics.div_yield": {
+          "value": 2.72,
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "medium",
+          "note": "Forward yield."
+        }
+      },
+      "gaps": [
+        {
+          "field": "aum_eur_m",
+          "note": null
+        },
+        {
+          "field": "n_holdings",
+          "note": null
+        },
+        {
+          "field": "inception",
+          "note": null
+        },
+        {
+          "field": "country_weights",
+          "note": null
+        },
+        {
+          "field": "top_holdings",
+          "note": null
+        }
+      ],
+      "conflicts": [],
+      "ter": 0.5,
+      "aum_eur_m": null,
+      "aum_usd_m": null,
+      "dist_policy": "Dist_quarterly",
+      "replication": "physical",
+      "n_holdings": null,
+      "inception": null,
+      "country_weights": null,
+      "sector_weights": {
+        "_ordered_top3": [
+          "InformationTechnology",
+          "Financials",
+          "ConsumerDiscretionary"
+        ]
+      },
+      "top_holdings": null,
+      "metrics": {
+        "div_yield": 2.72
+      },
+      "concentration": {},
+      "dq_mean_confidence": 0.302,
+      "dq_core_completeness": 0.833,
+      "dq_lookthrough_completeness": 0.333,
+      "dq_gap_count": 5
+    },
+    {
+      "id": "SEDY",
+      "bucket": "emerging_markets",
+      "bucket_label": "Emerging Markets broad / factor / income",
+      "sub_bucket": "emerging_markets",
+      "name": "iShares Emerging Markets Dividend UCITS ETF USD (Dist)",
+      "isin": "IE00B652H904",
+      "ticker": "SEDY / IEDY",
+      "provider": "iShares (BlackRock)",
+      "index": "Dow Jones Emerging Markets Select Dividend",
+      "ucits": true,
+      "domicile": "IE",
+      "trade_ccy": [
+        "EUR",
+        "USD",
+        "GBP"
+      ],
+      "exchanges": [
+        "LSE",
+        "Xetra",
+        "Borsa Italiana",
+        "SIX"
+      ],
+      "role": "em_income",
+      "methodology": "Dow Jones EM Select Dividend: 100 highest-yielding EM names subject to dividend-history and payout screens. No quality or profitability gate; yield-ranked selection.",
+      "note": null,
+      "segment_note": null,
+      "availability_flag": null,
+      "provenance": {
+        "ter": {
+          "value": 0.65,
+          "source": "S2",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "high"
+        },
+        "aum_eur_m": {
+          "value": 1233,
+          "source": "S2",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08-05",
+          "confidence": "low",
+          "note": "Reported as USD 1,440,149,001 net assets on 2026-08-05; converted at an assumed 0.856 EUR/USD. The USD figure is the hard datum, the EUR figure is derived."
+        },
+        "aum_usd_m": {
+          "value": 1440,
+          "source": "S2",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08-05",
+          "confidence": "high"
+        },
+        "dist_policy": {
+          "value": "Dist_quarterly",
+          "source": "S2",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "high"
+        },
+        "replication": {
+          "value": "physical",
+          "source": "S2",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "medium"
+        },
+        "n_holdings": {
+          "value": 115,
+          "source": "S2",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08-20",
+          "confidence": "high",
+          "note": "Index targets 100 names; fund holds 115 including transition positions."
+        },
+        "inception": {
+          "value": "2011-11",
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "low"
+        },
+        "country_weights": {
+          "value": null,
+          "source": null,
+          "retrieval_date": "2026-08-25",
+          "data_date": null,
+          "confidence": "missing",
+          "note": "Not retrieved as weights. Named exposures from top holdings: China (CCB, ICBC, Bank of China H-shares), Taiwan (Evergreen Marine), Brazil (Petrobras pref, Vale)."
+        },
+        "sector_weights": {
+          "value": {
+            "Financials": 28.49,
+            "Energy": 18.19,
+            "Industrials": 17.05,
+            "BasicMaterials": 8.76,
+            "Technology": 8.45,
+            "Utilities": 7.02
+          },
+          "source": "S4",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "medium",
+          "note": "Morningstar sector scheme. Sums to 87.96%; remainder not retrieved."
+        },
+        "top_holdings": {
+          "value": [
+            [
+              "Petrobras pref",
+              3.56
+            ],
+            [
+              "Vale",
+              3.41
+            ],
+            [
+              "Evergreen Marine",
+              2.96
+            ],
+            [
+              "China Construction Bank H",
+              2.91
+            ],
+            [
+              "ICBC",
+              2.26
+            ],
+            [
+              "Bank of China H",
+              2.23
+            ]
+          ],
+          "source": "S4",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "medium"
+        },
+        "metrics.div_yield": {
+          "value": 4.89,
+          "source": "S2",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08-20",
+          "confidence": "high",
+          "note": "12-month trailing distribution yield."
+        },
+        "metrics.ret_1y": {
+          "value": 21.59,
+          "source": "S5",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "medium"
+        },
+        "metrics.ret_5y_ann": {
+          "value": 4.06,
+          "source": "S5",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "medium",
+          "note": "KEY DATAPOINT. 5-year annualised total return of 4.06% against a 1-year of 21.59% - the long record is weak and the recent number is a value/commodity rebound, not a growth record."
+        },
+        "metrics.ret_since_incep_ann": {
+          "value": 5.18,
+          "source": "S5",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "medium"
+        }
+      },
+      "gaps": [
+        {
+          "field": "country_weights",
+          "note": "Not retrieved as weights. Named exposures from top holdings: China (CCB, ICBC, Bank of China H-shares), Taiwan (Evergreen Marine), Brazil (Petrobras pref, Vale)."
+        }
+      ],
+      "conflicts": [],
+      "ter": 0.65,
+      "aum_eur_m": 1233,
+      "aum_usd_m": 1440,
+      "dist_policy": "Dist_quarterly",
+      "replication": "physical",
+      "n_holdings": 115,
+      "inception": "2011-11",
+      "country_weights": null,
+      "sector_weights": {
+        "Financials": 28.49,
+        "Energy": 18.19,
+        "Industrials": 17.05,
+        "BasicMaterials": 8.76,
+        "Technology": 8.45,
+        "Utilities": 7.02
+      },
+      "top_holdings": [
+        [
+          "Petrobras pref",
+          3.56
+        ],
+        [
+          "Vale",
+          3.41
+        ],
+        [
+          "Evergreen Marine",
+          2.96
+        ],
+        [
+          "China Construction Bank H",
+          2.91
+        ],
+        [
+          "ICBC",
+          2.26
+        ],
+        [
+          "Bank of China H",
+          2.23
+        ]
+      ],
+      "metrics": {
+        "div_yield": 4.89,
+        "ret_1y": 21.59,
+        "ret_5y_ann": 4.06,
+        "ret_since_incep_ann": 5.18
+      },
+      "concentration": {},
+      "dq_mean_confidence": 0.693,
+      "dq_core_completeness": 1.0,
+      "dq_lookthrough_completeness": 0.667,
+      "dq_gap_count": 1
+    },
+    {
+      "id": "NDIA",
+      "bucket": "emerging_markets",
+      "bucket_label": "Emerging Markets broad / factor / income",
+      "sub_bucket": "emerging_markets",
+      "name": "iShares MSCI India UCITS ETF USD (Acc)",
+      "isin": "IE00BZCQB185",
+      "ticker": "NDIA / IIND",
+      "provider": "iShares (BlackRock)",
+      "index": "MSCI India",
+      "ucits": true,
+      "domicile": "IE",
+      "trade_ccy": [
+        "EUR",
+        "USD"
+      ],
+      "exchanges": [
+        "Xetra",
+        "Borsa Italiana",
+        "LSE"
+      ],
+      "role": "em_satellite",
+      "methodology": null,
+      "note": null,
+      "segment_note": null,
+      "availability_flag": null,
+      "provenance": {
+        "ter": {
+          "value": 0.65,
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "medium"
+        },
+        "aum_eur_m": {
+          "value": 4437,
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "medium"
+        },
+        "dist_policy": {
+          "value": "Acc",
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "high"
+        },
+        "replication": {
+          "value": "physical",
+          "source": "S2",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "low"
+        },
+        "n_holdings": {
+          "value": null,
+          "source": null,
+          "retrieval_date": "2026-08-25",
+          "data_date": null,
+          "confidence": "missing"
+        },
+        "inception": {
+          "value": "2018-05-24",
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "medium"
+        },
+        "country_weights": {
+          "value": {
+            "IN": 100.0
+          },
+          "source": "S8",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "high"
+        },
+        "sector_weights": {
+          "value": null,
+          "source": null,
+          "retrieval_date": "2026-08-25",
+          "data_date": null,
+          "confidence": "missing"
+        },
+        "top_holdings": {
+          "value": null,
+          "source": null,
+          "retrieval_date": "2026-08-25",
+          "data_date": null,
+          "confidence": "missing"
+        },
+        "metrics.fwd_pe": {
+          "value": null,
+          "source": null,
+          "retrieval_date": "2026-08-25",
+          "data_date": null,
+          "confidence": "missing",
+          "note": "GAP. India valuation is the single most decision-relevant missing number in this bucket - India has historically traded at a large premium to EM. Explicitly not filled in."
+        }
+      },
+      "gaps": [
+        {
+          "field": "n_holdings",
+          "note": null
+        },
+        {
+          "field": "sector_weights",
+          "note": null
+        },
+        {
+          "field": "top_holdings",
+          "note": null
+        },
+        {
+          "field": "metrics.fwd_pe",
+          "note": "GAP. India valuation is the single most decision-relevant missing number in this bucket - India has historically traded at a large premium to EM. Explicitly not filled in."
+        }
+      ],
+      "conflicts": [],
+      "ter": 0.65,
+      "aum_eur_m": 4437,
+      "aum_usd_m": null,
+      "dist_policy": "Acc",
+      "replication": "physical",
+      "n_holdings": null,
+      "inception": "2018-05-24",
+      "country_weights": {
+        "IN": 100.0
+      },
+      "sector_weights": null,
+      "top_holdings": null,
+      "metrics": {
+        "fwd_pe": null
+      },
+      "concentration": {},
+      "dq_mean_confidence": 0.435,
+      "dq_core_completeness": 1.0,
+      "dq_lookthrough_completeness": 0.333,
+      "dq_gap_count": 4
+    },
+    {
+      "id": "CNYA",
+      "bucket": "china_asia",
+      "bucket_label": "China / Asia Industrial Growth",
+      "sub_bucket": "china_asia",
+      "name": "iShares MSCI China A UCITS ETF USD (Acc)",
+      "isin": "IE00BQT3WG13",
+      "ticker": "CNYA / IASH",
+      "provider": "iShares (BlackRock)",
+      "index": "MSCI China A Inclusion",
+      "ucits": true,
+      "domicile": "IE",
+      "trade_ccy": [
+        "EUR",
+        "USD"
+      ],
+      "exchanges": [
+        "Xetra",
+        "Borsa Italiana",
+        "LSE"
+      ],
+      "role": "china_onshore",
+      "methodology": null,
+      "note": null,
+      "segment_note": "A-shares. This is the ONSHORE market: domestic industrials, electronic technology, batteries, capital goods, domestic financials. Structurally different from the offshore MSCI China index, which is dominated by Tencent/Alibaba internet names held through VIE structures. ~32% of this fund's disclosed sectors sit in electronic technology + producer manufacturing, which is the industrial-growth exposure the brief asks for.",
+      "availability_flag": null,
+      "provenance": {
+        "ter": {
+          "value": 0.4,
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "medium"
+        },
+        "aum_eur_m": {
+          "value": 2391,
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "medium"
+        },
+        "dist_policy": {
+          "value": "Acc",
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "high"
+        },
+        "replication": {
+          "value": "physical",
+          "source": "S2",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "medium"
+        },
+        "n_holdings": {
+          "value": null,
+          "source": null,
+          "retrieval_date": "2026-08-25",
+          "data_date": null,
+          "confidence": "missing"
+        },
+        "inception": {
+          "value": "2015",
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "low"
+        },
+        "country_weights": {
+          "value": {
+            "CN": 100.0
+          },
+          "source": "S8",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "high"
+        },
+        "sector_weights": {
+          "value": {
+            "Finance": 21.95,
+            "ElectronicTechnology": 16.23,
+            "ProducerManufacturing": 15.55
+          },
+          "source": "S4",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2025-11",
+          "confidence": "low",
+          "note": "STALE - data date is 2025-11, nine months before the retrieval date. Scheme is the TradingView/FactSet sector taxonomy, not GICS. Top 3 only."
+        },
+        "top_holdings": {
+          "value": null,
+          "source": null,
+          "retrieval_date": "2026-08-25",
+          "data_date": null,
+          "confidence": "missing"
+        }
+      },
+      "gaps": [
+        {
+          "field": "n_holdings",
+          "note": null
+        },
+        {
+          "field": "top_holdings",
+          "note": null
+        }
+      ],
+      "conflicts": [],
+      "ter": 0.4,
+      "aum_eur_m": 2391,
+      "aum_usd_m": null,
+      "dist_policy": "Acc",
+      "replication": "physical",
+      "n_holdings": null,
+      "inception": "2015",
+      "country_weights": {
+        "CN": 100.0
+      },
+      "sector_weights": {
+        "Finance": 21.95,
+        "ElectronicTechnology": 16.23,
+        "ProducerManufacturing": 15.55
+      },
+      "top_holdings": null,
+      "metrics": {},
+      "concentration": {},
+      "dq_mean_confidence": 0.521,
+      "dq_core_completeness": 1.0,
+      "dq_lookthrough_completeness": 0.667,
+      "dq_gap_count": 2
+    },
+    {
+      "id": "ASHR_UCITS",
+      "bucket": "china_asia",
+      "bucket_label": "China / Asia Industrial Growth",
+      "sub_bucket": "china_asia",
+      "name": "Xtrackers Harvest CSI 300 UCITS ETF 1D",
+      "isin": "LU0875160326",
+      "ticker": "XCHA / ASHR",
+      "provider": "Xtrackers (DWS) / Harvest",
+      "index": "CSI 300",
+      "ucits": true,
+      "domicile": "LU",
+      "trade_ccy": [
+        "EUR",
+        "USD"
+      ],
+      "exchanges": [
+        "Xetra",
+        "Borsa Italiana"
+      ],
+      "role": "china_onshore",
+      "methodology": null,
+      "note": null,
+      "segment_note": "Pure onshore A-share large cap. Higher TER and far smaller AUM than CNYA with materially overlapping exposure - dominated on cost and liquidity.",
+      "availability_flag": null,
+      "provenance": {
+        "ter": {
+          "value": 0.65,
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "medium"
+        },
+        "aum_eur_m": {
+          "value": 304,
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "medium"
+        },
+        "dist_policy": {
+          "value": "Dist",
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "high"
+        },
+        "replication": {
+          "value": "physical_direct_RQFII",
+          "source": "S14",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "low"
+        },
+        "n_holdings": {
+          "value": 300,
+          "source": "S14",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "medium",
+          "note": "By index definition."
+        },
+        "inception": {
+          "value": "2014",
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "low"
+        },
+        "country_weights": {
+          "value": {
+            "CN": 100.0
+          },
+          "source": "S14",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "high"
+        },
+        "sector_weights": {
+          "value": null,
+          "source": null,
+          "retrieval_date": "2026-08-25",
+          "data_date": null,
+          "confidence": "missing"
+        },
+        "top_holdings": {
+          "value": null,
+          "source": null,
+          "retrieval_date": "2026-08-25",
+          "data_date": null,
+          "confidence": "missing"
+        }
+      },
+      "gaps": [
+        {
+          "field": "sector_weights",
+          "note": null
+        },
+        {
+          "field": "top_holdings",
+          "note": null
+        }
+      ],
+      "conflicts": [],
+      "ter": 0.65,
+      "aum_eur_m": 304,
+      "aum_usd_m": null,
+      "dist_policy": "Dist",
+      "replication": "physical_direct_RQFII",
+      "n_holdings": 300,
+      "inception": "2014",
+      "country_weights": {
+        "CN": 100.0
+      },
+      "sector_weights": null,
+      "top_holdings": null,
+      "metrics": {},
+      "concentration": {},
+      "dq_mean_confidence": 0.521,
+      "dq_core_completeness": 1.0,
+      "dq_lookthrough_completeness": 0.333,
+      "dq_gap_count": 2
+    },
+    {
+      "id": "IFFF",
+      "bucket": "china_asia",
+      "bucket_label": "China / Asia Industrial Growth",
+      "sub_bucket": "china_asia",
+      "name": "iShares MSCI AC Far East ex-Japan UCITS ETF USD (Dist)",
+      "isin": "IE00B0M63730",
+      "ticker": "IFFF / IDFF",
+      "provider": "iShares (BlackRock)",
+      "index": "MSCI AC Far East ex Japan",
+      "ucits": true,
+      "domicile": "IE",
+      "trade_ccy": [
+        "EUR",
+        "USD"
+      ],
+      "exchanges": [
+        "Xetra",
+        "Borsa Italiana",
+        "LSE",
+        "Euronext"
+      ],
+      "role": "asia_broad",
+      "methodology": null,
+      "note": "An Acc share class exists: IE00BKPX3K41.",
+      "segment_note": null,
+      "availability_flag": null,
+      "provenance": {
+        "ter": {
+          "value": 0.74,
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "medium"
+        },
+        "aum_eur_m": {
+          "value": 1633,
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "medium"
+        },
+        "dist_policy": {
+          "value": "Dist",
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "high"
+        },
+        "replication": {
+          "value": "physical",
+          "source": "S2",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "low"
+        },
+        "n_holdings": {
+          "value": null,
+          "source": null,
+          "retrieval_date": "2026-08-25",
+          "data_date": null,
+          "confidence": "missing"
+        },
+        "inception": {
+          "value": "2005-10-28",
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "medium"
+        },
+        "country_weights": {
+          "value": null,
+          "source": null,
+          "retrieval_date": "2026-08-25",
+          "data_date": null,
+          "confidence": "missing",
+          "note": "Structurally China + Taiwan + Korea + HK + Singapore. Overlaps heavily with the China and EM sleeves; adds no distinct exposure at a 0.74% TER."
+        },
+        "sector_weights": {
+          "value": null,
+          "source": null,
+          "retrieval_date": "2026-08-25",
+          "data_date": null,
+          "confidence": "missing"
+        },
+        "top_holdings": {
+          "value": null,
+          "source": null,
+          "retrieval_date": "2026-08-25",
+          "data_date": null,
+          "confidence": "missing"
+        }
+      },
+      "gaps": [
+        {
+          "field": "n_holdings",
+          "note": null
+        },
+        {
+          "field": "country_weights",
+          "note": "Structurally China + Taiwan + Korea + HK + Singapore. Overlaps heavily with the China and EM sleeves; adds no distinct exposure at a 0.74% TER."
+        },
+        {
+          "field": "sector_weights",
+          "note": null
+        },
+        {
+          "field": "top_holdings",
+          "note": null
+        }
+      ],
+      "conflicts": [],
+      "ter": 0.74,
+      "aum_eur_m": 1633,
+      "aum_usd_m": null,
+      "dist_policy": "Dist",
+      "replication": "physical",
+      "n_holdings": null,
+      "inception": "2005-10-28",
+      "country_weights": null,
+      "sector_weights": null,
+      "top_holdings": null,
+      "metrics": {},
+      "concentration": {},
+      "dq_mean_confidence": 0.372,
+      "dq_core_completeness": 1.0,
+      "dq_lookthrough_completeness": 0.0,
+      "dq_gap_count": 4
+    },
+    {
+      "id": "SMH_UCITS",
+      "bucket": "thematic",
+      "bucket_label": "Semiconductors / Robotics / Grid / Critical Materials",
+      "sub_bucket": "semiconductors",
+      "name": "VanEck Semiconductor UCITS ETF",
+      "isin": "IE00BMC38736",
+      "ticker": "SMH / VVSM",
+      "provider": "VanEck",
+      "index": "MVIS US Listed Semiconductor 10% Capped ESG",
+      "ucits": true,
+      "domicile": "IE",
+      "trade_ccy": [
+        "EUR",
+        "USD"
+      ],
+      "exchanges": [
+        "Xetra",
+        "Borsa Italiana",
+        "LSE",
+        "Euronext AMS"
+      ],
+      "role": "theme_semis",
+      "methodology": null,
+      "note": null,
+      "segment_note": null,
+      "availability_flag": null,
+      "provenance": {
+        "ter": {
+          "value": 0.35,
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "medium"
+        },
+        "aum_eur_m": {
+          "value": 7533,
+          "source": "S3",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08-07",
+          "confidence": "low",
+          "note": "Derived at an assumed 0.856 EUR/USD."
+        },
+        "aum_usd_m": {
+          "value": 8800,
+          "source": "S3",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08-07",
+          "confidence": "medium"
+        },
+        "dist_policy": {
+          "value": "Acc",
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "high"
+        },
+        "replication": {
+          "value": "physical_full",
+          "source": "S3",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "medium"
+        },
+        "n_holdings": {
+          "value": 26,
+          "source": "S4",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "medium",
+          "note": "26 names. This is a concentrated basket, not a sector fund."
+        },
+        "inception": {
+          "value": "2020-12-01",
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "medium"
+        },
+        "country_weights": {
+          "value": null,
+          "source": null,
+          "retrieval_date": "2026-08-25",
+          "data_date": null,
+          "confidence": "missing",
+          "note": "US-LISTED universe by index definition - includes TSMC and ASML via ADR, excludes Tokyo Electron, Disco, Advantest, BE Semiconductor and other non-US-listed equipment names."
+        },
+        "sector_weights": {
+          "value": {
+            "Semiconductors": 100.0
+          },
+          "source": "S3",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "high"
+        },
+        "top_holdings": {
+          "value": [
+            [
+              "NVIDIA",
+              11.07
+            ],
+            [
+              "Micron",
+              10.71
+            ],
+            [
+              "AMD",
+              10.51
+            ],
+            [
+              "TSMC ADR",
+              10.28
+            ],
+            [
+              "ASML ADR",
+              null
+            ]
+          ],
+          "source": "S4",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "low",
+          "note": "CONFLICT: a second snapshot dated 2026-06 gives NVIDIA 15.54%, TSMC 9.78%, Micron 7.27%, AMD 7.22%, Broadcom 6.53%, top-10 = 70.84%. The two are irreconcilable without the primary holdings file. The 10% cap in the index name bounds single names near 10% at rebalance, which favours the first snapshot; both are recorded and the field is low-confidence."
+        },
+        "concentration.top10_pct": {
+          "value": 70.84,
+          "source": "S4",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-06",
+          "confidence": "low"
+        }
+      },
+      "gaps": [
+        {
+          "field": "country_weights",
+          "note": "US-LISTED universe by index definition - includes TSMC and ASML via ADR, excludes Tokyo Electron, Disco, Advantest, BE Semiconductor and other non-US-listed equipment names."
+        }
+      ],
+      "conflicts": [
+        {
+          "field": "top_holdings",
+          "note": "CONFLICT: a second snapshot dated 2026-06 gives NVIDIA 15.54%, TSMC 9.78%, Micron 7.27%, AMD 7.22%, Broadcom 6.53%, top-10 = 70.84%. The two are irreconcilable without the primary holdings file. The 10% cap in the index name bounds single names near 10% at rebalance, which favours the first snapshot; both are recorded and the field is low-confidence."
+        }
+      ],
+      "ter": 0.35,
+      "aum_eur_m": 7533,
+      "aum_usd_m": 8800,
+      "dist_policy": "Acc",
+      "replication": "physical_full",
+      "n_holdings": 26,
+      "inception": "2020-12-01",
+      "country_weights": null,
+      "sector_weights": {
+        "Semiconductors": 100.0
+      },
+      "top_holdings": [
+        [
+          "NVIDIA",
+          11.07
+        ],
+        [
+          "Micron",
+          10.71
+        ],
+        [
+          "AMD",
+          10.51
+        ],
+        [
+          "TSMC ADR",
+          10.28
+        ],
+        [
+          "ASML ADR",
+          null
+        ]
+      ],
+      "metrics": {},
+      "concentration": {
+        "top10_pct": 70.84
+      },
+      "dq_mean_confidence": 0.579,
+      "dq_core_completeness": 1.0,
+      "dq_lookthrough_completeness": 0.667,
+      "dq_gap_count": 1
+    },
+    {
+      "id": "SEMI",
+      "bucket": "thematic",
+      "bucket_label": "Semiconductors / Robotics / Grid / Critical Materials",
+      "sub_bucket": "semiconductors",
+      "name": "iShares MSCI Global Semiconductors UCITS ETF USD (Acc)",
+      "isin": "IE000I8KRLL9",
+      "ticker": "SEMI / SEC0",
+      "provider": "iShares (BlackRock)",
+      "index": "MSCI ACWI IMI Semiconductors & Semiconductor Equipment ESG Screened",
+      "ucits": true,
+      "domicile": "IE",
+      "trade_ccy": [
+        "EUR",
+        "USD"
+      ],
+      "exchanges": [
+        "Xetra",
+        "Borsa Italiana",
+        "LSE"
+      ],
+      "role": "theme_semis",
+      "methodology": null,
+      "note": "Same TER as SMH, 12x the holdings, materially lower single-name concentration, and it actually reaches the equipment sub-segments named in the brief.",
+      "segment_note": null,
+      "availability_flag": null,
+      "provenance": {
+        "ter": {
+          "value": 0.35,
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "medium"
+        },
+        "aum_eur_m": {
+          "value": 5013,
+          "source": "S2",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08-24",
+          "confidence": "low",
+          "note": "Derived at an assumed 0.856 EUR/USD."
+        },
+        "aum_usd_m": {
+          "value": 5857,
+          "source": "S2",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08-24",
+          "confidence": "high"
+        },
+        "dist_policy": {
+          "value": "Acc",
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "high"
+        },
+        "replication": {
+          "value": "physical_optimised",
+          "source": "S2",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "medium"
+        },
+        "n_holdings": {
+          "value": 313,
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "medium",
+          "note": "313 names vs 26 in SMH. Large/mid/small cap, developed AND emerging markets."
+        },
+        "inception": {
+          "value": "2022",
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "low"
+        },
+        "country_weights": {
+          "value": null,
+          "source": null,
+          "retrieval_date": "2026-08-25",
+          "data_date": null,
+          "confidence": "missing",
+          "note": "ACWI IMI universe means Japanese (Tokyo Electron, Advantest, Disco), Dutch (ASML, ASM International, BE Semiconductor), Taiwanese and Korean equipment and memory names are eligible - the segments SMH structurally excludes."
+        },
+        "sector_weights": {
+          "value": {
+            "SemisAndSemiEquipment": 100.0
+          },
+          "source": "S2",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "high"
+        },
+        "top_holdings": {
+          "value": [
+            [
+              "Micron",
+              8.93
+            ],
+            [
+              "AMD",
+              7.99
+            ],
+            [
+              "TSMC",
+              7.38
+            ],
+            [
+              "NVIDIA",
+              6.95
+            ],
+            [
+              "Broadcom",
+              6.93
+            ]
+          ],
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "medium"
+        }
+      },
+      "gaps": [
+        {
+          "field": "country_weights",
+          "note": "ACWI IMI universe means Japanese (Tokyo Electron, Advantest, Disco), Dutch (ASML, ASM International, BE Semiconductor), Taiwanese and Korean equipment and memory names are eligible - the segments SMH structurally excludes."
+        }
+      ],
+      "conflicts": [],
+      "ter": 0.35,
+      "aum_eur_m": 5013,
+      "aum_usd_m": 5857,
+      "dist_policy": "Acc",
+      "replication": "physical_optimised",
+      "n_holdings": 313,
+      "inception": "2022",
+      "country_weights": null,
+      "sector_weights": {
+        "SemisAndSemiEquipment": 100.0
+      },
+      "top_holdings": [
+        [
+          "Micron",
+          8.93
+        ],
+        [
+          "AMD",
+          7.99
+        ],
+        [
+          "TSMC",
+          7.38
+        ],
+        [
+          "NVIDIA",
+          6.95
+        ],
+        [
+          "Broadcom",
+          6.93
+        ]
+      ],
+      "metrics": {},
+      "concentration": {},
+      "dq_mean_confidence": 0.636,
+      "dq_core_completeness": 1.0,
+      "dq_lookthrough_completeness": 0.667,
+      "dq_gap_count": 1
+    },
+    {
+      "id": "RBOT",
+      "bucket": "thematic",
+      "bucket_label": "Semiconductors / Robotics / Grid / Critical Materials",
+      "sub_bucket": "robotics",
+      "name": "iShares Automation & Robotics UCITS ETF USD (Acc)",
+      "isin": "IE00BYZK4552",
+      "ticker": "RBOT / IROB / 2B76",
+      "provider": "iShares (BlackRock)",
+      "index": "iSTOXX FactSet Automation & Robotics",
+      "ucits": true,
+      "domicile": "IE",
+      "trade_ccy": [
+        "EUR",
+        "USD"
+      ],
+      "exchanges": [
+        "Xetra",
+        "Borsa Italiana",
+        "LSE"
+      ],
+      "role": "theme_robotics",
+      "methodology": null,
+      "note": null,
+      "segment_note": null,
+      "availability_flag": null,
+      "provenance": {
+        "ter": {
+          "value": 0.4,
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "medium"
+        },
+        "aum_eur_m": {
+          "value": null,
+          "source": null,
+          "retrieval_date": "2026-08-25",
+          "data_date": null,
+          "confidence": "missing"
+        },
+        "dist_policy": {
+          "value": "Acc",
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "high"
+        },
+        "replication": {
+          "value": "physical",
+          "source": "S2",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "medium"
+        },
+        "n_holdings": {
+          "value": 134,
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "medium"
+        },
+        "inception": {
+          "value": "2016-09",
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "low"
+        },
+        "country_weights": {
+          "value": null,
+          "source": null,
+          "retrieval_date": "2026-08-25",
+          "data_date": null,
+          "confidence": "missing"
+        },
+        "sector_weights": {
+          "value": {
+            "Technology": 73.25,
+            "Industrials": 25.15,
+            "HealthCare": 1.53
+          },
+          "source": "S6",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "medium",
+          "note": "DECISIVE FINDING: 73% technology. This is not an industrial-automation fund."
+        },
+        "top_holdings": {
+          "value": [
+            [
+              "Snap A",
+              3.29
+            ],
+            [
+              "Xiaomi",
+              2.82
+            ],
+            [
+              "Nidec",
+              2.59
+            ],
+            [
+              "Qualcomm",
+              2.41
+            ],
+            [
+              "AMD",
+              2.34
+            ],
+            [
+              "NVIDIA",
+              2.34
+            ],
+            [
+              "Apple",
+              2.13
+            ]
+          ],
+          "source": "S6",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "medium",
+          "note": "Snap, Xiaomi and Apple as top robotics holdings is the clearest single piece of evidence for the 'thematic marketing' question in the brief."
+        },
+        "metrics.pe_trailing": {
+          "value": 34.51,
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "medium"
+        }
+      },
+      "gaps": [
+        {
+          "field": "aum_eur_m",
+          "note": null
+        },
+        {
+          "field": "country_weights",
+          "note": null
+        }
+      ],
+      "conflicts": [],
+      "ter": 0.4,
+      "aum_eur_m": null,
+      "aum_usd_m": null,
+      "dist_policy": "Acc",
+      "replication": "physical",
+      "n_holdings": 134,
+      "inception": "2016-09",
+      "country_weights": null,
+      "sector_weights": {
+        "Technology": 73.25,
+        "Industrials": 25.15,
+        "HealthCare": 1.53
+      },
+      "top_holdings": [
+        [
+          "Snap A",
+          3.29
+        ],
+        [
+          "Xiaomi",
+          2.82
+        ],
+        [
+          "Nidec",
+          2.59
+        ],
+        [
+          "Qualcomm",
+          2.41
+        ],
+        [
+          "AMD",
+          2.34
+        ],
+        [
+          "NVIDIA",
+          2.34
+        ],
+        [
+          "Apple",
+          2.13
+        ]
+      ],
+      "metrics": {
+        "pe_trailing": 34.51
+      },
+      "concentration": {},
+      "dq_mean_confidence": 0.536,
+      "dq_core_completeness": 0.833,
+      "dq_lookthrough_completeness": 0.667,
+      "dq_gap_count": 2
+    },
+    {
+      "id": "ROBG",
+      "bucket": "thematic",
+      "bucket_label": "Semiconductors / Robotics / Grid / Critical Materials",
+      "sub_bucket": "robotics",
+      "name": "L&G ROBO Global Robotics and Automation UCITS ETF",
+      "isin": "IE00BMW3QX54",
+      "ticker": "ROBO / ROBG",
+      "provider": "L&G (LGIM)",
+      "index": "ROBO Global Robotics and Automation",
+      "ucits": true,
+      "domicile": "IE",
+      "trade_ccy": [
+        "EUR",
+        "USD"
+      ],
+      "exchanges": [
+        "Xetra",
+        "Borsa Italiana",
+        "LSE"
+      ],
+      "role": "theme_robotics",
+      "methodology": null,
+      "note": "Genuine robotics exposure at a 0.80% TER - double RBOT. The fee is the price of not owning Snap and Apple.",
+      "segment_note": null,
+      "availability_flag": null,
+      "provenance": {
+        "ter": {
+          "value": 0.8,
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "medium"
+        },
+        "aum_eur_m": {
+          "value": null,
+          "source": null,
+          "retrieval_date": "2026-08-25",
+          "data_date": null,
+          "confidence": "missing"
+        },
+        "dist_policy": {
+          "value": "Acc",
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "medium"
+        },
+        "replication": {
+          "value": "physical_full",
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "low"
+        },
+        "n_holdings": {
+          "value": 91,
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "medium"
+        },
+        "inception": {
+          "value": "2014-10",
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "low"
+        },
+        "country_weights": {
+          "value": null,
+          "source": null,
+          "retrieval_date": "2026-08-25",
+          "data_date": null,
+          "confidence": "missing",
+          "note": "Holdings imply a heavy Japan weight (Harmonic Drive, Fanuc, Nidec-type names) - the reducer/servo/motion-control layer the brief asks for."
+        },
+        "sector_weights": {
+          "value": {
+            "Industrials": 46.46,
+            "InformationTechnology": 42.72,
+            "HealthCare": 6.2,
+            "ConsumerDiscretionary": 3.95
+          },
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "medium"
+        },
+        "top_holdings": {
+          "value": [
+            [
+              "Harmonic Drive Systems",
+              2.04
+            ],
+            [
+              "Illumina",
+              2.02
+            ],
+            [
+              "Fanuc",
+              1.94
+            ],
+            [
+              "Zebra Technologies",
+              1.92
+            ]
+          ],
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "medium",
+          "note": "Near-equal weighting; Harmonic Drive (precision reducers) and Fanuc (industrial robots, CNC) are genuine robotics bottlenecks. Illumina at 2% is a reminder that the index reaches into lab automation."
+        }
+      },
+      "gaps": [
+        {
+          "field": "aum_eur_m",
+          "note": null
+        },
+        {
+          "field": "country_weights",
+          "note": "Holdings imply a heavy Japan weight (Harmonic Drive, Fanuc, Nidec-type names) - the reducer/servo/motion-control layer the brief asks for."
+        }
+      ],
+      "conflicts": [],
+      "ter": 0.8,
+      "aum_eur_m": null,
+      "aum_usd_m": null,
+      "dist_policy": "Acc",
+      "replication": "physical_full",
+      "n_holdings": 91,
+      "inception": "2014-10",
+      "country_weights": null,
+      "sector_weights": {
+        "Industrials": 46.46,
+        "InformationTechnology": 42.72,
+        "HealthCare": 6.2,
+        "ConsumerDiscretionary": 3.95
+      },
+      "top_holdings": [
+        [
+          "Harmonic Drive Systems",
+          2.04
+        ],
+        [
+          "Illumina",
+          2.02
+        ],
+        [
+          "Fanuc",
+          1.94
+        ],
+        [
+          "Zebra Technologies",
+          1.92
+        ]
+      ],
+      "metrics": {},
+      "concentration": {},
+      "dq_mean_confidence": 0.448,
+      "dq_core_completeness": 0.833,
+      "dq_lookthrough_completeness": 0.667,
+      "dq_gap_count": 2
+    },
+    {
+      "id": "GRID",
+      "bucket": "thematic",
+      "bucket_label": "Semiconductors / Robotics / Grid / Critical Materials",
+      "sub_bucket": "grid_electrification",
+      "name": "First Trust Nasdaq Clean Edge Smart Grid Infrastructure UCITS ETF A USD Acc",
+      "isin": "IE000J80JTL1",
+      "ticker": "GRID / GRDU / FGRD",
+      "provider": "First Trust",
+      "index": "Nasdaq Clean Edge Smart Grid Infrastructure",
+      "ucits": true,
+      "domicile": "IE",
+      "trade_ccy": [
+        "EUR",
+        "USD"
+      ],
+      "exchanges": [
+        "Xetra",
+        "Borsa Italiana",
+        "LSE",
+        "SIX"
+      ],
+      "role": "theme_grid",
+      "methodology": null,
+      "note": null,
+      "segment_note": null,
+      "availability_flag": "First Trust is NOT in the issuer list published for Directa's commission-free ETF savings plan. First Trust products ARE listed on Borsa Italiana ETFplus. PAC eligibility REQUIRES MANUAL VERIFICATION.",
+      "provenance": {
+        "ter": {
+          "value": 0.63,
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "medium"
+        },
+        "aum_eur_m": {
+          "value": 2336,
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "medium",
+          "note": "A separate figure of 'total assets 12.03 billion' as of 2026-08-13 almost certainly refers to the US-domiciled sister fund (US33737A1088) or the strategy in aggregate, not this UCITS share class."
+        },
+        "dist_policy": {
+          "value": "Acc",
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "high"
+        },
+        "replication": {
+          "value": "physical_full",
+          "source": "S13",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "medium"
+        },
+        "n_holdings": {
+          "value": 129,
+          "source": "S13",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "low",
+          "note": "Count taken from the US sister fund's holdings list."
+        },
+        "inception": {
+          "value": "2022",
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "low"
+        },
+        "country_weights": {
+          "value": null,
+          "source": null,
+          "retrieval_date": "2026-08-25",
+          "data_date": null,
+          "confidence": "missing",
+          "note": "Three largest countries reported as US, Switzerland, United Kingdom - no weights retrieved. Holdings imply a large European industrial component (Schneider FR, ABB CH, Prysmian IT, Terna IT, National Grid GB)."
+        },
+        "sector_weights": {
+          "value": {
+            "ElectronicAndElectricalEquipment": 43.7,
+            "GeneralIndustrials": 11.7,
+            "ElectricityUtilities": 11.4
+          },
+          "source": "S13",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-03-31",
+          "confidence": "medium",
+          "note": "ICB scheme, data date 2026-03-31. A second source using a different taxonomy gives Producer Manufacturing 57.87% / Utilities 13.44% - consistent in substance."
+        },
+        "top_holdings": {
+          "value": [
+            [
+              "Schneider Electric",
+              9.27
+            ],
+            [
+              "Eaton",
+              9.26
+            ],
+            [
+              "Johnson Controls",
+              8.46
+            ],
+            [
+              "ABB",
+              7.82
+            ],
+            [
+              "Quanta Services",
+              7.74
+            ]
+          ],
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "medium",
+          "note": "Positions 6-10 named at 2026-03-31: National Grid, Prysmian, Hubbell, nVent Electric, Terna. Zero overlap with the AI mega-cap complex."
+        },
+        "concentration.top10_pct": {
+          "value": 59.81,
+          "source": "S13",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-03-31",
+          "confidence": "medium",
+          "note": "Concentrated: ~60% in ten names."
+        }
+      },
+      "gaps": [
+        {
+          "field": "country_weights",
+          "note": "Three largest countries reported as US, Switzerland, United Kingdom - no weights retrieved. Holdings imply a large European industrial component (Schneider FR, ABB CH, Prysmian IT, Terna IT, National Grid GB)."
+        }
+      ],
+      "conflicts": [],
+      "ter": 0.63,
+      "aum_eur_m": 2336,
+      "aum_usd_m": null,
+      "dist_policy": "Acc",
+      "replication": "physical_full",
+      "n_holdings": 129,
+      "inception": "2022",
+      "country_weights": null,
+      "sector_weights": {
+        "ElectronicAndElectricalEquipment": 43.7,
+        "GeneralIndustrials": 11.7,
+        "ElectricityUtilities": 11.4
+      },
+      "top_holdings": [
+        [
+          "Schneider Electric",
+          9.27
+        ],
+        [
+          "Eaton",
+          9.26
+        ],
+        [
+          "Johnson Controls",
+          8.46
+        ],
+        [
+          "ABB",
+          7.82
+        ],
+        [
+          "Quanta Services",
+          7.74
+        ]
+      ],
+      "metrics": {},
+      "concentration": {
+        "top10_pct": 59.81
+      },
+      "dq_mean_confidence": 0.57,
+      "dq_core_completeness": 1.0,
+      "dq_lookthrough_completeness": 0.667,
+      "dq_gap_count": 1
+    },
+    {
+      "id": "WIRE",
+      "bucket": "thematic",
+      "bucket_label": "Semiconductors / Robotics / Grid / Critical Materials",
+      "sub_bucket": "grid_electrification",
+      "name": "Xtrackers Electrification Technologies & Smart Grid UCITS ETF 1C",
+      "isin": "IE000O7Q2E56",
+      "ticker": "WIRE",
+      "provider": "Xtrackers (DWS)",
+      "index": "Nasdaq Global Electrification Technologies and Smart Grid",
+      "ucits": true,
+      "domicile": "IE",
+      "trade_ccy": [
+        "EUR",
+        "USD"
+      ],
+      "exchanges": [
+        "Xetra",
+        "Borsa Italiana",
+        "SIX"
+      ],
+      "role": "theme_grid",
+      "methodology": null,
+      "note": "Half the TER of GRID but under four months old with unknown AUM. Cheaper on paper; unproven on tracking, spread and survivorship.",
+      "segment_note": null,
+      "availability_flag": null,
+      "provenance": {
+        "ter": {
+          "value": 0.35,
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "medium"
+        },
+        "aum_eur_m": {
+          "value": null,
+          "source": null,
+          "retrieval_date": "2026-08-25",
+          "data_date": null,
+          "confidence": "missing",
+          "note": "GAP and a material one - the fund listed on 2026-04-22, so AUM is likely small and the track record is under six months."
+        },
+        "dist_policy": {
+          "value": "Acc",
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "high"
+        },
+        "replication": {
+          "value": "physical",
+          "source": "S14",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "low"
+        },
+        "n_holdings": {
+          "value": null,
+          "source": null,
+          "retrieval_date": "2026-08-25",
+          "data_date": null,
+          "confidence": "missing"
+        },
+        "inception": {
+          "value": "2026-04-22",
+          "source": "S19",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-04-22",
+          "confidence": "medium",
+          "note": "Deutsche Boerse listing date."
+        },
+        "country_weights": {
+          "value": null,
+          "source": null,
+          "retrieval_date": "2026-08-25",
+          "data_date": null,
+          "confidence": "missing"
+        },
+        "sector_weights": {
+          "value": {
+            "Industrials": 50.77,
+            "Technology": 43.74,
+            "ConsumerCyclical": 2.75,
+            "Utilities": 2.74
+          },
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "medium",
+          "note": "44% technology vs GRID's ~44% electrical equipment. The index explicitly includes smart metering, storage, clean energy AND nuclear - a broader, more tech-weighted definition of 'electrification' than GRID's."
+        },
+        "top_holdings": {
+          "value": null,
+          "source": null,
+          "retrieval_date": "2026-08-25",
+          "data_date": null,
+          "confidence": "missing"
+        }
+      },
+      "gaps": [
+        {
+          "field": "aum_eur_m",
+          "note": "GAP and a material one - the fund listed on 2026-04-22, so AUM is likely small and the track record is under six months."
+        },
+        {
+          "field": "n_holdings",
+          "note": null
+        },
+        {
+          "field": "country_weights",
+          "note": null
+        },
+        {
+          "field": "top_holdings",
+          "note": null
+        }
+      ],
+      "conflicts": [],
+      "ter": 0.35,
+      "aum_eur_m": null,
+      "aum_usd_m": null,
+      "dist_policy": "Acc",
+      "replication": "physical",
+      "n_holdings": null,
+      "inception": "2026-04-22",
+      "country_weights": null,
+      "sector_weights": {
+        "Industrials": 50.77,
+        "Technology": 43.74,
+        "ConsumerCyclical": 2.75,
+        "Utilities": 2.74
+      },
+      "top_holdings": null,
+      "metrics": {},
+      "concentration": {},
+      "dq_mean_confidence": 0.372,
+      "dq_core_completeness": 0.833,
+      "dq_lookthrough_completeness": 0.333,
+      "dq_gap_count": 4
+    },
+    {
+      "id": "PIKA",
+      "bucket": "thematic",
+      "bucket_label": "Semiconductors / Robotics / Grid / Critical Materials",
+      "sub_bucket": "grid_electrification",
+      "name": "VanEck Electrification and Power Infrastructure UCITS ETF Acc",
+      "isin": "IE000YYVSM16",
+      "ticker": "PIKA",
+      "provider": "VanEck",
+      "index": "MarketVector Electrification",
+      "ucits": true,
+      "domicile": "IE",
+      "trade_ccy": [
+        "EUR",
+        "USD"
+      ],
+      "exchanges": [
+        "Borsa Italiana",
+        "Xetra",
+        "SIX"
+      ],
+      "role": "theme_grid",
+      "methodology": null,
+      "note": "Three months old, USD 49m, 25 holdings. Correct theme, wrong maturity for a 10-20 year core allocation today.",
+      "segment_note": null,
+      "availability_flag": null,
+      "provenance": {
+        "ter": {
+          "value": 0.55,
+          "source": "S3",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "medium"
+        },
+        "aum_usd_m": {
+          "value": 48.9,
+          "source": "S3",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08-18",
+          "confidence": "medium",
+          "note": "USD 48.9m - below the ~100m threshold at which closure risk is usually considered contained."
+        },
+        "dist_policy": {
+          "value": "Acc",
+          "source": "S3",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "high"
+        },
+        "replication": {
+          "value": "physical_full",
+          "source": "S3",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "medium"
+        },
+        "n_holdings": {
+          "value": 25,
+          "source": "S3",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "medium",
+          "note": "25 names, 8% single-name cap. Very concentrated."
+        },
+        "inception": {
+          "value": "2026-05-29",
+          "source": "S12",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-05-29",
+          "confidence": "medium"
+        },
+        "country_weights": {
+          "value": null,
+          "source": null,
+          "retrieval_date": "2026-08-25",
+          "data_date": null,
+          "confidence": "missing"
+        },
+        "sector_weights": {
+          "value": null,
+          "source": null,
+          "retrieval_date": "2026-08-25",
+          "data_date": null,
+          "confidence": "missing"
+        },
+        "top_holdings": {
+          "value": null,
+          "source": null,
+          "retrieval_date": "2026-08-25",
+          "data_date": null,
+          "confidence": "missing"
+        },
+        "aum_eur_m": {
+          "value": 41.9,
+          "source": "derived",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08-18",
+          "confidence": "low",
+          "note": "DERIVED from aum_usd_m at an assumed 0.856 EUR/USD. Not a reported figure."
+        }
+      },
+      "gaps": [
+        {
+          "field": "country_weights",
+          "note": null
+        },
+        {
+          "field": "sector_weights",
+          "note": null
+        },
+        {
+          "field": "top_holdings",
+          "note": null
+        }
+      ],
+      "conflicts": [],
+      "ter": 0.55,
+      "aum_eur_m": 41.9,
+      "aum_usd_m": 48.9,
+      "dist_policy": "Acc",
+      "replication": "physical_full",
+      "n_holdings": 25,
+      "inception": "2026-05-29",
+      "country_weights": null,
+      "sector_weights": null,
+      "top_holdings": null,
+      "metrics": {},
+      "concentration": {},
+      "dq_mean_confidence": 0.469,
+      "dq_core_completeness": 1.0,
+      "dq_lookthrough_completeness": 0.0,
+      "dq_gap_count": 3
+    },
+    {
+      "id": "BRIJ",
+      "bucket": "thematic",
+      "bucket_label": "Semiconductors / Robotics / Grid / Critical Materials",
+      "sub_bucket": "grid_electrification",
+      "name": "Global X European Infrastructure Development UCITS ETF EUR Acc",
+      "isin": "IE000PS0J481",
+      "ticker": "BRIJ",
+      "provider": "Global X",
+      "index": "Global X European Infrastructure Development",
+      "ucits": true,
+      "domicile": "IE",
+      "trade_ccy": [
+        "EUR"
+      ],
+      "exchanges": [
+        "LSE",
+        "Xetra",
+        "SIX",
+        "Borsa Italiana"
+      ],
+      "role": "theme_infra_eu",
+      "methodology": null,
+      "note": null,
+      "segment_note": null,
+      "availability_flag": "Global X is NOT in the issuer list published for Directa's commission-free ETF savings plan. REQUIRES MANUAL VERIFICATION.",
+      "provenance": {
+        "ter": {
+          "value": 0.47,
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "medium"
+        },
+        "aum_eur_m": {
+          "value": null,
+          "source": null,
+          "retrieval_date": "2026-08-25",
+          "data_date": null,
+          "confidence": "missing"
+        },
+        "dist_policy": {
+          "value": "Acc",
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "high"
+        },
+        "replication": {
+          "value": "physical",
+          "source": "S15",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "low"
+        },
+        "n_holdings": {
+          "value": null,
+          "source": null,
+          "retrieval_date": "2026-08-25",
+          "data_date": null,
+          "confidence": "missing"
+        },
+        "inception": {
+          "value": null,
+          "source": null,
+          "retrieval_date": "2026-08-25",
+          "data_date": null,
+          "confidence": "missing"
+        },
+        "country_weights": {
+          "value": null,
+          "source": null,
+          "retrieval_date": "2026-08-25",
+          "data_date": null,
+          "confidence": "missing",
+          "note": "Europe only by definition; holdings imply ES/FR/IT concentration."
+        },
+        "sector_weights": {
+          "value": {
+            "Industrials": 73.27,
+            "Utilities": 11.28,
+            "CommunicationServices": 5.45,
+            "BasicMaterials": 4.9
+          },
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "medium"
+        },
+        "top_holdings": {
+          "value": [
+            [
+              "Ferrovial",
+              8.3
+            ],
+            [
+              "Vinci",
+              8.0
+            ],
+            [
+              "Thales",
+              7.58
+            ],
+            [
+              "Aena",
+              6.38
+            ],
+            [
+              "Leonardo",
+              6.1
+            ]
+          ],
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "medium",
+          "note": "Concessions, airports and DEFENCE (Thales, Leonardo) - this is a European fiscal/defence-spending vehicle, not a grid-equipment vehicle. Mis-fit for the electrification thesis."
+        }
+      },
+      "gaps": [
+        {
+          "field": "aum_eur_m",
+          "note": null
+        },
+        {
+          "field": "n_holdings",
+          "note": null
+        },
+        {
+          "field": "inception",
+          "note": null
+        },
+        {
+          "field": "country_weights",
+          "note": "Europe only by definition; holdings imply ES/FR/IT concentration."
+        }
+      ],
+      "conflicts": [],
+      "ter": 0.47,
+      "aum_eur_m": null,
+      "aum_usd_m": null,
+      "dist_policy": "Acc",
+      "replication": "physical",
+      "n_holdings": null,
+      "inception": null,
+      "country_weights": null,
+      "sector_weights": {
+        "Industrials": 73.27,
+        "Utilities": 11.28,
+        "CommunicationServices": 5.45,
+        "BasicMaterials": 4.9
+      },
+      "top_holdings": [
+        [
+          "Ferrovial",
+          8.3
+        ],
+        [
+          "Vinci",
+          8.0
+        ],
+        [
+          "Thales",
+          7.58
+        ],
+        [
+          "Aena",
+          6.38
+        ],
+        [
+          "Leonardo",
+          6.1
+        ]
+      ],
+      "metrics": {},
+      "concentration": {},
+      "dq_mean_confidence": 0.372,
+      "dq_core_completeness": 0.833,
+      "dq_lookthrough_completeness": 0.667,
+      "dq_gap_count": 4
+    },
+    {
+      "id": "COPX",
+      "bucket": "thematic",
+      "bucket_label": "Semiconductors / Robotics / Grid / Critical Materials",
+      "sub_bucket": "critical_materials",
+      "name": "Global X Copper Miners UCITS ETF USD Accumulating",
+      "isin": "IE0003Z9E2Y3",
+      "ticker": "COPX",
+      "provider": "Global X",
+      "index": "Solactive Global Copper Miners v2",
+      "ucits": true,
+      "domicile": "IE",
+      "trade_ccy": [
+        "EUR",
+        "USD"
+      ],
+      "exchanges": [
+        "LSE",
+        "Xetra",
+        "SIX",
+        "Borsa Italiana"
+      ],
+      "role": "theme_materials",
+      "methodology": null,
+      "note": null,
+      "segment_note": null,
+      "availability_flag": "Global X is NOT in the issuer list published for Directa's commission-free ETF savings plan. REQUIRES MANUAL VERIFICATION.",
+      "provenance": {
+        "ter": {
+          "value": 0.55,
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "low",
+          "note": "CONFLICT: one source states 0.55%, another 0.90%. Possibly different share classes. Must be verified before purchase - a 35bp error is material over 15 years."
+        },
+        "aum_eur_m": {
+          "value": 1172,
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "medium"
+        },
+        "dist_policy": {
+          "value": "Acc",
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "high"
+        },
+        "replication": {
+          "value": "physical_full",
+          "source": "S15",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "medium"
+        },
+        "n_holdings": {
+          "value": 46,
+          "source": "S15",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "medium"
+        },
+        "inception": {
+          "value": null,
+          "source": null,
+          "retrieval_date": "2026-08-25",
+          "data_date": null,
+          "confidence": "missing"
+        },
+        "country_weights": {
+          "value": null,
+          "source": null,
+          "retrieval_date": "2026-08-25",
+          "data_date": null,
+          "confidence": "missing",
+          "note": "Copper miner indices are structurally CA / AU / US / UK / CL / PE listed with Chilean, Peruvian, Congolese and Indonesian asset locations. Listing country and mine country diverge sharply - a real hazard in any country-weight look-through."
+        },
+        "sector_weights": {
+          "value": {
+            "NonEnergyMinerals": 92.01,
+            "DistributionServices": 4.62
+          },
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-02-11",
+          "confidence": "low",
+          "note": "Non-GICS taxonomy, data date 2026-02-11."
+        },
+        "top_holdings": {
+          "value": null,
+          "source": null,
+          "retrieval_date": "2026-08-25",
+          "data_date": null,
+          "confidence": "missing"
+        }
+      },
+      "gaps": [
+        {
+          "field": "inception",
+          "note": null
+        },
+        {
+          "field": "country_weights",
+          "note": "Copper miner indices are structurally CA / AU / US / UK / CL / PE listed with Chilean, Peruvian, Congolese and Indonesian asset locations. Listing country and mine country diverge sharply - a real hazard in any country-weight look-through."
+        },
+        {
+          "field": "top_holdings",
+          "note": null
+        }
+      ],
+      "conflicts": [
+        {
+          "field": "ter",
+          "note": "CONFLICT: one source states 0.55%, another 0.90%. Possibly different share classes. Must be verified before purchase - a 35bp error is material over 15 years."
+        }
+      ],
+      "ter": 0.55,
+      "aum_eur_m": 1172,
+      "aum_usd_m": null,
+      "dist_policy": "Acc",
+      "replication": "physical_full",
+      "n_holdings": 46,
+      "inception": null,
+      "country_weights": null,
+      "sector_weights": {
+        "NonEnergyMinerals": 92.01,
+        "DistributionServices": 4.62
+      },
+      "top_holdings": null,
+      "metrics": {},
+      "concentration": {},
+      "dq_mean_confidence": 0.41,
+      "dq_core_completeness": 1.0,
+      "dq_lookthrough_completeness": 0.333,
+      "dq_gap_count": 3
+    },
+    {
+      "id": "REMX",
+      "bucket": "thematic",
+      "bucket_label": "Semiconductors / Robotics / Grid / Critical Materials",
+      "sub_bucket": "critical_materials",
+      "name": "VanEck Rare Earth and Strategic Metals UCITS ETF A",
+      "isin": "IE0002PG6CA6",
+      "ticker": "REMX",
+      "provider": "VanEck",
+      "index": "MVIS Global Rare Earth/Strategic Metals",
+      "ucits": true,
+      "domicile": "IE",
+      "trade_ccy": [
+        "EUR",
+        "USD"
+      ],
+      "exchanges": [
+        "Xetra",
+        "Borsa Italiana",
+        "LSE",
+        "Euronext AMS"
+      ],
+      "role": "theme_materials",
+      "methodology": null,
+      "note": null,
+      "segment_note": null,
+      "availability_flag": null,
+      "provenance": {
+        "ter": {
+          "value": 0.59,
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "medium"
+        },
+        "aum_eur_m": {
+          "value": 1164,
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "medium",
+          "note": "A second source gives USD 1.4bn at 2026-06-26 - consistent."
+        },
+        "dist_policy": {
+          "value": "Acc",
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "medium"
+        },
+        "replication": {
+          "value": "physical_full",
+          "source": "S3",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "medium"
+        },
+        "n_holdings": {
+          "value": null,
+          "source": null,
+          "retrieval_date": "2026-08-25",
+          "data_date": null,
+          "confidence": "missing"
+        },
+        "inception": {
+          "value": null,
+          "source": null,
+          "retrieval_date": "2026-08-25",
+          "data_date": null,
+          "confidence": "missing"
+        },
+        "country_weights": {
+          "value": null,
+          "source": null,
+          "retrieval_date": "2026-08-25",
+          "data_date": null,
+          "confidence": "missing"
+        },
+        "sector_weights": {
+          "value": null,
+          "source": null,
+          "retrieval_date": "2026-08-25",
+          "data_date": null,
+          "confidence": "missing"
+        },
+        "top_holdings": {
+          "value": [
+            [
+              "Lynas Rare Earths",
+              null
+            ],
+            [
+              "PLS (Pilbara Minerals)",
+              null
+            ],
+            [
+              "Liontown Resources",
+              null
+            ],
+            [
+              "Iluka Resources",
+              null
+            ]
+          ],
+          "source": "S25",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-03-31",
+          "confidence": "medium",
+          "note": "Names and USD position sizes come from the US sister fund's NPORT-P filing at 2026-03-31; percentage weights not computed. CRITICAL COMPOSITION FACT: Pilbara and Liontown are LITHIUM miners, Iluka is mineral sands. The fund is a strategic-metals basket dominated by Australian junior MINING, not a rare-earth PROCESSING or NdFeB MAGNET basket. It does not capture the refining/magnet bottleneck the brief targets."
+        }
+      },
+      "gaps": [
+        {
+          "field": "n_holdings",
+          "note": null
+        },
+        {
+          "field": "inception",
+          "note": null
+        },
+        {
+          "field": "country_weights",
+          "note": null
+        },
+        {
+          "field": "sector_weights",
+          "note": null
+        }
+      ],
+      "conflicts": [],
+      "ter": 0.59,
+      "aum_eur_m": 1164,
+      "aum_usd_m": null,
+      "dist_policy": "Acc",
+      "replication": "physical_full",
+      "n_holdings": null,
+      "inception": null,
+      "country_weights": null,
+      "sector_weights": null,
+      "top_holdings": [
+        [
+          "Lynas Rare Earths",
+          null
+        ],
+        [
+          "PLS (Pilbara Minerals)",
+          null
+        ],
+        [
+          "Liontown Resources",
+          null
+        ],
+        [
+          "Iluka Resources",
+          null
+        ]
+      ],
+      "metrics": {},
+      "concentration": {},
+      "dq_mean_confidence": 0.372,
+      "dq_core_completeness": 1.0,
+      "dq_lookthrough_completeness": 0.333,
+      "dq_gap_count": 4
+    },
+    {
+      "id": "GDIG",
+      "bucket": "thematic",
+      "bucket_label": "Semiconductors / Robotics / Grid / Critical Materials",
+      "sub_bucket": "critical_materials",
+      "name": "VanEck S&P Global Mining UCITS ETF A",
+      "isin": "IE00BDFBTQ78",
+      "ticker": "GDIG",
+      "provider": "VanEck",
+      "index": "S&P Global Mining Reduced Coal",
+      "ucits": true,
+      "domicile": "IE",
+      "trade_ccy": [
+        "EUR",
+        "USD"
+      ],
+      "exchanges": [
+        "Borsa Italiana",
+        "Xetra",
+        "Euronext",
+        "LSE"
+      ],
+      "role": "theme_materials",
+      "methodology": null,
+      "note": null,
+      "segment_note": null,
+      "availability_flag": null,
+      "provenance": {
+        "ter": {
+          "value": 0.5,
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "medium"
+        },
+        "aum_usd_m": {
+          "value": 2000,
+          "source": "S3",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08-05",
+          "confidence": "medium"
+        },
+        "dist_policy": {
+          "value": "Acc",
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "medium"
+        },
+        "replication": {
+          "value": "physical_full",
+          "source": "S3",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "medium"
+        },
+        "n_holdings": {
+          "value": 160,
+          "source": "S3",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "low",
+          "note": "Retrieved as a 150-169 range; midpoint recorded."
+        },
+        "inception": {
+          "value": null,
+          "source": null,
+          "retrieval_date": "2026-08-25",
+          "data_date": null,
+          "confidence": "missing"
+        },
+        "country_weights": {
+          "value": null,
+          "source": null,
+          "retrieval_date": "2026-08-25",
+          "data_date": null,
+          "confidence": "missing"
+        },
+        "sector_weights": {
+          "value": {
+            "Materials": 100.0
+          },
+          "source": "S3",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "high"
+        },
+        "top_holdings": {
+          "value": [
+            [
+              "BHP",
+              10.41
+            ],
+            [
+              "Newmont",
+              5.48
+            ],
+            [
+              "Rio Tinto",
+              5.24
+            ],
+            [
+              "Freeport-McMoRan",
+              4.32
+            ],
+            [
+              "Agnico Eagle",
+              4.22
+            ]
+          ],
+          "source": "S5",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "medium",
+          "note": "Only ~4.3% direct pure-play copper (Freeport). Newmont + Agnico Eagle means roughly a tenth of the fund is GOLD, which is a different asset with a different driver. This is diversified mining, not a copper bottleneck play."
+        },
+        "aum_eur_m": {
+          "value": 1712.0,
+          "source": "derived",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08-05",
+          "confidence": "low",
+          "note": "DERIVED from aum_usd_m at an assumed 0.856 EUR/USD. Not a reported figure."
+        }
+      },
+      "gaps": [
+        {
+          "field": "inception",
+          "note": null
+        },
+        {
+          "field": "country_weights",
+          "note": null
+        }
+      ],
+      "conflicts": [],
+      "ter": 0.5,
+      "aum_eur_m": 1712.0,
+      "aum_usd_m": 2000,
+      "dist_policy": "Acc",
+      "replication": "physical_full",
+      "n_holdings": 160,
+      "inception": null,
+      "country_weights": null,
+      "sector_weights": {
+        "Materials": 100.0
+      },
+      "top_holdings": [
+        [
+          "BHP",
+          10.41
+        ],
+        [
+          "Newmont",
+          5.48
+        ],
+        [
+          "Rio Tinto",
+          5.24
+        ],
+        [
+          "Freeport-McMoRan",
+          4.32
+        ],
+        [
+          "Agnico Eagle",
+          4.22
+        ]
+      ],
+      "metrics": {},
+      "concentration": {},
+      "dq_mean_confidence": 0.503,
+      "dq_core_completeness": 1.0,
+      "dq_lookthrough_completeness": 0.667,
+      "dq_gap_count": 2
+    },
+    {
+      "id": "IDVY",
+      "bucket": "income_realassets",
+      "bucket_label": "Dividend / Value counterweight and Real Estate / Infrastructure diversifier",
+      "sub_bucket": "dividend_value",
+      "name": "iShares Euro Dividend UCITS ETF EUR (Dist)",
+      "isin": "IE00B0M62S72",
+      "ticker": "IDVY / EXSG",
+      "provider": "iShares (BlackRock)",
+      "index": "EURO STOXX Select Dividend 30",
+      "ucits": true,
+      "domicile": "IE",
+      "trade_ccy": [
+        "EUR"
+      ],
+      "exchanges": [
+        "Xetra",
+        "Borsa Italiana",
+        "Euronext AMS",
+        "SIX"
+      ],
+      "role": "dividend_value",
+      "methodology": "EURO STOXX Select Dividend 30: yield-ranked selection from the eurozone with dividend-history screens. No profitability or leverage gate - a bank-and-utility yield basket by construction.",
+      "note": null,
+      "segment_note": null,
+      "availability_flag": null,
+      "provenance": {
+        "ter": {
+          "value": 0.4,
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "medium"
+        },
+        "aum_eur_m": {
+          "value": 1670,
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "medium"
+        },
+        "dist_policy": {
+          "value": "Dist_quarterly",
+          "source": "S2",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "high"
+        },
+        "replication": {
+          "value": "physical_full",
+          "source": "S2",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "medium"
+        },
+        "n_holdings": {
+          "value": 30,
+          "source": "S2",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08-19",
+          "confidence": "high",
+          "note": "THIRTY names. Single-stock risk is structural, not incidental."
+        },
+        "inception": {
+          "value": "2005-10",
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "low"
+        },
+        "country_weights": {
+          "value": null,
+          "source": null,
+          "retrieval_date": "2026-08-25",
+          "data_date": null,
+          "confidence": "missing",
+          "note": "A country LIST was retrieved (AT, BE, CZ, DK, FI, FR, DE, HU, IE, IT, JP, LI, LU, NL, NO, PL) but with no weights, and it implausibly includes Japan for a EURO STOXX index - that list is the fund's permitted-universe or domicile disclosure, not an allocation. NOT usable as country weights."
+        },
+        "sector_weights": {
+          "value": {
+            "_ordered_top3": [
+              "Financials",
+              "Industrials",
+              "Utilities"
+            ]
+          },
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "low",
+          "note": "Order only, no weights."
+        },
+        "top_holdings": {
+          "value": null,
+          "source": null,
+          "retrieval_date": "2026-08-25",
+          "data_date": null,
+          "confidence": "missing"
+        },
+        "metrics.div_yield": {
+          "value": 4.27,
+          "source": "S2",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08-19",
+          "confidence": "high",
+          "note": "12-month trailing distribution yield."
+        },
+        "metrics.pe_trailing": {
+          "value": 11.5,
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "medium"
+        },
+        "metrics.pb": {
+          "value": 1.14,
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "medium"
+        },
+        "metrics.beta_3y": {
+          "value": 1.0,
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "medium"
+        }
+      },
+      "gaps": [
+        {
+          "field": "country_weights",
+          "note": "A country LIST was retrieved (AT, BE, CZ, DK, FI, FR, DE, HU, IE, IT, JP, LI, LU, NL, NO, PL) but with no weights, and it implausibly includes Japan for a EURO STOXX index - that list is the fund's permitted-universe or domicile disclosure, not an allocation. NOT usable as country weights."
+        },
+        {
+          "field": "top_holdings",
+          "note": null
+        }
+      ],
+      "conflicts": [],
+      "ter": 0.4,
+      "aum_eur_m": 1670,
+      "aum_usd_m": null,
+      "dist_policy": "Dist_quarterly",
+      "replication": "physical_full",
+      "n_holdings": 30,
+      "inception": "2005-10",
+      "country_weights": null,
+      "sector_weights": {
+        "_ordered_top3": [
+          "Financials",
+          "Industrials",
+          "Utilities"
+        ]
+      },
+      "top_holdings": null,
+      "metrics": {
+        "div_yield": 4.27,
+        "pe_trailing": 11.5,
+        "pb": 1.14,
+        "beta_3y": 1.0
+      },
+      "concentration": {},
+      "dq_mean_confidence": 0.592,
+      "dq_core_completeness": 1.0,
+      "dq_lookthrough_completeness": 0.333,
+      "dq_gap_count": 2
+    },
+    {
+      "id": "TDIV",
+      "bucket": "income_realassets",
+      "bucket_label": "Dividend / Value counterweight and Real Estate / Infrastructure diversifier",
+      "sub_bucket": "dividend_value",
+      "name": "VanEck Morningstar Developed Markets Dividend Leaders UCITS ETF",
+      "isin": "NL0011683594",
+      "ticker": "TDIV",
+      "provider": "VanEck",
+      "index": "Morningstar Developed Markets Large Cap Dividend Leaders",
+      "ucits": true,
+      "domicile": "NL",
+      "trade_ccy": [
+        "EUR"
+      ],
+      "exchanges": [
+        "Euronext AMS",
+        "Xetra",
+        "Borsa Italiana",
+        "SIX"
+      ],
+      "role": "dividend_value",
+      "methodology": null,
+      "note": "Telecoms, tobacco-adjacent staples, banks and oil majors - the classic high-yield value basket. Genuinely anti-correlated in factor terms with a quality-growth core, which is the point.",
+      "segment_note": null,
+      "availability_flag": null,
+      "provenance": {
+        "ter": {
+          "value": 0.38,
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "medium"
+        },
+        "aum_eur_m": {
+          "value": 9375,
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "medium",
+          "note": "Luecke geschlossen. Groesster Dividenden-ETF im Universum - Schliessungsrisiko praktisch null."
+        },
+        "dist_policy": {
+          "value": "Dist_quarterly",
+          "source": "S3",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "high"
+        },
+        "replication": {
+          "value": "physical_full",
+          "source": "S3",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "medium"
+        },
+        "n_holdings": {
+          "value": 115,
+          "source": "S5",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "medium"
+        },
+        "inception": {
+          "value": "2017",
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "low"
+        },
+        "country_weights": {
+          "value": null,
+          "source": null,
+          "retrieval_date": "2026-08-25",
+          "data_date": null,
+          "confidence": "missing"
+        },
+        "sector_weights": {
+          "value": null,
+          "source": null,
+          "retrieval_date": "2026-08-25",
+          "data_date": null,
+          "confidence": "missing"
+        },
+        "top_holdings": {
+          "value": [
+            [
+              "HSBC",
+              4.66
+            ],
+            [
+              "Verizon",
+              4.5
+            ],
+            [
+              "Nestle",
+              4.29
+            ],
+            [
+              "Pfizer",
+              3.82
+            ],
+            [
+              "Shell",
+              3.27
+            ]
+          ],
+          "source": "S5",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "medium"
+        },
+        "metrics.div_yield": {
+          "value": 5.87,
+          "source": "S5",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "medium",
+          "note": "Forward yield. High enough to warrant a payout-sustainability check that this project could not perform."
+        },
+        "metrics.underlying_note": {
+          "value": "Ausschuettend. Die 5,87% Forward-Rendite ist der Cash, den die Unternehmen tatsaechlich ausschuetten - bei einem Acc-Fonds waere derselbe Cash intern reinvestiert worden.",
+          "source": null,
+          "retrieval_date": null,
+          "data_date": null,
+          "confidence": "low"
+        },
+        "concentration.top10_pct": {
+          "value": 34.69,
+          "source": "S5",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "medium"
+        }
+      },
+      "gaps": [
+        {
+          "field": "country_weights",
+          "note": null
+        },
+        {
+          "field": "sector_weights",
+          "note": null
+        }
+      ],
+      "conflicts": [],
+      "ter": 0.38,
+      "aum_eur_m": 9375,
+      "aum_usd_m": null,
+      "dist_policy": "Dist_quarterly",
+      "replication": "physical_full",
+      "n_holdings": 115,
+      "inception": "2017",
+      "country_weights": null,
+      "sector_weights": null,
+      "top_holdings": [
+        [
+          "HSBC",
+          4.66
+        ],
+        [
+          "Verizon",
+          4.5
+        ],
+        [
+          "Nestle",
+          4.29
+        ],
+        [
+          "Pfizer",
+          3.82
+        ],
+        [
+          "Shell",
+          3.27
+        ]
+      ],
+      "metrics": {
+        "div_yield": 5.87,
+        "underlying_note": "Ausschuettend. Die 5,87% Forward-Rendite ist der Cash, den die Unternehmen tatsaechlich ausschuetten - bei einem Acc-Fonds waere derselbe Cash intern reinvestiert worden."
+      },
+      "concentration": {
+        "top10_pct": 34.69
+      },
+      "dq_mean_confidence": 0.531,
+      "dq_core_completeness": 1.0,
+      "dq_lookthrough_completeness": 0.333,
+      "dq_gap_count": 2
+    },
+    {
+      "id": "WTEQ",
+      "bucket": "income_realassets",
+      "bucket_label": "Dividend / Value counterweight and Real Estate / Infrastructure diversifier",
+      "sub_bucket": "dividend_value",
+      "name": "WisdomTree Global Quality Dividend Growth UCITS ETF USD",
+      "isin": "IE00BZ56RN96",
+      "ticker": "WTEQ / GGRW",
+      "provider": "WisdomTree",
+      "index": "WisdomTree Global Developed Quality Dividend Growth",
+      "ucits": true,
+      "domicile": "IE",
+      "trade_ccy": [
+        "EUR",
+        "USD"
+      ],
+      "exchanges": [
+        "Xetra",
+        "Borsa Italiana",
+        "LSE"
+      ],
+      "role": "dividend_quality",
+      "methodology": "Dividend-GROWTH screen with quality gates (ROE, ROA, estimated earnings growth) plus ESG screening - selects for rising payouts, not high current yield. Structurally overlaps a quality core far more than IDVY or TDIV do.",
+      "note": null,
+      "segment_note": null,
+      "availability_flag": null,
+      "provenance": {
+        "ter": {
+          "value": 0.38,
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "medium"
+        },
+        "aum_eur_m": {
+          "value": null,
+          "source": null,
+          "retrieval_date": "2026-08-25",
+          "data_date": null,
+          "confidence": "missing"
+        },
+        "dist_policy": {
+          "value": "Dist",
+          "source": "S18",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "medium",
+          "note": "An Acc class exists at IE00BZ56SW52."
+        },
+        "replication": {
+          "value": "physical",
+          "source": "S18",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "low"
+        },
+        "n_holdings": {
+          "value": null,
+          "source": null,
+          "retrieval_date": "2026-08-25",
+          "data_date": null,
+          "confidence": "missing"
+        },
+        "inception": {
+          "value": "2016",
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "low"
+        },
+        "country_weights": {
+          "value": null,
+          "source": null,
+          "retrieval_date": "2026-08-25",
+          "data_date": null,
+          "confidence": "missing"
+        },
+        "sector_weights": {
+          "value": null,
+          "source": null,
+          "retrieval_date": "2026-08-25",
+          "data_date": null,
+          "confidence": "missing"
+        },
+        "top_holdings": {
+          "value": null,
+          "source": null,
+          "retrieval_date": "2026-08-25",
+          "data_date": null,
+          "confidence": "missing"
+        }
+      },
+      "gaps": [
+        {
+          "field": "aum_eur_m",
+          "note": null
+        },
+        {
+          "field": "n_holdings",
+          "note": null
+        },
+        {
+          "field": "country_weights",
+          "note": null
+        },
+        {
+          "field": "sector_weights",
+          "note": null
+        },
+        {
+          "field": "top_holdings",
+          "note": null
+        }
+      ],
+      "conflicts": [],
+      "ter": 0.38,
+      "aum_eur_m": null,
+      "aum_usd_m": null,
+      "dist_policy": "Dist",
+      "replication": "physical",
+      "n_holdings": null,
+      "inception": "2016",
+      "country_weights": null,
+      "sector_weights": null,
+      "top_holdings": null,
+      "metrics": {},
+      "concentration": {},
+      "dq_mean_confidence": 0.224,
+      "dq_core_completeness": 0.833,
+      "dq_lookthrough_completeness": 0.0,
+      "dq_gap_count": 5
+    },
+    {
+      "id": "JEPG",
+      "bucket": "income_realassets",
+      "bucket_label": "Dividend / Value counterweight and Real Estate / Infrastructure diversifier",
+      "sub_bucket": "options_income",
+      "name": "JPMorgan Global Equity Premium Income Active UCITS ETF USD (dist)",
+      "isin": "IE0003UVYC20",
+      "ticker": "JEPG",
+      "provider": "J.P. Morgan Asset Management",
+      "index": "Active (MSCI World reference)",
+      "ucits": true,
+      "domicile": "IE",
+      "trade_ccy": [
+        "EUR",
+        "USD"
+      ],
+      "exchanges": [
+        "Xetra",
+        "Borsa Italiana",
+        "LSE",
+        "Euronext"
+      ],
+      "role": "options_income",
+      "methodology": null,
+      "note": null,
+      "segment_note": null,
+      "availability_flag": null,
+      "provenance": {
+        "ter": {
+          "value": 0.35,
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "medium"
+        },
+        "aum_eur_m": {
+          "value": 1265,
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "medium"
+        },
+        "dist_policy": {
+          "value": "Dist_monthly",
+          "source": "S10",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "high"
+        },
+        "replication": {
+          "value": "active_physical_plus_options",
+          "source": "S10",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "high"
+        },
+        "n_holdings": {
+          "value": null,
+          "source": null,
+          "retrieval_date": "2026-08-25",
+          "data_date": null,
+          "confidence": "missing"
+        },
+        "inception": {
+          "value": "2023",
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "low"
+        },
+        "country_weights": {
+          "value": null,
+          "source": null,
+          "retrieval_date": "2026-08-25",
+          "data_date": null,
+          "confidence": "missing"
+        },
+        "sector_weights": {
+          "value": null,
+          "source": null,
+          "retrieval_date": "2026-08-25",
+          "data_date": null,
+          "confidence": "missing"
+        },
+        "top_holdings": {
+          "value": null,
+          "source": null,
+          "retrieval_date": "2026-08-25",
+          "data_date": null,
+          "confidence": "missing"
+        }
+      },
+      "gaps": [
+        {
+          "field": "n_holdings",
+          "note": null
+        },
+        {
+          "field": "country_weights",
+          "note": null
+        },
+        {
+          "field": "sector_weights",
+          "note": null
+        },
+        {
+          "field": "top_holdings",
+          "note": null
+        }
+      ],
+      "conflicts": [],
+      "ter": 0.35,
+      "aum_eur_m": 1265,
+      "aum_usd_m": null,
+      "dist_policy": "Dist_monthly",
+      "replication": "active_physical_plus_options",
+      "n_holdings": null,
+      "inception": "2023",
+      "country_weights": null,
+      "sector_weights": null,
+      "top_holdings": null,
+      "metrics": {},
+      "concentration": {},
+      "dq_mean_confidence": 0.409,
+      "dq_core_completeness": 1.0,
+      "dq_lookthrough_completeness": 0.0,
+      "dq_gap_count": 4
+    },
+    {
+      "id": "JEQP",
+      "bucket": "income_realassets",
+      "bucket_label": "Dividend / Value counterweight and Real Estate / Infrastructure diversifier",
+      "sub_bucket": "options_income",
+      "name": "JPMorgan Nasdaq Equity Premium Income Active UCITS ETF USD (dist)",
+      "isin": "IE000U9J8HX9",
+      "ticker": "JEPQ / JEQP",
+      "provider": "J.P. Morgan Asset Management",
+      "index": "Active (Nasdaq-100 reference)",
+      "ucits": true,
+      "domicile": "IE",
+      "trade_ccy": [
+        "EUR",
+        "USD"
+      ],
+      "exchanges": [
+        "Xetra",
+        "Borsa Italiana",
+        "LSE",
+        "SIX"
+      ],
+      "role": "options_income",
+      "methodology": null,
+      "note": "Named in the user's starting list. Structurally caps upside on the exact assets that drive a 10-20 year total return; recorded for completeness and assessed on that basis.",
+      "segment_note": null,
+      "availability_flag": null,
+      "provenance": {
+        "ter": {
+          "value": 0.35,
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "medium"
+        },
+        "aum_eur_m": {
+          "value": 3479,
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "medium"
+        },
+        "dist_policy": {
+          "value": "Dist_monthly",
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "high"
+        },
+        "replication": {
+          "value": "active_physical_plus_ELN_covered_calls",
+          "source": "S10",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "high"
+        },
+        "n_holdings": {
+          "value": null,
+          "source": null,
+          "retrieval_date": "2026-08-25",
+          "data_date": null,
+          "confidence": "missing"
+        },
+        "inception": {
+          "value": "2024-10-29",
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "medium"
+        },
+        "country_weights": {
+          "value": {
+            "US": 100.0
+          },
+          "source": "S10",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "medium",
+          "note": "Nasdaq-100 reference universe."
+        },
+        "sector_weights": {
+          "value": null,
+          "source": null,
+          "retrieval_date": "2026-08-25",
+          "data_date": null,
+          "confidence": "missing"
+        },
+        "top_holdings": {
+          "value": null,
+          "source": null,
+          "retrieval_date": "2026-08-25",
+          "data_date": null,
+          "confidence": "missing",
+          "note": "Underlying is a Nasdaq-100 sleeve - i.e. the SAME NVIDIA / Microsoft / Apple / Broadcom complex as the core, with the upside sold away."
+        },
+        "metrics.div_yield": {
+          "value": 11.57,
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "medium",
+          "note": "Forward yield. US sister fund quoted at 10.76-10.98% trailing with YTD total return of 10.11% to 2026-08-21 - i.e. distributions materially exceed total return, so part of the payout is return of capital in economic substance."
+        },
+        "metrics.pe_underlying": {
+          "value": 30.15,
+          "source": "S5",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "low",
+          "note": "US sister fund."
+        }
+      },
+      "gaps": [
+        {
+          "field": "n_holdings",
+          "note": null
+        },
+        {
+          "field": "sector_weights",
+          "note": null
+        },
+        {
+          "field": "top_holdings",
+          "note": "Underlying is a Nasdaq-100 sleeve - i.e. the SAME NVIDIA / Microsoft / Apple / Broadcom complex as the core, with the upside sold away."
+        }
+      ],
+      "conflicts": [],
+      "ter": 0.35,
+      "aum_eur_m": 3479,
+      "aum_usd_m": null,
+      "dist_policy": "Dist_monthly",
+      "replication": "active_physical_plus_ELN_covered_calls",
+      "n_holdings": null,
+      "inception": "2024-10-29",
+      "country_weights": {
+        "US": 100.0
+      },
+      "sector_weights": null,
+      "top_holdings": null,
+      "metrics": {
+        "div_yield": 11.57,
+        "pe_underlying": 30.15
+      },
+      "concentration": {},
+      "dq_mean_confidence": 0.517,
+      "dq_core_completeness": 1.0,
+      "dq_lookthrough_completeness": 0.333,
+      "dq_gap_count": 3
+    },
+    {
+      "id": "IPRP",
+      "bucket": "income_realassets",
+      "bucket_label": "Dividend / Value counterweight and Real Estate / Infrastructure diversifier",
+      "sub_bucket": "real_estate",
+      "name": "iShares European Property Yield UCITS ETF EUR (Dist)",
+      "isin": "IE00B0M63284",
+      "ticker": "IPRP / IQQP",
+      "provider": "iShares (BlackRock)",
+      "index": "FTSE EPRA/NAREIT Developed Europe ex UK Dividend+",
+      "ucits": true,
+      "domicile": "IE",
+      "trade_ccy": [
+        "EUR"
+      ],
+      "exchanges": [
+        "Xetra",
+        "Borsa Italiana",
+        "Euronext AMS",
+        "SIX"
+      ],
+      "role": "real_estate",
+      "methodology": null,
+      "note": null,
+      "segment_note": null,
+      "availability_flag": null,
+      "provenance": {
+        "ter": {
+          "value": 0.4,
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "medium"
+        },
+        "aum_eur_m": {
+          "value": 862,
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "medium"
+        },
+        "dist_policy": {
+          "value": "Dist_quarterly",
+          "source": "S2",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "high"
+        },
+        "replication": {
+          "value": "physical_full",
+          "source": "S2",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "medium"
+        },
+        "n_holdings": {
+          "value": null,
+          "source": null,
+          "retrieval_date": "2026-08-25",
+          "data_date": null,
+          "confidence": "missing"
+        },
+        "inception": {
+          "value": "2005-10",
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "low"
+        },
+        "country_weights": {
+          "value": null,
+          "source": null,
+          "retrieval_date": "2026-08-25",
+          "data_date": null,
+          "confidence": "missing",
+          "note": "Developed Europe EXCLUDING the UK - so structurally DE / FR / SE / BE / NL. Swedish and German residential/office landlords dominate this index historically, which makes it a concentrated eurozone-rates bet."
+        },
+        "sector_weights": {
+          "value": {
+            "RealEstate": 100.0
+          },
+          "source": "S2",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "high"
+        },
+        "top_holdings": {
+          "value": null,
+          "source": null,
+          "retrieval_date": "2026-08-25",
+          "data_date": null,
+          "confidence": "missing"
+        },
+        "metrics.div_yield": {
+          "value": 2.84,
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08-06",
+          "confidence": "medium",
+          "note": "12-month trailing. NOTE: 2.84% on a fund whose index name contains 'Yield' and 'Dividend+' is low, and is itself evidence that European REIT payouts have been cut or that prices have re-rated up."
+        }
+      },
+      "gaps": [
+        {
+          "field": "n_holdings",
+          "note": null
+        },
+        {
+          "field": "country_weights",
+          "note": "Developed Europe EXCLUDING the UK - so structurally DE / FR / SE / BE / NL. Swedish and German residential/office landlords dominate this index historically, which makes it a concentrated eurozone-rates bet."
+        },
+        {
+          "field": "top_holdings",
+          "note": null
+        }
+      ],
+      "conflicts": [],
+      "ter": 0.4,
+      "aum_eur_m": 862,
+      "aum_usd_m": null,
+      "dist_policy": "Dist_quarterly",
+      "replication": "physical_full",
+      "n_holdings": null,
+      "inception": "2005-10",
+      "country_weights": null,
+      "sector_weights": {
+        "RealEstate": 100.0
+      },
+      "top_holdings": null,
+      "metrics": {
+        "div_yield": 2.84
+      },
+      "concentration": {},
+      "dq_mean_confidence": 0.502,
+      "dq_core_completeness": 1.0,
+      "dq_lookthrough_completeness": 0.333,
+      "dq_gap_count": 3
+    },
+    {
+      "id": "SPYJ",
+      "bucket": "income_realassets",
+      "bucket_label": "Dividend / Value counterweight and Real Estate / Infrastructure diversifier",
+      "sub_bucket": "real_estate",
+      "name": "State Street SPDR Dow Jones Global Real Estate UCITS ETF (Dist)",
+      "isin": "IE00B8GF1M35",
+      "ticker": "SPYJ / GBRE",
+      "provider": "State Street (SPDR)",
+      "index": "Dow Jones Global Select Real Estate Securities",
+      "ucits": true,
+      "domicile": "IE",
+      "trade_ccy": [
+        "EUR",
+        "USD"
+      ],
+      "exchanges": [
+        "Xetra",
+        "Borsa Italiana",
+        "LSE"
+      ],
+      "role": "real_estate",
+      "methodology": null,
+      "note": "EUR 330m is the smallest fund among the real-asset candidates. Global scope but a lower yield than IPRP.",
+      "segment_note": null,
+      "availability_flag": null,
+      "provenance": {
+        "ter": {
+          "value": 0.4,
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "medium"
+        },
+        "aum_eur_m": {
+          "value": 330,
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "medium"
+        },
+        "dist_policy": {
+          "value": "Dist_quarterly",
+          "source": "S7",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "high"
+        },
+        "replication": {
+          "value": "physical",
+          "source": "S7",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "medium"
+        },
+        "n_holdings": {
+          "value": null,
+          "source": null,
+          "retrieval_date": "2026-08-25",
+          "data_date": null,
+          "confidence": "missing"
+        },
+        "inception": {
+          "value": "2012",
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "low"
+        },
+        "country_weights": {
+          "value": null,
+          "source": null,
+          "retrieval_date": "2026-08-25",
+          "data_date": null,
+          "confidence": "missing",
+          "note": "Global developed REIT indices are structurally ~60-70% US. Not retrieved; flagged as a look-through gap that matters for the USA concentration test."
+        },
+        "sector_weights": {
+          "value": {
+            "RealEstate": 100.0
+          },
+          "source": "S7",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "high"
+        },
+        "top_holdings": {
+          "value": null,
+          "source": null,
+          "retrieval_date": "2026-08-25",
+          "data_date": null,
+          "confidence": "missing"
+        },
+        "metrics.div_yield": {
+          "value": 2.45,
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "medium",
+          "note": "Forward yield."
+        }
+      },
+      "gaps": [
+        {
+          "field": "n_holdings",
+          "note": null
+        },
+        {
+          "field": "country_weights",
+          "note": "Global developed REIT indices are structurally ~60-70% US. Not retrieved; flagged as a look-through gap that matters for the USA concentration test."
+        },
+        {
+          "field": "top_holdings",
+          "note": null
+        }
+      ],
+      "conflicts": [],
+      "ter": 0.4,
+      "aum_eur_m": 330,
+      "aum_usd_m": null,
+      "dist_policy": "Dist_quarterly",
+      "replication": "physical",
+      "n_holdings": null,
+      "inception": "2012",
+      "country_weights": null,
+      "sector_weights": {
+        "RealEstate": 100.0
+      },
+      "top_holdings": null,
+      "metrics": {
+        "div_yield": 2.45
+      },
+      "concentration": {},
+      "dq_mean_confidence": 0.502,
+      "dq_core_completeness": 1.0,
+      "dq_lookthrough_completeness": 0.333,
+      "dq_gap_count": 3
+    },
+    {
+      "id": "INFR",
+      "bucket": "income_realassets",
+      "bucket_label": "Dividend / Value counterweight and Real Estate / Infrastructure diversifier",
+      "sub_bucket": "infrastructure",
+      "name": "iShares Global Infrastructure UCITS ETF USD (Dist)",
+      "isin": "IE00B1FZS467",
+      "ticker": "INFR / IQQI",
+      "provider": "iShares (BlackRock)",
+      "index": "FTSE Global Core Infrastructure",
+      "ucits": true,
+      "domicile": "IE",
+      "trade_ccy": [
+        "EUR",
+        "USD"
+      ],
+      "exchanges": [
+        "Xetra",
+        "Borsa Italiana",
+        "LSE"
+      ],
+      "role": "infrastructure",
+      "methodology": null,
+      "note": "Regulated utilities, pipelines, toll roads, airports. Included in the universe for completeness; data coverage is too thin in this session to score it fairly, and that is recorded rather than papered over.",
+      "segment_note": null,
+      "availability_flag": null,
+      "provenance": {
+        "ter": {
+          "value": null,
+          "source": null,
+          "retrieval_date": "2026-08-25",
+          "data_date": null,
+          "confidence": "missing",
+          "note": "GAP - TER not retrieved in this session. Do not assume."
+        },
+        "aum_eur_m": {
+          "value": null,
+          "source": null,
+          "retrieval_date": "2026-08-25",
+          "data_date": null,
+          "confidence": "missing"
+        },
+        "dist_policy": {
+          "value": "Dist",
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "medium"
+        },
+        "replication": {
+          "value": "physical",
+          "source": "S2",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "low"
+        },
+        "n_holdings": {
+          "value": null,
+          "source": null,
+          "retrieval_date": "2026-08-25",
+          "data_date": null,
+          "confidence": "missing"
+        },
+        "inception": {
+          "value": "2007",
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "low"
+        },
+        "country_weights": {
+          "value": null,
+          "source": null,
+          "retrieval_date": "2026-08-25",
+          "data_date": null,
+          "confidence": "missing"
+        },
+        "sector_weights": {
+          "value": null,
+          "source": null,
+          "retrieval_date": "2026-08-25",
+          "data_date": null,
+          "confidence": "missing"
+        },
+        "top_holdings": {
+          "value": null,
+          "source": null,
+          "retrieval_date": "2026-08-25",
+          "data_date": null,
+          "confidence": "missing"
+        }
+      },
+      "gaps": [
+        {
+          "field": "ter",
+          "note": "GAP - TER not retrieved in this session. Do not assume."
+        },
+        {
+          "field": "aum_eur_m",
+          "note": null
+        },
+        {
+          "field": "n_holdings",
+          "note": null
+        },
+        {
+          "field": "country_weights",
+          "note": null
+        },
+        {
+          "field": "sector_weights",
+          "note": null
+        },
+        {
+          "field": "top_holdings",
+          "note": null
+        }
+      ],
+      "conflicts": [],
+      "ter": null,
+      "aum_eur_m": null,
+      "aum_usd_m": null,
+      "dist_policy": "Dist",
+      "replication": "physical",
+      "n_holdings": null,
+      "inception": "2007",
+      "country_weights": null,
+      "sector_weights": null,
+      "top_holdings": null,
+      "metrics": {},
+      "concentration": {},
+      "dq_mean_confidence": 0.15,
+      "dq_core_completeness": 0.667,
+      "dq_lookthrough_completeness": 0.0,
+      "dq_gap_count": 6
+    },
+    {
+      "id": "TDVE",
+      "bucket": "income_realassets",
+      "bucket_label": "Dividend / Value counterweight and Real Estate / Infrastructure diversifier",
+      "sub_bucket": "dividend_value",
+      "name": "VanEck Morningstar Developed Markets ex-US Dividend Leaders UCITS ETF A (Acc)",
+      "isin": "IE000QYDXKV5",
+      "ticker": "TDVE / A427UZ",
+      "provider": "VanEck",
+      "index": "Morningstar Developed Markets ex-US Large Cap Dividend Leaders Screened Select",
+      "ucits": true,
+      "domicile": "IE",
+      "trade_ccy": [
+        "EUR",
+        "USD"
+      ],
+      "exchanges": [
+        "Xetra",
+        "Borsa Italiana"
+      ],
+      "role": "dividend_value_watchlist",
+      "methodology": null,
+      "note": "Waere die ideale Loesung fuer 'hohe Cash-Deckung UND thesaurierend': gleiche Dividend-Leaders-Methodik wie TDIV, aber Acc, und ex-USA. Disqualifiziert sich derzeit selbst durch 14 Mio EUR Fondsvolumen und ein Auflagedatum vom 17.04.2026. In 12 Monaten erneut pruefen.",
+      "segment_note": null,
+      "availability_flag": null,
+      "provenance": {
+        "ter": {
+          "value": 0.38,
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "medium"
+        },
+        "aum_eur_m": {
+          "value": 14,
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "low",
+          "note": "Quellen nennen 13,7-18,3 Mio EUR. DISQUALIFIZIEREND KLEIN fuer eine Kernposition."
+        },
+        "dist_policy": {
+          "value": "Acc",
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "high"
+        },
+        "replication": {
+          "value": "physical",
+          "source": "S3",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "low"
+        },
+        "n_holdings": {
+          "value": null,
+          "source": null,
+          "retrieval_date": "2026-08-25",
+          "data_date": null,
+          "confidence": "missing"
+        },
+        "inception": {
+          "value": "2026-04-17",
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-04-17",
+          "confidence": "medium"
+        },
+        "country_weights": {
+          "value": null,
+          "source": null,
+          "retrieval_date": "2026-08-25",
+          "data_date": null,
+          "confidence": "missing",
+          "note": "ex-USA per Indexdefinition - wuerde die USA-Konzentration des Portfolios zusaetzlich senken."
+        },
+        "sector_weights": {
+          "value": null,
+          "source": null,
+          "retrieval_date": "2026-08-25",
+          "data_date": null,
+          "confidence": "missing"
+        },
+        "top_holdings": {
+          "value": null,
+          "source": null,
+          "retrieval_date": "2026-08-25",
+          "data_date": null,
+          "confidence": "missing"
+        }
+      },
+      "gaps": [
+        {
+          "field": "n_holdings",
+          "note": null
+        },
+        {
+          "field": "country_weights",
+          "note": "ex-USA per Indexdefinition - wuerde die USA-Konzentration des Portfolios zusaetzlich senken."
+        },
+        {
+          "field": "sector_weights",
+          "note": null
+        },
+        {
+          "field": "top_holdings",
+          "note": null
+        }
+      ],
+      "conflicts": [],
+      "ter": 0.38,
+      "aum_eur_m": 14,
+      "aum_usd_m": null,
+      "dist_policy": "Acc",
+      "replication": "physical",
+      "n_holdings": null,
+      "inception": "2026-04-17",
+      "country_weights": null,
+      "sector_weights": null,
+      "top_holdings": null,
+      "metrics": {},
+      "concentration": {},
+      "dq_mean_confidence": 0.336,
+      "dq_core_completeness": 1.0,
+      "dq_lookthrough_completeness": 0.0,
+      "dq_gap_count": 4
+    }
+  ]
+}

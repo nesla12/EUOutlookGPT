@@ -1,0 +1,7 @@
+# The pipeline runs on the Python standard library alone - no third-party
+# packages are required to reproduce any output in outputs/ or research/reports/.
+# Charts are emitted as hand-built SVG for exactly this reason.
+#
+# Optional, only for the network fetcher in src/fetch/ if you prefer a nicer
+# HTTP stack than urllib. Not imported by any committed code path.
+# requests>=2.32

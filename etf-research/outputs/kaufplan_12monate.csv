@@ -1,0 +1,69 @@
+jahr,monat,tag,etf,isin,betrag_eur,kanal,aktion
+2026,9,15,IWQU,IE00BP3QZ601,300.0,PAC,automatisch - nichts zu tun
+2026,9,15,EIMI,IE00BKM4GZ66,220.0,PAC,automatisch - nichts zu tun
+2026,9,15,TDIV,NL0011683594,130.0,PAC,automatisch - nichts zu tun
+2026,9,15,SEMI,IE000I8KRLL9,100.0,PAC,automatisch - nichts zu tun
+2026,9,15,CNYA,IE00BQT3WG13,70.0,PAC,automatisch - nichts zu tun
+2026,10,15,IWQU,IE00BP3QZ601,300.0,PAC,automatisch - nichts zu tun
+2026,10,15,EIMI,IE00BKM4GZ66,220.0,PAC,automatisch - nichts zu tun
+2026,10,15,GRID,IE000J80JTL1,390.0,manuell,Limit-Order 15:30-17:00 CET
+2026,10,15,TDIV,NL0011683594,130.0,PAC,automatisch - nichts zu tun
+2026,10,15,SEMI,IE000I8KRLL9,100.0,PAC,automatisch - nichts zu tun
+2026,10,15,CNYA,IE00BQT3WG13,70.0,PAC,automatisch - nichts zu tun
+2026,10,15,COPX,IE0003Z9E2Y3,150.0,manuell,Limit-Order 15:30-17:00 CET
+2026,11,15,IWQU,IE00BP3QZ601,300.0,PAC,automatisch - nichts zu tun
+2026,11,15,EIMI,IE00BKM4GZ66,220.0,PAC,automatisch - nichts zu tun
+2026,11,15,TDIV,NL0011683594,130.0,PAC,automatisch - nichts zu tun
+2026,11,15,SEMI,IE000I8KRLL9,100.0,PAC,automatisch - nichts zu tun
+2026,11,15,CNYA,IE00BQT3WG13,70.0,PAC,automatisch - nichts zu tun
+2026,12,15,IWQU,IE00BP3QZ601,300.0,PAC,automatisch - nichts zu tun
+2026,12,15,EIMI,IE00BKM4GZ66,220.0,PAC,automatisch - nichts zu tun
+2026,12,15,TDIV,NL0011683594,130.0,PAC,automatisch - nichts zu tun
+2026,12,15,SEMI,IE000I8KRLL9,100.0,PAC,automatisch - nichts zu tun
+2026,12,15,CNYA,IE00BQT3WG13,70.0,PAC,automatisch - nichts zu tun
+2027,1,15,IWQU,IE00BP3QZ601,300.0,PAC,automatisch - nichts zu tun
+2027,1,15,EIMI,IE00BKM4GZ66,220.0,PAC,automatisch - nichts zu tun
+2027,1,15,GRID,IE000J80JTL1,390.0,manuell,Limit-Order 15:30-17:00 CET
+2027,1,15,TDIV,NL0011683594,130.0,PAC,automatisch - nichts zu tun
+2027,1,15,SEMI,IE000I8KRLL9,100.0,PAC,automatisch - nichts zu tun
+2027,1,15,CNYA,IE00BQT3WG13,70.0,PAC,automatisch - nichts zu tun
+2027,1,15,COPX,IE0003Z9E2Y3,150.0,manuell,Limit-Order 15:30-17:00 CET
+2027,2,15,IWQU,IE00BP3QZ601,300.0,PAC,automatisch - nichts zu tun
+2027,2,15,EIMI,IE00BKM4GZ66,220.0,PAC,automatisch - nichts zu tun
+2027,2,15,TDIV,NL0011683594,130.0,PAC,automatisch - nichts zu tun
+2027,2,15,SEMI,IE000I8KRLL9,100.0,PAC,automatisch - nichts zu tun
+2027,2,15,CNYA,IE00BQT3WG13,70.0,PAC,automatisch - nichts zu tun
+2027,3,15,IWQU,IE00BP3QZ601,300.0,PAC,automatisch - nichts zu tun
+2027,3,15,EIMI,IE00BKM4GZ66,220.0,PAC,automatisch - nichts zu tun
+2027,3,15,TDIV,NL0011683594,130.0,PAC,automatisch - nichts zu tun
+2027,3,15,SEMI,IE000I8KRLL9,100.0,PAC,automatisch - nichts zu tun
+2027,3,15,CNYA,IE00BQT3WG13,70.0,PAC,automatisch - nichts zu tun
+2027,4,15,IWQU,IE00BP3QZ601,300.0,PAC,automatisch - nichts zu tun
+2027,4,15,EIMI,IE00BKM4GZ66,220.0,PAC,automatisch - nichts zu tun
+2027,4,15,GRID,IE000J80JTL1,390.0,manuell,Limit-Order 15:30-17:00 CET
+2027,4,15,TDIV,NL0011683594,130.0,PAC,automatisch - nichts zu tun
+2027,4,15,SEMI,IE000I8KRLL9,100.0,PAC,automatisch - nichts zu tun
+2027,4,15,CNYA,IE00BQT3WG13,70.0,PAC,automatisch - nichts zu tun
+2027,4,15,COPX,IE0003Z9E2Y3,150.0,manuell,Limit-Order 15:30-17:00 CET
+2027,5,15,IWQU,IE00BP3QZ601,300.0,PAC,automatisch - nichts zu tun
+2027,5,15,EIMI,IE00BKM4GZ66,220.0,PAC,automatisch - nichts zu tun
+2027,5,15,TDIV,NL0011683594,130.0,PAC,automatisch - nichts zu tun
+2027,5,15,SEMI,IE000I8KRLL9,100.0,PAC,automatisch - nichts zu tun
+2027,5,15,CNYA,IE00BQT3WG13,70.0,PAC,automatisch - nichts zu tun
+2027,6,15,IWQU,IE00BP3QZ601,300.0,PAC,automatisch - nichts zu tun
+2027,6,15,EIMI,IE00BKM4GZ66,220.0,PAC,automatisch - nichts zu tun
+2027,6,15,TDIV,NL0011683594,130.0,PAC,automatisch - nichts zu tun
+2027,6,15,SEMI,IE000I8KRLL9,100.0,PAC,automatisch - nichts zu tun
+2027,6,15,CNYA,IE00BQT3WG13,70.0,PAC,automatisch - nichts zu tun
+2027,7,15,IWQU,IE00BP3QZ601,300.0,PAC,automatisch - nichts zu tun
+2027,7,15,EIMI,IE00BKM4GZ66,220.0,PAC,automatisch - nichts zu tun
+2027,7,15,GRID,IE000J80JTL1,390.0,manuell,Limit-Order 15:30-17:00 CET
+2027,7,15,TDIV,NL0011683594,130.0,PAC,automatisch - nichts zu tun
+2027,7,15,SEMI,IE000I8KRLL9,100.0,PAC,automatisch - nichts zu tun
+2027,7,15,CNYA,IE00BQT3WG13,70.0,PAC,automatisch - nichts zu tun
+2027,7,15,COPX,IE0003Z9E2Y3,150.0,manuell,Limit-Order 15:30-17:00 CET
+2027,8,15,IWQU,IE00BP3QZ601,300.0,PAC,automatisch - nichts zu tun
+2027,8,15,EIMI,IE00BKM4GZ66,220.0,PAC,automatisch - nichts zu tun
+2027,8,15,TDIV,NL0011683594,130.0,PAC,automatisch - nichts zu tun
+2027,8,15,SEMI,IE000I8KRLL9,100.0,PAC,automatisch - nichts zu tun
+2027,8,15,CNYA,IE00BQT3WG13,70.0,PAC,automatisch - nichts zu tun

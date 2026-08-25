@@ -1,0 +1,442 @@
+<title>ETF-Kaufroutine</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans+Condensed:wght@600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+
+<style>
+:root{
+  --ground:#EFF2F4; --surface:#FFFFFF; --surface-2:#F7F9FA;
+  --ink:#14202A; --muted:#5A6875; --line:#D8DFE5; --line-strong:#BDC8D1;
+  --auto:#0E7C86; --auto-bg:#E2F1F2; --auto-line:#9FCFD3;
+  --manual:#A8720C; --manual-bg:#F8EFDC; --manual-line:#E0C489;
+  --warn:#A33A2C; --warn-bg:#F9E9E6;
+  --sans:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --cond:"IBM Plex Sans Condensed","IBM Plex Sans",system-ui,sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,"SF Mono",Menlo,monospace;
+  --r:10px; --maxw:940px;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --ground:#10161C; --surface:#18212A; --surface-2:#1D2831;
+    --ink:#E6ECF1; --muted:#93A2AF; --line:#27333E; --line-strong:#3A4956;
+    --auto:#3FBAC4; --auto-bg:#123134; --auto-line:#1F5A5F;
+    --manual:#DFA748; --manual-bg:#33290F; --manual-line:#5E4A18;
+    --warn:#E5806E; --warn-bg:#3A211C;
+  }
+}
+:root[data-theme="dark"]{
+  --ground:#10161C; --surface:#18212A; --surface-2:#1D2831;
+  --ink:#E6ECF1; --muted:#93A2AF; --line:#27333E; --line-strong:#3A4956;
+  --auto:#3FBAC4; --auto-bg:#123134; --auto-line:#1F5A5F;
+  --manual:#DFA748; --manual-bg:#33290F; --manual-line:#5E4A18;
+  --warn:#E5806E; --warn-bg:#3A211C;
+}
+
+*{box-sizing:border-box}
+body{
+  margin:0; background:var(--ground); color:var(--ink);
+  font-family:var(--sans); font-size:16px; line-height:1.55;
+  -webkit-font-smoothing:antialiased;
+}
+.wrap{max-width:var(--maxw); margin:0 auto; padding:28px 20px 80px;
+  display:flex; flex-direction:column; gap:34px}
+h1,h2,h3{font-family:var(--cond); font-weight:700; margin:0; text-wrap:balance; line-height:1.15}
+h1{font-size:clamp(30px,6vw,46px); letter-spacing:-.015em}
+h2{font-size:clamp(20px,3.4vw,26px); letter-spacing:-.008em}
+h3{font-size:17px; font-weight:600}
+p{margin:0}
+.mono{font-family:var(--mono); font-variant-numeric:tabular-nums}
+.eyebrow{font-family:var(--cond); font-size:12px; font-weight:600;
+  letter-spacing:.13em; text-transform:uppercase; color:var(--muted)}
+
+/* ---------- header ---------- */
+header{display:flex; flex-direction:column; gap:12px; padding-bottom:4px}
+.sub{color:var(--muted); max-width:62ch; font-size:15px}
+.meta{display:flex; flex-wrap:wrap; gap:8px; margin-top:4px}
+.chip{font-family:var(--mono); font-size:12px; padding:4px 9px; border-radius:99px;
+  border:1px solid var(--line-strong); color:var(--muted); background:var(--surface)}
+
+/* ---------- tier cards ---------- */
+.tiers{display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:14px}
+.tier{background:var(--surface); border:1px solid var(--line); border-radius:var(--r);
+  padding:18px 18px 16px; display:flex; flex-direction:column; gap:10px; position:relative;
+  border-top:3px solid var(--line-strong)}
+.tier.auto{border-top-color:var(--auto)}
+.tier.manual{border-top-color:var(--manual)}
+.tier .amt{font-family:var(--mono); font-size:30px; font-weight:600; letter-spacing:-.02em}
+.tier.auto .amt{color:var(--auto)}
+.tier.manual .amt{color:var(--manual)}
+.tier .what{font-size:14px; color:var(--muted)}
+.badge{display:inline-flex; align-items:center; gap:6px; align-self:flex-start;
+  font-family:var(--cond); font-size:11.5px; font-weight:600; letter-spacing:.09em;
+  text-transform:uppercase; padding:4px 9px; border-radius:5px}
+.badge.auto{background:var(--auto-bg); color:var(--auto); border:1px solid var(--auto-line)}
+.badge.manual{background:var(--manual-bg); color:var(--manual); border:1px solid var(--manual-line)}
+
+/* ---------- generic section ---------- */
+section{display:flex; flex-direction:column; gap:14px}
+.card{background:var(--surface); border:1px solid var(--line); border-radius:var(--r); padding:18px}
+.note{font-size:14.5px; color:var(--muted); max-width:70ch}
+
+/* ---------- step 0 blockers ---------- */
+.blockers{display:flex; flex-direction:column; gap:10px; counter-reset:b}
+.blocker{background:var(--surface); border:1px solid var(--line); border-left:3px solid var(--warn);
+  border-radius:var(--r); padding:15px 16px; display:grid; grid-template-columns:auto 1fr;
+  gap:14px; align-items:start}
+.blocker::before{counter-increment:b; content:counter(b);
+  font-family:var(--mono); font-size:13px; font-weight:600; color:var(--warn);
+  background:var(--warn-bg); width:26px; height:26px; border-radius:5px;
+  display:grid; place-items:center}
+.blocker .bd{display:flex; flex-direction:column; gap:6px}
+.blocker .fix{font-size:14px; color:var(--muted)}
+.blocker .fix b{color:var(--ink); font-weight:600}
+
+/* ---------- variant switch ---------- */
+.switch{display:flex; gap:0; border:1px solid var(--line-strong); border-radius:8px;
+  overflow:hidden; align-self:flex-start; background:var(--surface)}
+.switch button{font-family:var(--cond); font-weight:600; font-size:13.5px; letter-spacing:.04em;
+  padding:9px 16px; border:0; background:transparent; color:var(--muted); cursor:pointer;
+  transition:background .14s,color .14s}
+.switch button+button{border-left:1px solid var(--line-strong)}
+.switch button[aria-pressed="true"]{background:var(--ink); color:var(--ground)}
+.switch button:focus-visible{outline:2px solid var(--auto); outline-offset:-2px}
+
+/* ---------- order table ---------- */
+.tablewrap{overflow-x:auto; border:1px solid var(--line); border-radius:var(--r); background:var(--surface)}
+table{border-collapse:collapse; width:100%; min-width:560px; font-size:14.5px}
+th{font-family:var(--cond); font-size:11.5px; font-weight:600; letter-spacing:.1em;
+  text-transform:uppercase; color:var(--muted); text-align:left;
+  padding:11px 14px; border-bottom:1px solid var(--line-strong); white-space:nowrap}
+td{padding:11px 14px; border-bottom:1px solid var(--line); vertical-align:top}
+tr:last-child td{border-bottom:0}
+td.num,th.num{text-align:right; font-family:var(--mono); font-variant-numeric:tabular-nums; white-space:nowrap}
+td.isin{font-family:var(--mono); font-size:13px; color:var(--muted); white-space:nowrap}
+tr.total td{border-top:1px solid var(--line-strong); font-weight:600; background:var(--surface-2)}
+.tag{font-family:var(--cond); font-size:11px; font-weight:600; letter-spacing:.07em;
+  text-transform:uppercase; padding:2px 7px; border-radius:4px; white-space:nowrap}
+.tag.auto{background:var(--auto-bg); color:var(--auto)}
+.tag.manual{background:var(--manual-bg); color:var(--manual)}
+
+/* ---------- procedure ---------- */
+.steps{display:flex; flex-direction:column; gap:2px}
+.step{display:grid; grid-template-columns:auto auto 1fr; gap:13px; align-items:start;
+  padding:13px 15px; background:var(--surface); border:1px solid var(--line);
+  border-radius:var(--r)}
+.step+.step{margin-top:8px}
+.step input[type=checkbox]{appearance:none; width:20px; height:20px; margin:1px 0 0;
+  border:1.5px solid var(--line-strong); border-radius:5px; cursor:pointer;
+  background:var(--surface); display:grid; place-items:center; flex:none}
+.step input[type=checkbox]:checked{background:var(--auto); border-color:var(--auto)}
+.step input[type=checkbox]:checked::after{content:"✓"; color:#fff; font-size:13px; line-height:1}
+.step input[type=checkbox]:focus-visible{outline:2px solid var(--auto); outline-offset:2px}
+.step .n{font-family:var(--mono); font-size:13px; font-weight:600; color:var(--muted);
+  padding-top:1px; min-width:18px}
+.step .txt{display:flex; flex-direction:column; gap:4px; font-size:15px}
+.step .hint{font-size:13.5px; color:var(--muted)}
+.step:has(input:checked) .txt{opacity:.5}
+.reset{align-self:flex-start; font-family:var(--cond); font-size:12.5px; font-weight:600;
+  letter-spacing:.06em; text-transform:uppercase; background:transparent; color:var(--muted);
+  border:1px solid var(--line-strong); border-radius:7px; padding:7px 13px; cursor:pointer}
+.reset:hover{color:var(--ink); border-color:var(--ink)}
+.reset:focus-visible{outline:2px solid var(--auto); outline-offset:2px}
+
+/* ---------- calendar ---------- */
+.cal{display:grid; grid-template-columns:repeat(auto-fit,minmax(104px,1fr)); gap:8px}
+.mo{background:var(--surface); border:1px solid var(--line); border-radius:8px;
+  padding:11px 12px; display:flex; flex-direction:column; gap:5px; border-left:3px solid var(--auto)}
+.mo.act{border-left-color:var(--manual); background:var(--manual-bg)}
+.mo .nm{font-family:var(--cond); font-weight:600; font-size:14px}
+.mo .dt{font-family:var(--mono); font-size:12px; color:var(--muted)}
+.mo.act .dt{color:var(--manual); font-weight:500}
+
+/* ---------- cost ---------- */
+.costs{display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:12px}
+.cost{background:var(--surface); border:1px solid var(--line); border-radius:var(--r);
+  padding:15px 16px; display:flex; flex-direction:column; gap:3px}
+.cost .v{font-family:var(--mono); font-size:23px; font-weight:600; letter-spacing:-.015em}
+.cost .k{font-size:13px; color:var(--muted)}
+
+/* ---------- donts ---------- */
+.donts{display:flex; flex-direction:column; gap:9px; margin:0; padding:0; list-style:none}
+.donts li{display:grid; grid-template-columns:auto 1fr; gap:11px; align-items:start;
+  font-size:15px; padding:12px 15px; background:var(--surface);
+  border:1px solid var(--line); border-radius:var(--r)}
+.donts li::before{content:"✕"; font-family:var(--mono); font-size:13px; color:var(--warn);
+  background:var(--warn-bg); width:24px; height:24px; border-radius:5px;
+  display:grid; place-items:center; font-weight:600}
+.donts b{font-weight:600}
+
+.why{border-left:2px solid var(--line-strong); padding:2px 0 2px 15px;
+  font-size:14.5px; color:var(--muted); max-width:70ch}
+.why b{color:var(--ink); font-weight:600}
+
+footer{border-top:1px solid var(--line); padding-top:20px; font-size:13.5px; color:var(--muted);
+  display:flex; flex-direction:column; gap:7px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important; animation:none!important}}
+</style>
+
+<div class="wrap">
+
+<header>
+  <span class="eyebrow">Directa SIM · Borsa Italiana ETFplus · 1.000 EUR im Monat</span>
+  <h1>ETF-Kaufroutine</h1>
+  <p class="sub">Fünf Positionen laufen von allein. Vier Mal im Jahr machst du zehn Minuten Handarbeit.
+     Sonst nichts. Diese Seite sagt dir am 15. genau, was zu tun ist.</p>
+  <div class="meta">
+    <span class="chip">7 Positionen</span>
+    <span class="chip">TER 0,336 %</span>
+    <span class="chip">Reibung 0,30 %</span>
+    <span class="chip">Ausführung am 15.</span>
+  </div>
+</header>
+
+<div class="tiers">
+  <div class="tier auto">
+    <span class="badge auto">Automatisch</span>
+    <span class="amt">820 €</span>
+    <span class="what">pro Monat, 5 ETFs im Directa-PAC. Einmal einrichten, dann nie wieder anfassen.
+      Deine einzige Aufgabe: am 13. muss das Geld auf dem Konto sein.</span>
+  </div>
+  <div class="tier manual">
+    <span class="badge manual">Du musst ran</span>
+    <span class="amt">180 €</span>
+    <span class="what">pro Monat per Dauerauftrag ansparen. Vier Mal im Jahr daraus zwei Limit-Orders
+      über zusammen 540 €. Termine: 15. Jan · Apr · Jul · Okt.</span>
+  </div>
+</div>
+
+<section>
+  <div>
+    <span class="eyebrow">Schritt 0</span>
+    <h2>Drei Dinge prüfen, bevor du irgendetwas einrichtest</h2>
+  </div>
+  <p class="note">Alle drei brauchen dich, nicht die Analyse — diese Daten waren nicht automatisiert
+     abrufbar. Punkt 1 entscheidet, welche der beiden Varianten unten für dich gilt.</p>
+
+  <div class="blockers">
+    <div class="blocker">
+      <div class="bd">
+        <h3>Sind GRID und COPX im Directa-PAC?</h3>
+        <p class="fix">First Trust und Global X stehen auf keiner abgerufenen Emittentenliste — aber die
+           PAC-Liste ist von 300+ auf 673–700+ gewachsen, State Street kam erst im Juni 2026 dazu.
+           Also offen, nicht ausgeschlossen.<br>
+           <b>Tu das:</b> Im PAC-Bereich nach <span class="mono">IE000J80JTL1</span> und
+           <span class="mono">IE0003Z9E2Y3</span> suchen. Gefunden → Variante A. Nicht gefunden → Variante B.</p>
+      </div>
+    </div>
+    <div class="blocker">
+      <div class="bd">
+        <h3>Deckt jede Rate einen ganzen Anteil?</h3>
+        <p class="fix">Directa hat keine Euro-Untergrenze beim PAC — die Rate muss nur den Preis eines
+           ganzen Anteils erreichen. Kritisch bei der kleinsten Position: <b>CNYA mit 70 €</b>.<br>
+           <b>Tu das:</b> Kurs prüfen. Liegt er über 70 € → CNYA auf 80 € anheben, SEMI auf 90 € senken.
+           Die Analyse verträgt das, beide bleiben im Toleranzband.</p>
+      </div>
+    </div>
+    <div class="blocker">
+      <div class="bd">
+        <h3>Provisionsprofil auf „variabile" stellen</h3>
+        <p class="fix">Das variable Profil (0,19 %, min 1,50 / max 18 €) schlägt die 5-€-Flat bei jeder
+           Order unter ~2.630 €. Deine Orders sind 150–390 €.<br>
+           <b>Effekt:</b> 12 statt 40 € Gebühren im Jahr. Die höchstverzinste Minute dieses Projekts.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div>
+    <span class="eyebrow">Einrichtung</span>
+    <h2>Die Sparplan-Zeilen</h2>
+  </div>
+  <div class="switch" role="group" aria-label="Variante wählen">
+    <button type="button" id="bA" aria-pressed="false">Variante A · alle im PAC</button>
+    <button type="button" id="bB" aria-pressed="true">Variante B · zwei manuell</button>
+  </div>
+
+  <div id="vA" hidden>
+    <p class="note" style="margin-bottom:14px">Alles automatisch, alles kostenlos. Sieben PAC-Zeilen
+       anlegen, Ausführungstag 15., monatlich — danach gibt es bis zum Jahres-Review nichts zu tun.</p>
+    <div class="tablewrap">
+      <table>
+        <thead><tr><th>ISIN</th><th>ETF</th><th>Kanal</th><th class="num">€ / Monat</th></tr></thead>
+        <tbody>
+          <tr><td class="isin">IE00BP3QZ601</td><td>iShares Edge MSCI World Quality Factor</td><td><span class="tag auto">PAC</span></td><td class="num">300</td></tr>
+          <tr><td class="isin">IE00BKM4GZ66</td><td>iShares Core MSCI EM IMI</td><td><span class="tag auto">PAC</span></td><td class="num">220</td></tr>
+          <tr><td class="isin">IE000J80JTL1</td><td>First Trust Nasdaq Clean Edge Smart Grid</td><td><span class="tag auto">PAC</span></td><td class="num">130</td></tr>
+          <tr><td class="isin">NL0011683594</td><td>VanEck Morningstar DM Dividend Leaders</td><td><span class="tag auto">PAC</span></td><td class="num">130</td></tr>
+          <tr><td class="isin">IE000I8KRLL9</td><td>iShares MSCI Global Semiconductors</td><td><span class="tag auto">PAC</span></td><td class="num">100</td></tr>
+          <tr><td class="isin">IE00BQT3WG13</td><td>iShares MSCI China A</td><td><span class="tag auto">PAC</span></td><td class="num">70</td></tr>
+          <tr><td class="isin">IE0003Z9E2Y3</td><td>Global X Copper Miners</td><td><span class="tag auto">PAC</span></td><td class="num">50</td></tr>
+          <tr class="total"><td></td><td>Summe · Gebühren 0 € · Cash-Drag 0 €</td><td></td><td class="num">1.000</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <div id="vB">
+    <p class="note" style="margin-bottom:14px">Zwei Tiers. Tier 1 läuft automatisch, Tier 2 sparst du
+       per Dauerauftrag an und kaufst vier Mal im Jahr.</p>
+    <div class="tablewrap">
+      <table>
+        <thead><tr><th>ISIN</th><th>ETF</th><th>Kanal</th><th class="num">€ / Monat</th><th class="num">€ / Order</th></tr></thead>
+        <tbody>
+          <tr><td class="isin">IE00BP3QZ601</td><td>iShares Edge MSCI World Quality Factor<br><span class="hint" style="font-size:13px;color:var(--muted)">Kern entwickelte Märkte</span></td><td><span class="tag auto">PAC</span></td><td class="num">300</td><td class="num">300</td></tr>
+          <tr><td class="isin">IE00BKM4GZ66</td><td>iShares Core MSCI EM IMI<br><span style="font-size:13px;color:var(--muted)">Kern Schwellenländer</span></td><td><span class="tag auto">PAC</span></td><td class="num">220</td><td class="num">220</td></tr>
+          <tr><td class="isin">NL0011683594</td><td>VanEck Morningstar DM Dividend Leaders<br><span style="font-size:13px;color:var(--muted)">Value-Gegenpol</span></td><td><span class="tag auto">PAC</span></td><td class="num">130</td><td class="num">130</td></tr>
+          <tr><td class="isin">IE000I8KRLL9</td><td>iShares MSCI Global Semiconductors<br><span style="font-size:13px;color:var(--muted)">Halbleiter breit</span></td><td><span class="tag auto">PAC</span></td><td class="num">100</td><td class="num">100</td></tr>
+          <tr><td class="isin">IE00BQT3WG13</td><td>iShares MSCI China A<br><span style="font-size:13px;color:var(--muted)">China onshore</span></td><td><span class="tag auto">PAC</span></td><td class="num">70</td><td class="num">70</td></tr>
+          <tr><td class="isin">IE000J80JTL1</td><td>First Trust Nasdaq Clean Edge Smart Grid<br><span style="font-size:13px;color:var(--muted)">quartalsweise · Gebühr 1,50 € · 0,39 %</span></td><td><span class="tag manual">manuell</span></td><td class="num">130</td><td class="num">390</td></tr>
+          <tr><td class="isin">IE0003Z9E2Y3</td><td>Global X Copper Miners<br><span style="font-size:13px;color:var(--muted)">quartalsweise · Gebühr 1,50 € · 1,00 %</span></td><td><span class="tag manual">manuell</span></td><td class="num">50</td><td class="num">150</td></tr>
+          <tr class="total"><td></td><td>Summe · 820 € automatisch, 180 € angespart</td><td></td><td class="num">1.000</td><td class="num">—</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="why" style="margin-top:14px"><b>Warum quartalsweise und nicht jährlich?</b> Jährlich wären
+       nur 3 € Gebühren statt 12 — aber dann liegen 180 €/Monat im Schnitt ein halbes Jahr unverzinst
+       herum. Dieser Cash-Drag kostet rund 62 € im Jahr. Quartalsweise optimiert die Gesamtkosten, nicht
+       die Gebühren. Zur mathematisch exakten Lösung fehlt <b>1 € im Jahr</b> — es dir einfacher zu
+       machen ist das wert.</p>
+  </div>
+</section>
+
+<section>
+  <div>
+    <span class="eyebrow">Vier Mal im Jahr · ~10 Minuten</span>
+    <h2>Die Quartals-Session</h2>
+  </div>
+  <p class="note">Am 15. Januar, April, Juli und Oktober — oder am nächsten Handelstag.
+     <b style="color:var(--ink)">Immer zwischen 15:30 und 17:00 CET.</b> Dann überlappen europäischer
+     und US-Handel, die Market Maker können sich absichern und die Spreads sind am engsten. Meide die
+     ersten 15 Minuten nach 09:00 und die letzten 15 vor 17:30.</p>
+  <p class="note">Beide Orders nacheinander: erst <span class="mono">IE000J80JTL1</span> über 390 €,
+     dann <span class="mono">IE0003Z9E2Y3</span> über 150 €.</p>
+
+  <div class="steps" id="steps">
+    <label class="step"><input type="checkbox" data-k="s1"><span class="n">1</span><span class="txt">
+      <span>ISIN eingeben und Handelsplatz prüfen</span>
+      <span class="hint">Muss <b>Borsa Italiana / ETFplus</b> in <b>EUR</b> sein.</span></span></label>
+    <label class="step"><input type="checkbox" data-k="s2"><span class="n">2</span><span class="txt">
+      <span>Spread checken</span>
+      <span class="hint">(Brief − Geld) ÷ Brief. Unter 0,30 % → kaufen. Über 0,50 % → 20 Minuten warten.
+        Bleibt er weit → auf morgen verschieben, nicht ins Weite kaufen.</span></span></label>
+    <label class="step"><input type="checkbox" data-k="s3"><span class="n">3</span><span class="txt">
+      <span>Limit setzen: Briefkurs + 0,15 %</span>
+      <span class="hint">Brief 42,00 € → Limit 42,06 €. <b>Immer Limit, nie Market.</b></span></span></label>
+    <label class="step"><input type="checkbox" data-k="s4"><span class="n">4</span><span class="txt">
+      <span>Stückzahl abrunden</span>
+      <span class="hint">390 ÷ 42,06 = 9,27 → <b>9 Stück</b>. Der Rest bleibt liegen und läuft ins
+        nächste Quartal.</span></span></label>
+    <label class="step"><input type="checkbox" data-k="s5"><span class="n">5</span><span class="txt">
+      <span>Ausführung abwarten, Journal eintragen</span>
+      <span class="hint">Nicht ausgeführt? Limit auf Brief + 0,30 % und erneut. Immer noch nicht →
+        nächster Tag. Niemals auf Market wechseln.</span></span></label>
+  </div>
+  <button class="reset" type="button" id="reset">Session zurücksetzen</button>
+</section>
+
+<section>
+  <div>
+    <span class="eyebrow">Jahresübersicht</span>
+    <h2>Wann was passiert</h2>
+  </div>
+  <div class="cal">
+    <div class="mo act"><span class="nm">Januar</span><span class="dt">PAC + 2 Orders + Review</span></div>
+    <div class="mo"><span class="nm">Februar</span><span class="dt">PAC 820 €</span></div>
+    <div class="mo"><span class="nm">März</span><span class="dt">PAC 820 €</span></div>
+    <div class="mo act"><span class="nm">April</span><span class="dt">PAC + 2 Orders</span></div>
+    <div class="mo"><span class="nm">Mai</span><span class="dt">PAC 820 €</span></div>
+    <div class="mo"><span class="nm">Juni</span><span class="dt">PAC 820 €</span></div>
+    <div class="mo act"><span class="nm">Juli</span><span class="dt">PAC + 2 Orders</span></div>
+    <div class="mo"><span class="nm">August</span><span class="dt">PAC 820 €</span></div>
+    <div class="mo"><span class="nm">September</span><span class="dt">PAC 820 €</span></div>
+    <div class="mo act"><span class="nm">Oktober</span><span class="dt">PAC + 2 Orders</span></div>
+    <div class="mo"><span class="nm">November</span><span class="dt">PAC 820 €</span></div>
+    <div class="mo"><span class="nm">Dezember</span><span class="dt">PAC 820 €</span></div>
+  </div>
+  <div class="card">
+    <h3 style="margin-bottom:8px">Der Januar-Review · ~30 Minuten</h3>
+    <p class="note"><b style="color:var(--ink)">Rebalancing nur über Zuflüsse, nie über Verkäufe.</b>
+      Weicht eine Position mehr als 5 Prozentpunkte (IWQU, EIMI) bzw. 3 Prozentpunkte (Satelliten) vom
+      Ziel ab, verschiebe für ein paar Monate die PAC-Raten. In Italien löst jeder Verkauf 26 %
+      Kapitalertragsteuer aus und ETF-Gewinne lassen sich nicht mit Verlusten verrechnen — ein
+      Rebalancing per Verkauf kostet echtes Geld für eine kosmetische Korrektur.<br><br>
+      Außerdem: TERs gegen die KIDs prüfen (besonders <b style="color:var(--ink)">COPX</b> — die Quellen
+      sagen 0,55 % <i>und</i> 0,90 %), prüfen ob GRID und COPX inzwischen PAC-fähig sind, und
+      Fondsvolumina auf Schließungsrisiko checken.</p>
+  </div>
+</section>
+
+<section>
+  <div>
+    <span class="eyebrow">Kosten</span>
+    <h2>Was das System frisst</h2>
+  </div>
+  <div class="costs">
+    <div class="cost"><span class="v">12 €</span><span class="k">Gebühren / Jahr<br>8 Orders à 1,50 €</span></div>
+    <div class="cost"><span class="v">24 €</span><span class="k">Cash-Drag / Jahr<br>Tier-2-Ansparung</span></div>
+    <div class="cost"><span class="v">0,30 %</span><span class="k">Reibung gesamt<br>von 12.000 € Einzahlung</span></div>
+    <div class="cost"><span class="v">0,336 %</span><span class="k">gewichteter TER<br>auf den Depotwert</span></div>
+    <div class="cost"><span class="v">0,20 %</span><span class="k">imposta di bollo<br>gesetzlich, brokerunabhängig</span></div>
+  </div>
+</section>
+
+<section>
+  <div>
+    <span class="eyebrow">Disziplin</span>
+    <h2>Was du nicht tun sollst</h2>
+  </div>
+  <ul class="donts">
+    <li><span><b>Nicht auf einen besseren Einstieg warten.</b> Der Sinn des Sparplans ist, dass die Frage nicht gestellt wird.</span></li>
+    <li><span><b>Nicht bei jedem Kurssturz nachjustieren.</b> COPX und CNYA tragen Drawdown-Risiken von 10 bzw. 9 von 10 — Einbrüche von 40 % sind dort erwartbares Verhalten, keine Fehlfunktion.</span></li>
+    <li><span><b>Keine Market-Orders.</b> Nie.</span></li>
+    <li><span><b>Nicht verkaufen, um zu rebalancieren.</b> 26 % Kapitalertragsteuer, keine Verlustverrechnung.</span></li>
+    <li><span><b>Tier 2 nicht streichen, weil es lästig ist.</b> GRID ist mit Bucket-Score 7,85 die höchstbewertete Position der Analyse. Wird dir die Handarbeit zu viel, wechsle auf <span class="mono">IE000O7Q2E56</span> (Xtrackers WIRE, PAC-fähig, 0,35 % TER) — mit dem Nachteil, dass WIRE erst seit April 2026 existiert und tech-lastiger ist.</span></li>
+  </ul>
+</section>
+
+<footer>
+  <span>Erzeugt aus <span class="mono">src/portfolio/execution_plan.py</span>. Alle Beträge stammen aus der Pipeline, nicht aus dem Fließtext.</span>
+  <span><b>Keine Anlageberatung.</b> Die Datenerhebung lief ohne direkten Zugriff auf Primärquellen — mittlere Feldkonfidenz 0,429. Prüfe jede Kennzahl gegen KID und Factsheet, bevor du Geld bewegst.</span>
+</footer>
+
+</div>
+
+<script>
+(function(){
+  var LS = "kaufroutine.v1";
+  function read(){ try { return JSON.parse(localStorage.getItem(LS)) || {}; } catch(e){ return {}; } }
+  function write(o){ try { localStorage.setItem(LS, JSON.stringify(o)); } catch(e){} }
+  var state = read();
+
+  // Variant toggle
+  var bA = document.getElementById("bA"), bB = document.getElementById("bB");
+  var vA = document.getElementById("vA"), vB = document.getElementById("vB");
+  function setVariant(v){
+    var isA = v === "A";
+    bA.setAttribute("aria-pressed", isA ? "true" : "false");
+    bB.setAttribute("aria-pressed", isA ? "false" : "true");
+    vA.hidden = !isA; vB.hidden = isA;
+    state.variant = v; write(state);
+  }
+  bA.addEventListener("click", function(){ setVariant("A"); });
+  bB.addEventListener("click", function(){ setVariant("B"); });
+  setVariant(state.variant === "A" ? "A" : "B");
+
+  // Persistent session checklist
+  var boxes = document.querySelectorAll("#steps input[type=checkbox]");
+  Array.prototype.forEach.call(boxes, function(b){
+    var k = b.getAttribute("data-k");
+    b.checked = !!(state.steps && state.steps[k]);
+    b.addEventListener("change", function(){
+      state.steps = state.steps || {};
+      state.steps[k] = b.checked;
+      write(state);
+    });
+  });
+  document.getElementById("reset").addEventListener("click", function(){
+    state.steps = {}; write(state);
+    Array.prototype.forEach.call(boxes, function(b){ b.checked = false; });
+  });
+})();
+</script>

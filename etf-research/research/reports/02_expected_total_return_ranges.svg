@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="332" viewBox="0 0 880 332" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif">
+<rect width="880" height="332" fill="#ffffff"/>
+<text x="20" y="30" font-size="16" font-weight="600" fill="#1c2126">Erwartete Gesamtrendite - Bandbreite, nicht Punktschaetzung</text>
+<text x="20" y="50" font-size="11" fill="#5b6673">Balkenlaenge = Unsicherheit. Ein langer Balken heisst: wir wissen es nicht genau, und sagen das.</text>
+<line x1="250" y1="92" x2="810" y2="92" stroke="#dfe4e9" stroke-width="1"/>
+<text x="240" y="85" font-size="11.5" text-anchor="end" fill="#1c2126">6. Electrification / Grid Infrastructure</text>
+<rect x="250" y="73" width="367.2" height="15" rx="2" fill="#2f6f9f"/>
+<text x="624.2" y="85" font-size="11" fill="#5b6673">5.5% bis 14.0% p.a.</text>
+<line x1="250" y1="118" x2="810" y2="118" stroke="#dfe4e9" stroke-width="1"/>
+<text x="240" y="111" font-size="11.5" text-anchor="end" fill="#1c2126">2. Emerging Markets broad</text>
+<rect x="250" y="99" width="267.8" height="15" rx="2" fill="#4f9d69"/>
+<text x="524.8" y="111" font-size="11" fill="#5b6673">8.5% bis 14.7% p.a.</text>
+<line x1="250" y1="144" x2="810" y2="144" stroke="#dfe4e9" stroke-width="1"/>
+<text x="240" y="137" font-size="11.5" text-anchor="end" fill="#1c2126">3. China / Asia Industrial Growth</text>
+<rect x="250" y="125" width="432.0" height="15" rx="2" fill="#c07f3c"/>
+<text x="689.0" y="137" font-size="11" fill="#5b6673">5.0% bis 15.0% p.a.</text>
+<line x1="250" y1="170" x2="810" y2="170" stroke="#dfe4e9" stroke-width="1"/>
+<text x="240" y="163" font-size="11.5" text-anchor="end" fill="#1c2126">1. Global / Developed Quality Growth</text>
+<rect x="250" y="151" width="233.3" height="15" rx="2" fill="#9c5a8f"/>
+<text x="490.3" y="163" font-size="11" fill="#5b6673">3.9% bis 9.3% p.a.</text>
+<line x1="250" y1="196" x2="810" y2="196" stroke="#dfe4e9" stroke-width="1"/>
+<text x="240" y="189" font-size="11.5" text-anchor="end" fill="#1c2126">7. Critical Materials / Copper / Rare Earths / Magnets</text>
+<rect x="250" y="177" width="540.0" height="15" rx="2" fill="#7a7f8a"/>
+<text x="797.0" y="189" font-size="11" fill="#5b6673">0.5% bis 13.0% p.a.</text>
+<line x1="250" y1="222" x2="810" y2="222" stroke="#dfe4e9" stroke-width="1"/>
+<text x="240" y="215" font-size="11.5" text-anchor="end" fill="#1c2126">4. Semiconductors / Semiconductor Equipment</text>
+<rect x="250" y="203" width="492.5" height="15" rx="2" fill="#b5544a"/>
+<text x="749.5" y="215" font-size="11" fill="#5b6673">2.6% bis 14.0% p.a.</text>
+<line x1="250" y1="248" x2="810" y2="248" stroke="#dfe4e9" stroke-width="1"/>
+<text x="240" y="241" font-size="11.5" text-anchor="end" fill="#1c2126">8. Dividend / Value as counterweight</text>
+<rect x="250" y="229" width="259.2" height="15" rx="2" fill="#4a8f8f"/>
+<text x="516.2" y="241" font-size="11" fill="#5b6673">4.5% bis 10.5% p.a.</text>
+<line x1="250" y1="274" x2="810" y2="274" stroke="#dfe4e9" stroke-width="1"/>
+<text x="240" y="267" font-size="11.5" text-anchor="end" fill="#1c2126">5. Robotics / Industrial Automation</text>
+<rect x="250" y="255" width="337.0" height="15" rx="2" fill="#8a7a3c"/>
+<text x="594.0" y="267" font-size="11" fill="#5b6673">4.0% bis 11.8% p.a.</text>
+<line x1="250" y1="300" x2="810" y2="300" stroke="#dfe4e9" stroke-width="1"/>
+<text x="240" y="293" font-size="11.5" text-anchor="end" fill="#1c2126">9. Real Estate / Infrastructure as diversifier</text>
+<rect x="250" y="281" width="302.4" height="15" rx="2" fill="#6a6fb0"/>
+<text x="559.4" y="293" font-size="11" fill="#5b6673">3.0% bis 10.0% p.a.</text>
+</svg>

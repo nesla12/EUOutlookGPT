@@ -1,0 +1,215 @@
+{
+  "_comment": "MODEL INPUT, NOT MEASURED DATA. Because complete holdings files could not be downloaded (see sources.json), pairwise overlap cannot be computed name-by-name for most pairs. Instead each candidate ETF is mapped onto a shared set of economic exposure factors, and overlap is the cosine similarity of those vectors. This is a transparent approximation: it captures 'these two funds own the same kind of thing', not 'these two funds own the same shares'. Where real top-holdings data exists, src/overlap also computes a measured name overlap and reports both side by side.",
+  "dimensions": [
+    "us_megacap_tech",
+    "dm_quality_ex_megacap",
+    "europe_value_financials",
+    "japan_industrial",
+    "em_asia_tech_hardware",
+    "china_onshore_industrial",
+    "em_value_commodity_soe",
+    "semis_pure",
+    "robotics_automation",
+    "grid_electrical_equipment",
+    "mining_copper_diversified",
+    "mining_re_lithium",
+    "regulated_utilities",
+    "options_overlay",
+    "listed_real_estate_eu",
+    "listed_real_estate_global"
+  ],
+  "vectors": {
+    "SWDA": {
+      "us_megacap_tech": 0.3,
+      "dm_quality_ex_megacap": 0.52,
+      "europe_value_financials": 0.1,
+      "japan_industrial": 0.05,
+      "semis_pure": 0.03
+    },
+    "VWCE": {
+      "us_megacap_tech": 0.26,
+      "dm_quality_ex_megacap": 0.46,
+      "europe_value_financials": 0.09,
+      "japan_industrial": 0.05,
+      "em_asia_tech_hardware": 0.07,
+      "em_value_commodity_soe": 0.04,
+      "semis_pure": 0.03
+    },
+    "SPYI": {
+      "us_megacap_tech": 0.25,
+      "dm_quality_ex_megacap": 0.47,
+      "europe_value_financials": 0.09,
+      "japan_industrial": 0.05,
+      "em_asia_tech_hardware": 0.07,
+      "em_value_commodity_soe": 0.04,
+      "semis_pure": 0.03
+    },
+    "IWQU": {
+      "us_megacap_tech": 0.28,
+      "dm_quality_ex_megacap": 0.58,
+      "europe_value_financials": 0.05,
+      "japan_industrial": 0.06,
+      "semis_pure": 0.03
+    },
+    "XDEQ": {
+      "us_megacap_tech": 0.28,
+      "dm_quality_ex_megacap": 0.58,
+      "europe_value_financials": 0.05,
+      "japan_industrial": 0.06,
+      "semis_pure": 0.03
+    },
+    "EIMI": {
+      "em_asia_tech_hardware": 0.4,
+      "china_onshore_industrial": 0.14,
+      "em_value_commodity_soe": 0.34,
+      "semis_pure": 0.12
+    },
+    "EXCS": {
+      "em_asia_tech_hardware": 0.55,
+      "em_value_commodity_soe": 0.28,
+      "semis_pure": 0.17
+    },
+    "SEDY": {
+      "em_value_commodity_soe": 0.72,
+      "em_asia_tech_hardware": 0.08,
+      "china_onshore_industrial": 0.06,
+      "mining_copper_diversified": 0.09,
+      "regulated_utilities": 0.05
+    },
+    "FEMD": {
+      "em_asia_tech_hardware": 0.42,
+      "em_value_commodity_soe": 0.38,
+      "china_onshore_industrial": 0.1,
+      "semis_pure": 0.1
+    },
+    "CNYA": {
+      "china_onshore_industrial": 0.78,
+      "em_value_commodity_soe": 0.16,
+      "semis_pure": 0.06
+    },
+    "SEMI": {
+      "semis_pure": 0.8,
+      "us_megacap_tech": 0.12,
+      "em_asia_tech_hardware": 0.08
+    },
+    "SMH_UCITS": {
+      "semis_pure": 0.72,
+      "us_megacap_tech": 0.22,
+      "em_asia_tech_hardware": 0.06
+    },
+    "RBOT": {
+      "us_megacap_tech": 0.4,
+      "semis_pure": 0.18,
+      "robotics_automation": 0.22,
+      "japan_industrial": 0.12,
+      "dm_quality_ex_megacap": 0.08
+    },
+    "ROBG": {
+      "robotics_automation": 0.46,
+      "japan_industrial": 0.26,
+      "dm_quality_ex_megacap": 0.14,
+      "semis_pure": 0.09,
+      "us_megacap_tech": 0.05
+    },
+    "GRID": {
+      "grid_electrical_equipment": 0.68,
+      "regulated_utilities": 0.16,
+      "dm_quality_ex_megacap": 0.1,
+      "europe_value_financials": 0.06
+    },
+    "WIRE": {
+      "grid_electrical_equipment": 0.5,
+      "us_megacap_tech": 0.14,
+      "semis_pure": 0.14,
+      "regulated_utilities": 0.1,
+      "dm_quality_ex_megacap": 0.12
+    },
+    "PIKA": {
+      "grid_electrical_equipment": 0.58,
+      "regulated_utilities": 0.24,
+      "dm_quality_ex_megacap": 0.18
+    },
+    "COPX": {
+      "mining_copper_diversified": 0.92,
+      "mining_re_lithium": 0.08
+    },
+    "GDIG": {
+      "mining_copper_diversified": 0.78,
+      "mining_re_lithium": 0.1,
+      "em_value_commodity_soe": 0.12
+    },
+    "REMX": {
+      "mining_re_lithium": 0.8,
+      "mining_copper_diversified": 0.14,
+      "china_onshore_industrial": 0.06
+    },
+    "IDVY": {
+      "europe_value_financials": 0.72,
+      "regulated_utilities": 0.2,
+      "dm_quality_ex_megacap": 0.08
+    },
+    "TDIV": {
+      "europe_value_financials": 0.44,
+      "dm_quality_ex_megacap": 0.34,
+      "regulated_utilities": 0.12,
+      "mining_copper_diversified": 0.1
+    },
+    "FGQI": {
+      "dm_quality_ex_megacap": 0.6,
+      "europe_value_financials": 0.2,
+      "us_megacap_tech": 0.1,
+      "regulated_utilities": 0.1
+    },
+    "WTEQ": {
+      "dm_quality_ex_megacap": 0.62,
+      "us_megacap_tech": 0.2,
+      "europe_value_financials": 0.12,
+      "japan_industrial": 0.06
+    },
+    "IPRP": {
+      "listed_real_estate_eu": 1.0
+    },
+    "SPYJ": {
+      "listed_real_estate_global": 1.0
+    },
+    "JEQP": {
+      "us_megacap_tech": 0.62,
+      "dm_quality_ex_megacap": 0.1,
+      "semis_pure": 0.1,
+      "options_overlay": 0.18
+    },
+    "SPY2": {
+      "listed_real_estate_global": 1.0
+    }
+  },
+  "confidence_by_etf": {
+    "SWDA": "medium",
+    "VWCE": "low",
+    "SPYI": "low",
+    "IWQU": "low",
+    "XDEQ": "low",
+    "EIMI": "medium",
+    "EXCS": "low",
+    "SEDY": "medium",
+    "FEMD": "low",
+    "CNYA": "medium",
+    "SEMI": "medium",
+    "SMH_UCITS": "medium",
+    "RBOT": "high",
+    "ROBG": "high",
+    "GRID": "high",
+    "WIRE": "medium",
+    "PIKA": "low",
+    "COPX": "medium",
+    "GDIG": "medium",
+    "REMX": "medium",
+    "IDVY": "medium",
+    "TDIV": "medium",
+    "FGQI": "low",
+    "WTEQ": "low",
+    "IPRP": "high",
+    "SPYJ": "high",
+    "JEQP": "medium",
+    "SPY2": "high"
+  }
+}
