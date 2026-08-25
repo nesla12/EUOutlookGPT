@@ -14,7 +14,7 @@ Was das konkret heißt:
 
 - Jeder Datenpunkt in `research/raw/` stammt aus **Suchmaschinen-Synthesen** der genannten Seiten, nicht aus dem Primärdokument selbst.
 - Die maximale Konfidenz ist deshalb `medium`, nie `high` — außer bei Werten, die direkt und eindeutig aus einer Emittenten-Angabe zitiert wurden.
-- Über alle 37 ETFs liegt die mittlere Feld-Konfidenz bei **0.429**. Das ist kein guter Wert, und er wird hier ausgewiesen statt kaschiert.
+- Über alle 38 ETFs liegt die mittlere Feld-Konfidenz bei **0.429**. Das ist kein guter Wert, und er wird hier ausgewiesen statt kaschiert.
 - **121 Pflichtfelder fehlen** und **3 Quellenkonflikte** blieben ungelöst. Beides steht vollständig in [`outputs/data_gaps.md`](data_gaps.md).
 - `src/fetch/fetch_etf_data.py` ist der reproduzierbare Weg, das zu beheben: robots.txt-konform, gedrosselt, cachend, ohne Umgehung von Login-Walls oder Captchas. In einer Umgebung mit Netzzugang ersetzt er die Handkuratierung.
 

@@ -4,7 +4,7 @@
     "channel": "WebSearch result synthesis (search-engine summarisation of the listed pages)",
     "limitation": "Direct HTTP access to issuer / justETF / Morningstar pages was blocked by the execution environment's network egress policy. No factsheet PDF, no issuer API and no index-provider file could be downloaded or parsed. Every value in research/raw/ therefore has a maximum confidence of 'medium' and must be re-verified against the primary document before any real capital is committed. src/fetch/ contains the fetcher that does exactly that when run in an environment with network access."
   },
-  "n_etfs": 37,
+  "n_etfs": 38,
   "etfs": [
     {
       "id": "SWDA",
@@ -4690,11 +4690,12 @@
           "confidence": "medium"
         },
         "aum_eur_m": {
-          "value": null,
-          "source": null,
+          "value": 9375,
+          "source": "S1",
           "retrieval_date": "2026-08-25",
-          "data_date": null,
-          "confidence": "missing"
+          "data_date": "2026-08",
+          "confidence": "medium",
+          "note": "Luecke geschlossen. Groesster Dividenden-ETF im Universum - Schliessungsrisiko praktisch null."
         },
         "dist_policy": {
           "value": "Dist_quarterly",
@@ -4774,6 +4775,13 @@
           "confidence": "medium",
           "note": "Forward yield. High enough to warrant a payout-sustainability check that this project could not perform."
         },
+        "metrics.underlying_note": {
+          "value": "Ausschuettend. Die 5,87% Forward-Rendite ist der Cash, den die Unternehmen tatsaechlich ausschuetten - bei einem Acc-Fonds waere derselbe Cash intern reinvestiert worden.",
+          "source": null,
+          "retrieval_date": null,
+          "data_date": null,
+          "confidence": "low"
+        },
         "concentration.top10_pct": {
           "value": 34.69,
           "source": "S5",
@@ -4783,10 +4791,6 @@
         }
       },
       "gaps": [
-        {
-          "field": "aum_eur_m",
-          "note": null
-        },
         {
           "field": "country_weights",
           "note": null
@@ -4798,7 +4802,7 @@
       ],
       "conflicts": [],
       "ter": 0.38,
-      "aum_eur_m": null,
+      "aum_eur_m": 9375,
       "aum_usd_m": null,
       "dist_policy": "Dist_quarterly",
       "replication": "physical_full",
@@ -4829,15 +4833,16 @@
         ]
       ],
       "metrics": {
-        "div_yield": 5.87
+        "div_yield": 5.87,
+        "underlying_note": "Ausschuettend. Die 5,87% Forward-Rendite ist der Cash, den die Unternehmen tatsaechlich ausschuetten - bei einem Acc-Fonds waere derselbe Cash intern reinvestiert worden."
       },
       "concentration": {
         "top10_pct": 34.69
       },
-      "dq_mean_confidence": 0.487,
-      "dq_core_completeness": 0.833,
+      "dq_mean_confidence": 0.531,
+      "dq_core_completeness": 1.0,
       "dq_lookthrough_completeness": 0.333,
-      "dq_gap_count": 3
+      "dq_gap_count": 2
     },
     {
       "id": "WTEQ",
@@ -5659,6 +5664,134 @@
       "dq_core_completeness": 0.667,
       "dq_lookthrough_completeness": 0.0,
       "dq_gap_count": 6
+    },
+    {
+      "id": "TDVE",
+      "bucket": "income_realassets",
+      "bucket_label": "Dividend / Value counterweight and Real Estate / Infrastructure diversifier",
+      "sub_bucket": "dividend_value",
+      "name": "VanEck Morningstar Developed Markets ex-US Dividend Leaders UCITS ETF A (Acc)",
+      "isin": "IE000QYDXKV5",
+      "ticker": "TDVE / A427UZ",
+      "provider": "VanEck",
+      "index": "Morningstar Developed Markets ex-US Large Cap Dividend Leaders Screened Select",
+      "ucits": true,
+      "domicile": "IE",
+      "trade_ccy": [
+        "EUR",
+        "USD"
+      ],
+      "exchanges": [
+        "Xetra",
+        "Borsa Italiana"
+      ],
+      "role": "dividend_value_watchlist",
+      "methodology": null,
+      "note": "Waere die ideale Loesung fuer 'hohe Cash-Deckung UND thesaurierend': gleiche Dividend-Leaders-Methodik wie TDIV, aber Acc, und ex-USA. Disqualifiziert sich derzeit selbst durch 14 Mio EUR Fondsvolumen und ein Auflagedatum vom 17.04.2026. In 12 Monaten erneut pruefen.",
+      "segment_note": null,
+      "availability_flag": null,
+      "provenance": {
+        "ter": {
+          "value": 0.38,
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "medium"
+        },
+        "aum_eur_m": {
+          "value": 14,
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "low",
+          "note": "Quellen nennen 13,7-18,3 Mio EUR. DISQUALIFIZIEREND KLEIN fuer eine Kernposition."
+        },
+        "dist_policy": {
+          "value": "Acc",
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "high"
+        },
+        "replication": {
+          "value": "physical",
+          "source": "S3",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-08",
+          "confidence": "low"
+        },
+        "n_holdings": {
+          "value": null,
+          "source": null,
+          "retrieval_date": "2026-08-25",
+          "data_date": null,
+          "confidence": "missing"
+        },
+        "inception": {
+          "value": "2026-04-17",
+          "source": "S1",
+          "retrieval_date": "2026-08-25",
+          "data_date": "2026-04-17",
+          "confidence": "medium"
+        },
+        "country_weights": {
+          "value": null,
+          "source": null,
+          "retrieval_date": "2026-08-25",
+          "data_date": null,
+          "confidence": "missing",
+          "note": "ex-USA per Indexdefinition - wuerde die USA-Konzentration des Portfolios zusaetzlich senken."
+        },
+        "sector_weights": {
+          "value": null,
+          "source": null,
+          "retrieval_date": "2026-08-25",
+          "data_date": null,
+          "confidence": "missing"
+        },
+        "top_holdings": {
+          "value": null,
+          "source": null,
+          "retrieval_date": "2026-08-25",
+          "data_date": null,
+          "confidence": "missing"
+        }
+      },
+      "gaps": [
+        {
+          "field": "n_holdings",
+          "note": null
+        },
+        {
+          "field": "country_weights",
+          "note": "ex-USA per Indexdefinition - wuerde die USA-Konzentration des Portfolios zusaetzlich senken."
+        },
+        {
+          "field": "sector_weights",
+          "note": null
+        },
+        {
+          "field": "top_holdings",
+          "note": null
+        }
+      ],
+      "conflicts": [],
+      "ter": 0.38,
+      "aum_eur_m": 14,
+      "aum_usd_m": null,
+      "dist_policy": "Acc",
+      "replication": "physical",
+      "n_holdings": null,
+      "inception": "2026-04-17",
+      "country_weights": null,
+      "sector_weights": null,
+      "top_holdings": null,
+      "metrics": {},
+      "concentration": {},
+      "dq_mean_confidence": 0.336,
+      "dq_core_completeness": 1.0,
+      "dq_lookthrough_completeness": 0.0,
+      "dq_gap_count": 4
     }
   ]
 }

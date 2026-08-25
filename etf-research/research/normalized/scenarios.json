@@ -16,6 +16,113 @@
     "weighted_ter_pct": 0.3387,
     "ter_coverage_pct": 100.0,
     "internal_exposure_overlap": 0.1077,
+    "underlying_cash_yield": {
+      "portfolio_cash_yield_pct": [
+        2.01,
+        2.8
+      ],
+      "coverage_pct": 100.0,
+      "by_position": [
+        {
+          "etf": "TDIV",
+          "weight_pct": 12,
+          "underlying_yield_pct": [
+            4.0,
+            5.5
+          ],
+          "contribution_pp": [
+            0.48,
+            0.66
+          ]
+        },
+        {
+          "etf": "EIMI",
+          "weight_pct": 20,
+          "underlying_yield_pct": [
+            2.5,
+            3.2
+          ],
+          "contribution_pp": [
+            0.5,
+            0.64
+          ]
+        },
+        {
+          "etf": "IWQU",
+          "weight_pct": 30,
+          "underlying_yield_pct": [
+            1.4,
+            1.8
+          ],
+          "contribution_pp": [
+            0.42,
+            0.54
+          ]
+        },
+        {
+          "etf": "GRID",
+          "weight_pct": 12,
+          "underlying_yield_pct": [
+            1.5,
+            2.5
+          ],
+          "contribution_pp": [
+            0.18,
+            0.3
+          ]
+        },
+        {
+          "etf": "COPX",
+          "weight_pct": 5,
+          "underlying_yield_pct": [
+            2.5,
+            4.0
+          ],
+          "contribution_pp": [
+            0.125,
+            0.2
+          ]
+        },
+        {
+          "etf": "CNYA",
+          "weight_pct": 6,
+          "underlying_yield_pct": [
+            2.0,
+            3.0
+          ],
+          "contribution_pp": [
+            0.12,
+            0.18
+          ]
+        },
+        {
+          "etf": "IPRP",
+          "weight_pct": 5,
+          "underlying_yield_pct": [
+            2.5,
+            3.5
+          ],
+          "contribution_pp": [
+            0.125,
+            0.175
+          ]
+        },
+        {
+          "etf": "SEMI",
+          "weight_pct": 10,
+          "underlying_yield_pct": [
+            0.6,
+            1.0
+          ],
+          "contribution_pp": [
+            0.06,
+            0.1
+          ]
+        }
+      ],
+      "basis": "Modelliert aus ETR_INPUTS je Bucket. Keine gemessenen Fonds-Bruttoertraege."
+    },
+    "distributing_weight_pct": 17,
     "lookthrough": {
       "portfolio_weight_total": 100,
       "coverage": {
@@ -343,6 +450,101 @@
     "weighted_ter_pct": 0.3996,
     "ter_coverage_pct": 100.0,
     "internal_exposure_overlap": 0.0826,
+    "underlying_cash_yield": {
+      "portfolio_cash_yield_pct": [
+        1.61,
+        2.34
+      ],
+      "coverage_pct": 100.0,
+      "by_position": [
+        {
+          "etf": "EIMI",
+          "weight_pct": 16,
+          "underlying_yield_pct": [
+            2.5,
+            3.2
+          ],
+          "contribution_pp": [
+            0.4,
+            0.512
+          ]
+        },
+        {
+          "etf": "IWQU",
+          "weight_pct": 26,
+          "underlying_yield_pct": [
+            1.4,
+            1.8
+          ],
+          "contribution_pp": [
+            0.364,
+            0.468
+          ]
+        },
+        {
+          "etf": "GRID",
+          "weight_pct": 16,
+          "underlying_yield_pct": [
+            1.5,
+            2.5
+          ],
+          "contribution_pp": [
+            0.24,
+            0.4
+          ]
+        },
+        {
+          "etf": "CNYA",
+          "weight_pct": 12,
+          "underlying_yield_pct": [
+            2.0,
+            3.0
+          ],
+          "contribution_pp": [
+            0.24,
+            0.36
+          ]
+        },
+        {
+          "etf": "COPX",
+          "weight_pct": 8,
+          "underlying_yield_pct": [
+            2.5,
+            4.0
+          ],
+          "contribution_pp": [
+            0.2,
+            0.32
+          ]
+        },
+        {
+          "etf": "ROBG",
+          "weight_pct": 8,
+          "underlying_yield_pct": [
+            1.0,
+            1.8
+          ],
+          "contribution_pp": [
+            0.08,
+            0.144
+          ]
+        },
+        {
+          "etf": "SEMI",
+          "weight_pct": 14,
+          "underlying_yield_pct": [
+            0.6,
+            1.0
+          ],
+          "contribution_pp": [
+            0.084,
+            0.14
+          ]
+        }
+      ],
+      "basis": "Modelliert aus ETR_INPUTS je Bucket. Keine gemessenen Fonds-Bruttoertraege."
+    },
+    "distributing_weight_pct": 0,
     "lookthrough": {
       "portfolio_weight_total": 100,
       "coverage": {
@@ -670,6 +872,113 @@
     "weighted_ter_pct": 0.3584,
     "ter_coverage_pct": 100.0,
     "internal_exposure_overlap": 0.1215,
+    "underlying_cash_yield": {
+      "portfolio_cash_yield_pct": [
+        2.81,
+        3.94
+      ],
+      "coverage_pct": 100.0,
+      "by_position": [
+        {
+          "etf": "TDIV",
+          "weight_pct": 16,
+          "underlying_yield_pct": [
+            4.0,
+            5.5
+          ],
+          "contribution_pp": [
+            0.64,
+            0.88
+          ]
+        },
+        {
+          "etf": "IDVY",
+          "weight_pct": 14,
+          "underlying_yield_pct": [
+            4.0,
+            5.5
+          ],
+          "contribution_pp": [
+            0.56,
+            0.77
+          ]
+        },
+        {
+          "etf": "EIMI",
+          "weight_pct": 22,
+          "underlying_yield_pct": [
+            2.5,
+            3.2
+          ],
+          "contribution_pp": [
+            0.55,
+            0.704
+          ]
+        },
+        {
+          "etf": "IPRP",
+          "weight_pct": 12,
+          "underlying_yield_pct": [
+            2.5,
+            3.5
+          ],
+          "contribution_pp": [
+            0.3,
+            0.42
+          ]
+        },
+        {
+          "etf": "GDIG",
+          "weight_pct": 10,
+          "underlying_yield_pct": [
+            2.5,
+            4.0
+          ],
+          "contribution_pp": [
+            0.25,
+            0.4
+          ]
+        },
+        {
+          "etf": "COPX",
+          "weight_pct": 8,
+          "underlying_yield_pct": [
+            2.5,
+            4.0
+          ],
+          "contribution_pp": [
+            0.2,
+            0.32
+          ]
+        },
+        {
+          "etf": "CNYA",
+          "weight_pct": 10,
+          "underlying_yield_pct": [
+            2.0,
+            3.0
+          ],
+          "contribution_pp": [
+            0.2,
+            0.3
+          ]
+        },
+        {
+          "etf": "IWQU",
+          "weight_pct": 8,
+          "underlying_yield_pct": [
+            1.4,
+            1.8
+          ],
+          "contribution_pp": [
+            0.112,
+            0.144
+          ]
+        }
+      ],
+      "basis": "Modelliert aus ETR_INPUTS je Bucket. Keine gemessenen Fonds-Bruttoertraege."
+    },
+    "distributing_weight_pct": 42,
     "lookthrough": {
       "portfolio_weight_total": 100,
       "coverage": {
@@ -967,6 +1276,101 @@
     "weighted_ter_pct": 0.2986,
     "ter_coverage_pct": 93.0,
     "internal_exposure_overlap": 0.1092,
+    "underlying_cash_yield": {
+      "portfolio_cash_yield_pct": [
+        1.61,
+        2.26
+      ],
+      "coverage_pct": 100.0,
+      "by_position": [
+        {
+          "etf": "SPYI",
+          "weight_pct": 45,
+          "underlying_yield_pct": [
+            1.4,
+            1.8
+          ],
+          "contribution_pp": [
+            0.63,
+            0.81
+          ]
+        },
+        {
+          "etf": "EIMI",
+          "weight_pct": 15,
+          "underlying_yield_pct": [
+            2.5,
+            3.2
+          ],
+          "contribution_pp": [
+            0.375,
+            0.48
+          ]
+        },
+        {
+          "etf": "GRID",
+          "weight_pct": 12,
+          "underlying_yield_pct": [
+            1.5,
+            2.5
+          ],
+          "contribution_pp": [
+            0.18,
+            0.3
+          ]
+        },
+        {
+          "etf": "SPY2",
+          "weight_pct": 7,
+          "underlying_yield_pct": [
+            2.5,
+            3.5
+          ],
+          "contribution_pp": [
+            0.175,
+            0.245
+          ]
+        },
+        {
+          "etf": "COPX",
+          "weight_pct": 5,
+          "underlying_yield_pct": [
+            2.5,
+            4.0
+          ],
+          "contribution_pp": [
+            0.125,
+            0.2
+          ]
+        },
+        {
+          "etf": "ROBG",
+          "weight_pct": 8,
+          "underlying_yield_pct": [
+            1.0,
+            1.8
+          ],
+          "contribution_pp": [
+            0.08,
+            0.144
+          ]
+        },
+        {
+          "etf": "SMH_UCITS",
+          "weight_pct": 8,
+          "underlying_yield_pct": [
+            0.6,
+            1.0
+          ],
+          "contribution_pp": [
+            0.048,
+            0.08
+          ]
+        }
+      ],
+      "basis": "Modelliert aus ETR_INPUTS je Bucket. Keine gemessenen Fonds-Bruttoertraege."
+    },
+    "distributing_weight_pct": 0,
     "lookthrough": {
       "portfolio_weight_total": 100,
       "coverage": {
@@ -1281,6 +1685,101 @@
     "weighted_ter_pct": 0.3357,
     "ter_coverage_pct": 100.0,
     "internal_exposure_overlap": 0.1798,
+    "underlying_cash_yield": {
+      "portfolio_cash_yield_pct": [
+        1.83,
+        2.57
+      ],
+      "coverage_pct": 100.0,
+      "by_position": [
+        {
+          "etf": "SPYI",
+          "weight_pct": 40,
+          "underlying_yield_pct": [
+            1.4,
+            1.8
+          ],
+          "contribution_pp": [
+            0.56,
+            0.72
+          ]
+        },
+        {
+          "etf": "TDIV",
+          "weight_pct": 12,
+          "underlying_yield_pct": [
+            4.0,
+            5.5
+          ],
+          "contribution_pp": [
+            0.48,
+            0.66
+          ]
+        },
+        {
+          "etf": "EIMI",
+          "weight_pct": 14,
+          "underlying_yield_pct": [
+            2.5,
+            3.2
+          ],
+          "contribution_pp": [
+            0.35,
+            0.448
+          ]
+        },
+        {
+          "etf": "GRID",
+          "weight_pct": 13,
+          "underlying_yield_pct": [
+            1.5,
+            2.5
+          ],
+          "contribution_pp": [
+            0.195,
+            0.325
+          ]
+        },
+        {
+          "etf": "COPX",
+          "weight_pct": 5,
+          "underlying_yield_pct": [
+            2.5,
+            4.0
+          ],
+          "contribution_pp": [
+            0.125,
+            0.2
+          ]
+        },
+        {
+          "etf": "ROBG",
+          "weight_pct": 7,
+          "underlying_yield_pct": [
+            1.0,
+            1.8
+          ],
+          "contribution_pp": [
+            0.07,
+            0.126
+          ]
+        },
+        {
+          "etf": "SEMI",
+          "weight_pct": 9,
+          "underlying_yield_pct": [
+            0.6,
+            1.0
+          ],
+          "contribution_pp": [
+            0.054,
+            0.09
+          ]
+        }
+      ],
+      "basis": "Modelliert aus ETR_INPUTS je Bucket. Keine gemessenen Fonds-Bruttoertraege."
+    },
+    "distributing_weight_pct": 12,
     "lookthrough": {
       "portfolio_weight_total": 100,
       "coverage": {
@@ -1602,6 +2101,101 @@
     "weighted_ter_pct": 0.3364,
     "ter_coverage_pct": 100.0,
     "internal_exposure_overlap": 0.121,
+    "underlying_cash_yield": {
+      "portfolio_cash_yield_pct": [
+        2.01,
+        2.79
+      ],
+      "coverage_pct": 100.0,
+      "by_position": [
+        {
+          "etf": "TDIV",
+          "weight_pct": 13,
+          "underlying_yield_pct": [
+            4.0,
+            5.5
+          ],
+          "contribution_pp": [
+            0.52,
+            0.715
+          ]
+        },
+        {
+          "etf": "EIMI",
+          "weight_pct": 22,
+          "underlying_yield_pct": [
+            2.5,
+            3.2
+          ],
+          "contribution_pp": [
+            0.55,
+            0.704
+          ]
+        },
+        {
+          "etf": "IWQU",
+          "weight_pct": 30,
+          "underlying_yield_pct": [
+            1.4,
+            1.8
+          ],
+          "contribution_pp": [
+            0.42,
+            0.54
+          ]
+        },
+        {
+          "etf": "GRID",
+          "weight_pct": 13,
+          "underlying_yield_pct": [
+            1.5,
+            2.5
+          ],
+          "contribution_pp": [
+            0.195,
+            0.325
+          ]
+        },
+        {
+          "etf": "CNYA",
+          "weight_pct": 7,
+          "underlying_yield_pct": [
+            2.0,
+            3.0
+          ],
+          "contribution_pp": [
+            0.14,
+            0.21
+          ]
+        },
+        {
+          "etf": "COPX",
+          "weight_pct": 5,
+          "underlying_yield_pct": [
+            2.5,
+            4.0
+          ],
+          "contribution_pp": [
+            0.125,
+            0.2
+          ]
+        },
+        {
+          "etf": "SEMI",
+          "weight_pct": 10,
+          "underlying_yield_pct": [
+            0.6,
+            1.0
+          ],
+          "contribution_pp": [
+            0.06,
+            0.1
+          ]
+        }
+      ],
+      "basis": "Modelliert aus ETR_INPUTS je Bucket. Keine gemessenen Fonds-Bruttoertraege."
+    },
+    "distributing_weight_pct": 13,
     "lookthrough": {
       "portfolio_weight_total": 100,
       "coverage": {
@@ -1914,6 +2508,101 @@
     "weighted_ter_pct": 0.2975,
     "ter_coverage_pct": 100.0,
     "internal_exposure_overlap": 0.1529,
+    "underlying_cash_yield": {
+      "portfolio_cash_yield_pct": [
+        2.01,
+        2.79
+      ],
+      "coverage_pct": 100.0,
+      "by_position": [
+        {
+          "etf": "TDIV",
+          "weight_pct": 13,
+          "underlying_yield_pct": [
+            4.0,
+            5.5
+          ],
+          "contribution_pp": [
+            0.52,
+            0.715
+          ]
+        },
+        {
+          "etf": "EIMI",
+          "weight_pct": 22,
+          "underlying_yield_pct": [
+            2.5,
+            3.2
+          ],
+          "contribution_pp": [
+            0.55,
+            0.704
+          ]
+        },
+        {
+          "etf": "IWQU",
+          "weight_pct": 30,
+          "underlying_yield_pct": [
+            1.4,
+            1.8
+          ],
+          "contribution_pp": [
+            0.42,
+            0.54
+          ]
+        },
+        {
+          "etf": "WIRE",
+          "weight_pct": 13,
+          "underlying_yield_pct": [
+            1.5,
+            2.5
+          ],
+          "contribution_pp": [
+            0.195,
+            0.325
+          ]
+        },
+        {
+          "etf": "CNYA",
+          "weight_pct": 7,
+          "underlying_yield_pct": [
+            2.0,
+            3.0
+          ],
+          "contribution_pp": [
+            0.14,
+            0.21
+          ]
+        },
+        {
+          "etf": "GDIG",
+          "weight_pct": 5,
+          "underlying_yield_pct": [
+            2.5,
+            4.0
+          ],
+          "contribution_pp": [
+            0.125,
+            0.2
+          ]
+        },
+        {
+          "etf": "SEMI",
+          "weight_pct": 10,
+          "underlying_yield_pct": [
+            0.6,
+            1.0
+          ],
+          "contribution_pp": [
+            0.06,
+            0.1
+          ]
+        }
+      ],
+      "basis": "Modelliert aus ETR_INPUTS je Bucket. Keine gemessenen Fonds-Bruttoertraege."
+    },
+    "distributing_weight_pct": 13,
     "lookthrough": {
       "portfolio_weight_total": 100,
       "coverage": {
@@ -2227,6 +2916,89 @@
     "weighted_ter_pct": 0.3238,
     "ter_coverage_pct": 100.0,
     "internal_exposure_overlap": 0.1247,
+    "underlying_cash_yield": {
+      "portfolio_cash_yield_pct": [
+        1.99,
+        2.73
+      ],
+      "coverage_pct": 100.0,
+      "by_position": [
+        {
+          "etf": "IWQU",
+          "weight_pct": 40,
+          "underlying_yield_pct": [
+            1.4,
+            1.8
+          ],
+          "contribution_pp": [
+            0.56,
+            0.72
+          ]
+        },
+        {
+          "etf": "EIMI",
+          "weight_pct": 22,
+          "underlying_yield_pct": [
+            2.5,
+            3.2
+          ],
+          "contribution_pp": [
+            0.55,
+            0.704
+          ]
+        },
+        {
+          "etf": "TDIV",
+          "weight_pct": 12,
+          "underlying_yield_pct": [
+            4.0,
+            5.5
+          ],
+          "contribution_pp": [
+            0.48,
+            0.66
+          ]
+        },
+        {
+          "etf": "GRID",
+          "weight_pct": 12,
+          "underlying_yield_pct": [
+            1.5,
+            2.5
+          ],
+          "contribution_pp": [
+            0.18,
+            0.3
+          ]
+        },
+        {
+          "etf": "COPX",
+          "weight_pct": 7,
+          "underlying_yield_pct": [
+            2.5,
+            4.0
+          ],
+          "contribution_pp": [
+            0.175,
+            0.28
+          ]
+        },
+        {
+          "etf": "SEMI",
+          "weight_pct": 7,
+          "underlying_yield_pct": [
+            0.6,
+            1.0
+          ],
+          "contribution_pp": [
+            0.042,
+            0.07
+          ]
+        }
+      ],
+      "basis": "Modelliert aus ETR_INPUTS je Bucket. Keine gemessenen Fonds-Bruttoertraege."
+    },
+    "distributing_weight_pct": 12,
     "lookthrough": {
       "portfolio_weight_total": 100,
       "coverage": {

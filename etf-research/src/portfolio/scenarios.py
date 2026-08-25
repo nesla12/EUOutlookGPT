@@ -14,6 +14,58 @@ from src.paths import OUTPUTS, NORMALIZED
 from src.overlap.lookthrough import (load, portfolio_lookthrough, check_warnings,
                                     modelled_geography, check_modelled_warnings, cosine)
 from src.portfolio.savings_plan import plan, summarise
+from src.scoring.score import ETR_INPUTS
+
+# Which bucket's cash-yield assumption applies to each ETF. Used to answer a
+# question the distribution policy cannot: how much cash do the UNDERLYING
+# companies actually hand over each year, whether or not the fund passes it on?
+# An accumulating fund still collects this - it reinvests it internally instead
+# of paying it out, so it shows up as NAV, not as a bank transfer.
+ETF_BUCKET_FOR_YIELD = {
+    "IWQU": "global_quality_growth", "XDEQ": "global_quality_growth",
+    "SWDA": "global_quality_growth", "VWCE": "global_quality_growth",
+    "SPYI": "global_quality_growth", "FGQI": "global_quality_growth",
+    "EIMI": "em_broad", "EXCS": "em_broad", "XMME": "em_broad", "FEMD": "em_broad",
+    "SEDY": "dividend_value", "TDIV": "dividend_value", "IDVY": "dividend_value",
+    "WTEQ": "dividend_value", "XDEV": "dividend_value", "TDVE": "dividend_value",
+    "GRID": "electrification_grid", "WIRE": "electrification_grid", "PIKA": "electrification_grid",
+    "SEMI": "semiconductors", "SMH_UCITS": "semiconductors",
+    "ROBG": "robotics_automation", "RBOT": "robotics_automation",
+    "CNYA": "china_asia_industrial", "ASHR_UCITS": "china_asia_industrial",
+    "COPX": "critical_materials", "GDIG": "critical_materials", "REMX": "critical_materials",
+    "IPRP": "real_assets", "SPYJ": "real_assets", "SPY2": "real_assets", "INFR": "real_assets",
+}
+
+
+def underlying_cash_yield(weights):
+    """Weighted gross dividend/FCF yield of what the portfolio actually owns.
+
+    This is the part of expected total return that arrives as CASH the companies
+    generate and hand over, as opposed to earnings growth or a higher multiple.
+    It is independent of whether the ETF distributes or accumulates.
+
+    ASSUMPTION-BASED: the per-bucket ranges come from ETR_INPUTS in
+    src/scoring/score.py, not from measured fund-level gross income. A real
+    figure needs each fund's income statement. Reported as a range for that reason.
+    """
+    lo = hi = covered = 0.0
+    rows = []
+    for eid, w in weights:
+        b = ETF_BUCKET_FOR_YIELD.get(eid)
+        if not b:
+            continue
+        y = ETR_INPUTS[b]["yield"]
+        cl, ch = w * y[0] / 100.0, w * y[1] / 100.0
+        lo += cl
+        hi += ch
+        covered += w
+        rows.append({"etf": eid, "weight_pct": w,
+                     "underlying_yield_pct": [y[0], y[1]],
+                     "contribution_pp": [round(cl, 3), round(ch, 3)]})
+    rows.sort(key=lambda r: -r["contribution_pp"][1])
+    return {"portfolio_cash_yield_pct": [round(lo, 2), round(hi, 2)],
+            "coverage_pct": round(covered, 1), "by_position": rows,
+            "basis": "Modelliert aus ETR_INPUTS je Bucket. Keine gemessenen Fonds-Bruttoertraege."}
 
 SCENARIOS = {
     "1_balanced_total_return": {
@@ -124,6 +176,9 @@ def main():
         mg = modelled_geography(w, vec, geo)
         mwarns = check_modelled_warnings(mg, w, uni)
         ter, ter_cov = weighted_ter(w, uni)
+        cy = underlying_cash_yield(w)
+        dist_w = sum(wt for eid, wt in w
+                     if str(uni.get(eid, {}).get("dist_policy", "")).startswith("Dist"))
         pl = plan(w)
         summ = summarise(pl)
         ov = internal_overlap(w, vec)
@@ -133,6 +188,8 @@ def main():
             "weights": dict(w), "n_positions": len(w),
             "weighted_ter_pct": ter, "ter_coverage_pct": ter_cov,
             "internal_exposure_overlap": ov,
+            "underlying_cash_yield": cy,
+            "distributing_weight_pct": round(dist_w, 1),
             "lookthrough": lt, "warnings": warns,
             "modelled_geography": mg, "modelled_warnings": mwarns,
             "savings_plan": pl, "savings_plan_summary": summ,
@@ -167,6 +224,10 @@ def main():
         s = r["savings_plan_summary"]
         print(f"  monthly executions {s['monthly_executions']}, quarterly {s['quarterly_positions']}, "
               f"micro {s['micro_positions_flagged']}")
+        cy_ = r["underlying_cash_yield"]
+        print(f"  Cash-Deckung: {cy_['portfolio_cash_yield_pct'][0]:.2f}-"
+              f"{cy_['portfolio_cash_yield_pct'][1]:.2f}% p.a. aus Unternehmens-Cashflow"
+              f" | ausschuettend gewichtet: {r['distributing_weight_pct']}%")
         mg_ = r["modelled_geography"]
         print(f"  modelled: US {mg_['country'].get('US',0)}%  CN {mg_['country'].get('CN',0)}%  "
               f"top sector {list(mg_['sector'].items())[0]}")

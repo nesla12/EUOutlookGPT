@@ -1,6 +1,6 @@
 # Offene Datenluecken und Quellenkonflikte
 
-Automatisch erzeugt aus `research/raw/` durch `src/normalize/normalize.py`. 37 ETFs im Universum.
+Automatisch erzeugt aus `research/raw/` durch `src/normalize/normalize.py`. 38 ETFs im Universum.
 
 ## Strukturelle Restriktion dieser Datenerhebung
 
@@ -35,11 +35,11 @@ Automatisch erzeugt aus `research/raw/` durch `src/normalize/normalize.py`. 37 E
 | BRIJ | thematic | aum_eur_m, country_weights, inception, n_holdings | 0.372 | 0.667 |
 | REMX | thematic | country_weights, inception, n_holdings, sector_weights | 0.372 | 0.333 |
 | JEPG | income_realassets | country_weights, n_holdings, sector_weights, top_holdings | 0.409 | 0.0 |
+| TDVE | income_realassets | country_weights, n_holdings, sector_weights, top_holdings | 0.336 | 0.0 |
 | VWCE | core_quality | n_holdings, sector_weights, top_holdings | 0.41 | 0.333 |
 | FGQI | core_quality | country_weights, sector_weights, top_holdings | 0.37 | 0.0 |
 | PIKA | thematic | country_weights, sector_weights, top_holdings | 0.469 | 0.0 |
 | COPX | thematic | country_weights, inception, top_holdings | 0.41 | 0.333 |
-| TDIV | income_realassets | aum_eur_m, country_weights, sector_weights | 0.487 | 0.333 |
 | JEQP | income_realassets | n_holdings, sector_weights, top_holdings | 0.517 | 0.333 |
 | IPRP | income_realassets | country_weights, n_holdings, top_holdings | 0.502 | 0.333 |
 | SPYJ | income_realassets | country_weights, n_holdings, top_holdings | 0.502 | 0.333 |
@@ -49,6 +49,7 @@ Automatisch erzeugt aus `research/raw/` durch `src/normalize/normalize.py`. 37 E
 | ROBG | thematic | aum_eur_m, country_weights | 0.448 | 0.667 |
 | GDIG | thematic | country_weights, inception | 0.503 | 0.667 |
 | IDVY | income_realassets | country_weights, top_holdings | 0.592 | 0.333 |
+| TDIV | income_realassets | country_weights, sector_weights | 0.531 | 0.333 |
 | SWDA | core_quality | n_holdings | 0.549 | 1.0 |
 | EIMI | emerging_markets | sector_weights | 0.587 | 0.667 |
 | SEDY | emerging_markets | country_weights | 0.693 | 0.667 |
@@ -80,6 +81,7 @@ Fuer diese Positionen kann die Overlap-Analyse **keine** Aussage treffen. Jede K
 - `SPYI` — State Street SPDR MSCI ACWI IMI UCITS ETF (Acc)
 - `SPYJ` — State Street SPDR Dow Jones Global Real Estate UCITS ETF (Dist)
 - `TDIV` — VanEck Morningstar Developed Markets Dividend Leaders UCITS ETF
+- `TDVE` — VanEck Morningstar Developed Markets ex-US Dividend Leaders UCITS ETF A (Acc)
 - `VWCE` — Vanguard FTSE All-World UCITS ETF (USD) Accumulating
 - `WIRE` — Xtrackers Electrification Technologies & Smart Grid UCITS ETF 1C
 - `WTEQ` — WisdomTree Global Quality Dividend Growth UCITS ETF USD
