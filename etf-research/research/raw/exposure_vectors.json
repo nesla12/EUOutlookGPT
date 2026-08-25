@@ -177,6 +177,9 @@
       "dm_quality_ex_megacap": 0.1,
       "semis_pure": 0.1,
       "options_overlay": 0.18
+    },
+    "SPY2": {
+      "listed_real_estate_global": 1.0
     }
   },
   "confidence_by_etf": {
@@ -206,6 +209,7 @@
     "WTEQ": "low",
     "IPRP": "high",
     "SPYJ": "high",
-    "JEQP": "medium"
+    "JEQP": "medium",
+    "SPY2": "high"
   }
 }

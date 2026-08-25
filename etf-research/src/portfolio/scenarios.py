@@ -40,6 +40,26 @@ SCENARIOS = {
         "weights": [("EIMI", 22), ("TDIV", 16), ("IDVY", 14), ("IPRP", 12),
                     ("GDIG", 10), ("CNYA", 10), ("IWQU", 8), ("COPX", 8)],
     },
+    "6_codex_gpt56_balanced": {
+        "label": "GPT-5.6 (Codex) Balanced Total Return",
+        "thesis": "Independently produced from the same brief by GPT-5.6. A 45% ACWI IMI core, "
+                  "15% EM overweight, and five small satellites. Reproduced here verbatim so the "
+                  "two answers can be compared on the brief's own concentration tests rather than "
+                  "on assertion - that model flagged its own USA and sector figures as "
+                  "'requires manual verification' and could not compute them.",
+        "weights": [("SPYI", 45), ("EIMI", 15), ("GRID", 12), ("ROBG", 8),
+                    ("SMH_UCITS", 8), ("SPY2", 7), ("COPX", 5)],
+    },
+    "7_synthesis": {
+        "label": "Synthese aus beiden Analysen",
+        "thesis": "Concedes the core criticism (a sector-neutral quality screen adds mega-cap "
+                  "overlap, not diversification, and owns no small caps), keeps the value "
+                  "counterweight the other portfolio lacks and names as its own main weakness, "
+                  "and swaps the concentrated 26-name semiconductor basket for the 313-name one "
+                  "that actually reaches the equipment segment both analyses call the real moat.",
+        "weights": [("SPYI", 40), ("EIMI", 14), ("GRID", 13), ("TDIV", 12),
+                    ("SEMI", 9), ("ROBG", 7), ("COPX", 5)],
+    },
     "5_final_recommendation": {
         "label": "FINAL RECOMMENDATION",
         "thesis": "Derived from the bucket ranking, not from the starting list. Keeps the two "

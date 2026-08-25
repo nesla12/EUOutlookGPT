@@ -22,6 +22,20 @@ scenario,scenario_label,etf,etf_name,isin,weight_pct,ter_pct,eur_per_month,execu
 3_contrarian_value_rotation,Contrarian / Value Rotation,CNYA,iShares MSCI China A UCITS ETF USD (Acc),IE00BQT3WG13,10,0.4,100.0,monthly,100.0,MONTHLY
 3_contrarian_value_rotation,Contrarian / Value Rotation,IWQU,iShares Edge MSCI World Quality Factor UCITS ETF USD (Acc),IE00BP3QZ601,8,0.25,80.0,quarterly,240.0,QUARTERLY
 3_contrarian_value_rotation,Contrarian / Value Rotation,COPX,Global X Copper Miners UCITS ETF USD Accumulating,IE0003Z9E2Y3,8,0.55,80.0,quarterly,240.0,QUARTERLY
+6_codex_gpt56_balanced,GPT-5.6 (Codex) Balanced Total Return,SPYI,State Street SPDR MSCI ACWI IMI UCITS ETF (Acc),IE00B3YLTY66,45,0.17,450.0,monthly,450.0,MONTHLY
+6_codex_gpt56_balanced,GPT-5.6 (Codex) Balanced Total Return,EIMI,iShares Core MSCI EM IMI UCITS ETF USD (Acc),IE00BKM4GZ66,15,0.18,150.0,monthly,150.0,MONTHLY
+6_codex_gpt56_balanced,GPT-5.6 (Codex) Balanced Total Return,GRID,First Trust Nasdaq Clean Edge Smart Grid Infrastructure UCITS ETF A USD Acc,IE000J80JTL1,12,0.63,120.0,monthly,120.0,MONTHLY
+6_codex_gpt56_balanced,GPT-5.6 (Codex) Balanced Total Return,ROBG,L&G ROBO Global Robotics and Automation UCITS ETF,IE00BMW3QX54,8,0.8,80.0,quarterly,240.0,QUARTERLY
+6_codex_gpt56_balanced,GPT-5.6 (Codex) Balanced Total Return,SMH_UCITS,VanEck Semiconductor UCITS ETF,IE00BMC38736,8,0.35,80.0,quarterly,240.0,QUARTERLY
+6_codex_gpt56_balanced,GPT-5.6 (Codex) Balanced Total Return,SPY2,,,7,,70.0,quarterly,210.0,QUARTERLY
+6_codex_gpt56_balanced,GPT-5.6 (Codex) Balanced Total Return,COPX,Global X Copper Miners UCITS ETF USD Accumulating,IE0003Z9E2Y3,5,0.55,50.0,quarterly,150.0,QUARTERLY
+7_synthesis,Synthese aus beiden Analysen,SPYI,State Street SPDR MSCI ACWI IMI UCITS ETF (Acc),IE00B3YLTY66,40,0.17,400.0,monthly,400.0,MONTHLY
+7_synthesis,Synthese aus beiden Analysen,EIMI,iShares Core MSCI EM IMI UCITS ETF USD (Acc),IE00BKM4GZ66,14,0.18,140.0,monthly,140.0,MONTHLY
+7_synthesis,Synthese aus beiden Analysen,GRID,First Trust Nasdaq Clean Edge Smart Grid Infrastructure UCITS ETF A USD Acc,IE000J80JTL1,13,0.63,130.0,monthly,130.0,MONTHLY
+7_synthesis,Synthese aus beiden Analysen,TDIV,VanEck Morningstar Developed Markets Dividend Leaders UCITS ETF,NL0011683594,12,0.38,120.0,monthly,120.0,MONTHLY
+7_synthesis,Synthese aus beiden Analysen,SEMI,iShares MSCI Global Semiconductors UCITS ETF USD (Acc),IE000I8KRLL9,9,0.35,90.0,quarterly,270.0,QUARTERLY
+7_synthesis,Synthese aus beiden Analysen,ROBG,L&G ROBO Global Robotics and Automation UCITS ETF,IE00BMW3QX54,7,0.8,70.0,quarterly,210.0,QUARTERLY
+7_synthesis,Synthese aus beiden Analysen,COPX,Global X Copper Miners UCITS ETF USD Accumulating,IE0003Z9E2Y3,5,0.55,50.0,quarterly,150.0,QUARTERLY
 5_final_recommendation,FINAL RECOMMENDATION,IWQU,iShares Edge MSCI World Quality Factor UCITS ETF USD (Acc),IE00BP3QZ601,30,0.25,300.0,monthly,300.0,MONTHLY
 5_final_recommendation,FINAL RECOMMENDATION,EIMI,iShares Core MSCI EM IMI UCITS ETF USD (Acc),IE00BKM4GZ66,22,0.18,220.0,monthly,220.0,MONTHLY
 5_final_recommendation,FINAL RECOMMENDATION,GRID,First Trust Nasdaq Clean Edge Smart Grid Infrastructure UCITS ETF A USD Acc,IE000J80JTL1,13,0.63,130.0,monthly,130.0,MONTHLY
